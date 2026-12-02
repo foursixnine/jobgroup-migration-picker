@@ -1,0 +1,42 @@
+[2026-10-15T07:32:04.831689Z] [debug] [pid:3161510] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:32:04.832473Z] [debug] [pid:3161510] [37mscheduling setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:32:04.833075Z] [debug] [pid:3161510] [37mscheduling validate_no_self_update tests/installation/validate_no_self_update.pm[0m
+[2026-10-15T07:32:04.833634Z] [debug] [pid:3161510] [37mscheduling accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:32:04.834080Z] [debug] [pid:3161510] [37mscheduling disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:32:04.834759Z] [debug] [pid:3161510] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:32:04.835343Z] [debug] [pid:3161510] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:32:04.835794Z] [debug] [pid:3161510] [37mscheduling select_role_desktop_with_KDE_plasma tests/installation/system_role/select_role_desktop_with_KDE_plasma.pm[0m
+[2026-10-15T07:32:04.836252Z] [debug] [pid:3161510] [37mscheduling accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:32:04.836688Z] [debug] [pid:3161510] [37mscheduling accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:32:04.837361Z] [debug] [pid:3161510] [37mscheduling default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:32:04.838736Z] [debug] [pid:3161510] [37mscheduling installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:32:04.839232Z] [debug] [pid:3161510] [37mscheduling disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:32:04.839662Z] [debug] [pid:3161510] [37mscheduling launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:32:04.840106Z] [debug] [pid:3161510] [37mscheduling confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:32:04.840759Z] [debug] [pid:3161510] [37mscheduling perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:32:04.841835Z] [debug] [pid:3161510] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:32:04.842281Z] [debug] [pid:3161510] [37mscheduling confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:32:04.843537Z] [debug] [pid:3161510] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:32:04.844603Z] [debug] [pid:3161510] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:32:04.845474Z] [debug] [pid:3161510] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:32:10.698867Z] [debug] [pid:3162033] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:35:27.224959Z] [debug] [pid:3162033] [1;34m||| starting setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:36:53.820755Z] [debug] [pid:3162033] [1;34m||| starting validate_no_self_update tests/installation/validate_no_self_update.pm[0m
+[2026-10-15T07:37:29.428640Z] [debug] [pid:3162033] [1;34m||| starting accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:37:32.503402Z] [debug] [pid:3162033] [1;34m||| starting disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:37:49.855501Z] [debug] [pid:3162033] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:37:52.990383Z] [debug] [pid:3162033] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:38:11.030406Z] [debug] [pid:3162033] [1;34m||| starting select_role_desktop_with_KDE_plasma tests/installation/system_role/select_role_desktop_with_KDE_plasma.pm[0m
+[2026-10-15T07:38:17.114416Z] [debug] [pid:3162033] [1;34m||| starting accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:38:24.199539Z] [debug] [pid:3162033] [1;34m||| starting accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:38:45.584949Z] [debug] [pid:3162033] [1;34m||| starting default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:39:11.163399Z] [debug] [pid:3162033] [1;34m||| starting installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:39:27.180833Z] [debug] [pid:3162033] [1;34m||| starting disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:39:40.324699Z] [debug] [pid:3162033] [1;34m||| starting launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:39:42.406546Z] [debug] [pid:3162033] [1;34m||| starting confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:39:45.474760Z] [debug] [pid:3162033] [1;34m||| starting perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:46:43.844722Z] [debug] [pid:3162033] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:47:22.071949Z] [debug] [pid:3162033] [1;34m||| starting confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:47:25.137024Z] [debug] [pid:3162033] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:47:35.368484Z] [debug] [pid:3162033] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:48:42.954210Z] [debug] [pid:3162033] [1;34m||| starting opensuse_welcome tests/installation/opensuse_welcome.pm[0m

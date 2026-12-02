@@ -1,0 +1,4 @@
+[2026-10-15T08:17:28.212308Z] [debug] [pid:3906927] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:17:28.213488Z] [debug] [pid:3906927] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:28.214860Z] [debug] [pid:3906927] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:17:28.216553Z] [debug] [pid:3906927] [37mscheduling oqs_provider_openssl tests/security/oqa_agnostic/oqs_provider_openssl.pm[0m

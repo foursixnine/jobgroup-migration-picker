@@ -1,0 +1,36 @@
+[2026-10-15T07:58:45.494161Z] [debug] [pid:1821166] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:58:45.501136Z] [debug] [pid:1821166] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:58:45.501958Z] [debug] [pid:1821166] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T07:58:45.502861Z] [debug] [pid:1821166] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:58:45.503834Z] [debug] [pid:1821166] [37mscheduling lsof tests/console/lsof.pm[0m
+[2026-10-15T07:58:45.505146Z] [debug] [pid:1821166] [37mscheduling autofs tests/console/autofs.pm[0m
+[2026-10-15T07:58:45.507532Z] [debug] [pid:1821166] [37mscheduling lvm tests/console/lvm.pm[0m
+[2026-10-15T07:58:45.508280Z] [debug] [pid:1821166] [37mscheduling snapper_undochange tests/console/snapper_undochange.pm[0m
+[2026-10-15T07:58:45.509310Z] [debug] [pid:1821166] [37mscheduling snapper_create tests/console/snapper_create.pm[0m
+[2026-10-15T07:58:45.510654Z] [debug] [pid:1821166] [37mscheduling btrfsmaintenance tests/console/btrfsmaintenance.pm[0m
+[2026-10-15T07:58:45.511444Z] [debug] [pid:1821166] [37mscheduling btrfs_autocompletion tests/console/btrfs_autocompletion.pm[0m
+[2026-10-15T07:58:45.512325Z] [debug] [pid:1821166] [37mscheduling btrfs_qgroups tests/console/btrfs_qgroups.pm[0m
+[2026-10-15T07:58:45.513555Z] [debug] [pid:1821166] [37mscheduling snapper_cleanup tests/console/snapper_cleanup.pm[0m
+[2026-10-15T07:58:45.514389Z] [debug] [pid:1821166] [37mscheduling snapper_thin_lvm tests/console/snapper_thin_lvm.pm[0m
+[2026-10-15T07:58:45.515329Z] [debug] [pid:1821166] [37mscheduling snapper_used_space tests/console/snapper_used_space.pm[0m
+[2026-10-15T07:58:45.516476Z] [debug] [pid:1821166] [37mscheduling udisks2 tests/console/udisks2.pm[0m
+[2026-10-15T07:58:45.517729Z] [debug] [pid:1821166] [37mscheduling cifs tests/network/cifs.pm[0m
+[2026-10-15T07:58:45.518816Z] [debug] [pid:1821166] [37mscheduling server tests/network/samba/server.pm[0m
+[2026-10-15T07:58:51.746274Z] [debug] [pid:1826247] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:59:12.527356Z] [debug] [pid:1826247] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:59:13.753378Z] [debug] [pid:1826247] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T07:59:57.054564Z] [debug] [pid:1826247] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:00:51.327282Z] [debug] [pid:1826247] [1;34m||| starting lsof tests/console/lsof.pm[0m
+[2026-10-15T08:00:53.194931Z] [debug] [pid:1826247] [1;34m||| starting autofs tests/console/autofs.pm[0m
+[2026-10-15T08:01:00.058068Z] [debug] [pid:1826247] [1;34m||| starting lvm tests/console/lvm.pm[0m
+[2026-10-15T08:01:34.190539Z] [debug] [pid:1826247] [1;34m||| starting snapper_undochange tests/console/snapper_undochange.pm[0m
+[2026-10-15T08:03:22.383614Z] [debug] [pid:1826247] [1;34m||| starting snapper_create tests/console/snapper_create.pm[0m
+[2026-10-15T08:07:24.231462Z] [debug] [pid:1826247] [1;34m||| starting btrfsmaintenance tests/console/btrfsmaintenance.pm[0m
+[2026-10-15T08:07:59.348348Z] [debug] [pid:1826247] [1;34m||| starting btrfs_autocompletion tests/console/btrfs_autocompletion.pm[0m
+[2026-10-15T08:08:38.795866Z] [debug] [pid:1826247] [1;34m||| starting btrfs_qgroups tests/console/btrfs_qgroups.pm[0m
+[2026-10-15T08:08:43.277652Z] [debug] [pid:1826247] [1;34m||| starting snapper_cleanup tests/console/snapper_cleanup.pm[0m
+[2026-10-15T08:14:44.120654Z] [debug] [pid:1826247] [1;34m||| starting snapper_thin_lvm tests/console/snapper_thin_lvm.pm[0m
+[2026-10-15T08:18:12.936622Z] [debug] [pid:1826247] [1;34m||| starting snapper_used_space tests/console/snapper_used_space.pm[0m
+[2026-10-15T08:18:23.354775Z] [debug] [pid:1826247] [1;34m||| starting udisks2 tests/console/udisks2.pm[0m
+[2026-10-15T08:18:24.665866Z] [debug] [pid:1826247] [1;34m||| starting cifs tests/network/cifs.pm[0m
+[2026-10-15T08:18:37.023701Z] [debug] [pid:1826247] [1;34m||| starting server tests/network/samba/server.pm[0m

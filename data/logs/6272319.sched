@@ -1,0 +1,6 @@
+[2026-10-15T08:03:55.493476Z] [debug] [pid:2606392] [37mscheduling windows_client_boot tests/x11/remote_desktop/windows_client_boot.pm[0m
+[2026-10-15T08:03:55.495765Z] [debug] [pid:2606392] [37mscheduling windows_network_setup tests/x11/remote_desktop/windows_network_setup.pm[0m
+[2026-10-15T08:03:55.496626Z] [debug] [pid:2606392] [37mscheduling windows_server_setup tests/x11/remote_desktop/windows_server_setup.pm[0m
+[2026-10-15T08:03:58.795188Z] [debug] [pid:2606796] [1;34m||| starting windows_client_boot tests/x11/remote_desktop/windows_client_boot.pm[0m
+[2026-10-15T08:04:30.479657Z] [debug] [pid:2606796] [1;34m||| starting windows_network_setup tests/x11/remote_desktop/windows_network_setup.pm[0m
+[2026-10-15T08:08:19.470969Z] [debug] [pid:2606796] [1;34m||| starting windows_server_setup tests/x11/remote_desktop/windows_server_setup.pm[0m

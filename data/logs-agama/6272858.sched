@@ -1,0 +1,4 @@
+[2026-10-15T08:17:28.626798Z] [debug] [pid:3907003] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:17:28.628018Z] [debug] [pid:3907003] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:28.628855Z] [debug] [pid:3907003] [37mscheduling crypto_policies_setup tests/security/crypto_policies/crypto_policies_setup.pm[0m
+[2026-10-15T08:17:28.630246Z] [debug] [pid:3907003] [37mscheduling crypto_policies_tests tests/security/crypto_policies/crypto_policies_tests.pm[0m

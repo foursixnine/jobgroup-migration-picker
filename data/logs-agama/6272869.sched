@@ -1,0 +1,2 @@
+[2026-10-15T08:17:43.032945Z] [debug] [pid:3856089] [37mscheduling sway tests/sway/sway.pm[0m
+[2026-10-15T08:17:43.034046Z] [debug] [pid:3856089] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m

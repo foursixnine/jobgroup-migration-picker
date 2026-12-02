@@ -1,0 +1,2 @@
+[2026-10-15T08:30:49.409367Z] [debug] [pid:3276280] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:30:49.410566Z] [debug] [pid:3276280] [37mscheduling gb18030 tests/x11/gb18030.pm[0m

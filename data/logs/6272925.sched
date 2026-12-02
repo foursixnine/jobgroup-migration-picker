@@ -1,0 +1,20 @@
+[2026-10-15T08:12:54.209230Z] [debug] [pid:3236977] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:12:54.217424Z] [debug] [pid:3236977] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:12:54.218358Z] [debug] [pid:3236977] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:12:54.219410Z] [debug] [pid:3236977] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T08:12:54.220321Z] [debug] [pid:3236977] [37mscheduling install_otherDE_pattern tests/console/install_otherDE_pattern.pm[0m
+[2026-10-15T08:12:54.221641Z] [debug] [pid:3236977] [37mscheduling consoletest_finish tests/console/consoletest_finish.pm[0m
+[2026-10-15T08:12:54.222392Z] [debug] [pid:3236977] [37mscheduling lxqt_reconfigure_openqa tests/x11/lxqt_reconfigure_openqa.pm[0m
+[2026-10-15T08:12:54.223118Z] [debug] [pid:3236977] [37mscheduling reboot_icewm tests/x11/reboot_icewm.pm[0m
+[2026-10-15T08:12:54.224311Z] [debug] [pid:3236977] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T08:12:54.225184Z] [debug] [pid:3236977] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m
+[2026-10-15T08:12:57.840906Z] [debug] [pid:3237737] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:14:16.284217Z] [debug] [pid:3237737] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:14:17.481546Z] [debug] [pid:3237737] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:15:11.664627Z] [debug] [pid:3237737] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T08:15:11.801465Z] [debug] [pid:3237737] [1;34m||| starting install_otherDE_pattern tests/console/install_otherDE_pattern.pm[0m
+[2026-10-15T08:16:48.260001Z] [debug] [pid:3237737] [1;34m||| starting consoletest_finish tests/console/consoletest_finish.pm[0m
+[2026-10-15T08:18:10.516440Z] [debug] [pid:3237737] [1;34m||| starting lxqt_reconfigure_openqa tests/x11/lxqt_reconfigure_openqa.pm[0m
+[2026-10-15T08:18:10.621338Z] [debug] [pid:3237737] [1;34m||| starting reboot_icewm tests/x11/reboot_icewm.pm[0m
+[2026-10-15T08:20:03.651740Z] [debug] [pid:3237737] [1;34m||| starting opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T08:20:10.540471Z] [debug] [pid:3237737] [1;34m||| starting shutdown tests/shutdown/shutdown.pm[0m

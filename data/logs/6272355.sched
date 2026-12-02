@@ -1,0 +1,30 @@
+[2026-10-15T07:51:46.996755Z] [debug] [pid:2589007] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:51:46.998086Z] [debug] [pid:2589007] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:51:46.999588Z] [debug] [pid:2589007] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:51:47.000481Z] [debug] [pid:2589007] [37mscheduling tpm2_env_setup tests/security/tpm2/tpm2_env_setup.pm[0m
+[2026-10-15T07:51:47.001164Z] [debug] [pid:2589007] [37mscheduling tpm2_engine_info tests/security/tpm2/tpm2_engine/tpm2_engine_info.pm[0m
+[2026-10-15T07:51:47.001724Z] [debug] [pid:2589007] [37mscheduling tpm2_engine_random_data tests/security/tpm2/tpm2_engine/tpm2_engine_random_data.pm[0m
+[2026-10-15T07:51:47.002439Z] [debug] [pid:2589007] [37mscheduling tpm2_engine_rsa_operation tests/security/tpm2/tpm2_engine/tpm2_engine_rsa_operation.pm[0m
+[2026-10-15T07:51:47.003078Z] [debug] [pid:2589007] [37mscheduling tpm2_engine_ecdsa_operation tests/security/tpm2/tpm2_engine/tpm2_engine_ecdsa_operation.pm[0m
+[2026-10-15T07:51:47.003659Z] [debug] [pid:2589007] [37mscheduling tpm2_engine_self_sign tests/security/tpm2/tpm2_engine/tpm2_engine_self_sign.pm[0m
+[2026-10-15T07:51:47.004393Z] [debug] [pid:2589007] [37mscheduling tpm2_tools_self_contain_tool tests/security/tpm2/tpm2_tools/tpm2_tools_self_contain_tool.pm[0m
+[2026-10-15T07:51:47.005110Z] [debug] [pid:2589007] [37mscheduling tpm2_tools_encrypt tests/security/tpm2/tpm2_tools/tpm2_tools_encrypt.pm[0m
+[2026-10-15T07:51:47.006207Z] [debug] [pid:2589007] [37mscheduling tpm2_tools_sign_verify tests/security/tpm2/tpm2_tools/tpm2_tools_sign_verify.pm[0m
+[2026-10-15T07:51:47.007138Z] [debug] [pid:2589007] [37mscheduling tpm2_tools_auth tests/security/tpm2/tpm2_tools/tpm2_tools_auth.pm[0m
+[2026-10-15T07:51:47.007759Z] [debug] [pid:2589007] [37mscheduling tpm2_measured_boot tests/security/tpm2/tpm2_measured_boot.pm[0m
+[2026-10-15T07:51:47.008438Z] [debug] [pid:2589007] [37mscheduling rust_keylime tests/security/tpm2/keylime/rust_keylime.pm[0m
+[2026-10-15T07:51:50.589651Z] [debug] [pid:2589489] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:51:50.657551Z] [debug] [pid:2589489] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:52:20.423829Z] [debug] [pid:2589489] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:53:14.340565Z] [debug] [pid:2589489] [1;34m||| starting tpm2_env_setup tests/security/tpm2/tpm2_env_setup.pm[0m
+[2026-10-15T07:53:38.441790Z] [debug] [pid:2589489] [1;34m||| starting tpm2_engine_info tests/security/tpm2/tpm2_engine/tpm2_engine_info.pm[0m
+[2026-10-15T07:53:38.475620Z] [debug] [pid:2589489] [1;34m||| starting tpm2_engine_random_data tests/security/tpm2/tpm2_engine/tpm2_engine_random_data.pm[0m
+[2026-10-15T07:53:38.498183Z] [debug] [pid:2589489] [1;34m||| starting tpm2_engine_rsa_operation tests/security/tpm2/tpm2_engine/tpm2_engine_rsa_operation.pm[0m
+[2026-10-15T07:53:38.953391Z] [debug] [pid:2589489] [1;34m||| starting tpm2_engine_ecdsa_operation tests/security/tpm2/tpm2_engine/tpm2_engine_ecdsa_operation.pm[0m
+[2026-10-15T07:53:39.166427Z] [debug] [pid:2589489] [1;34m||| starting tpm2_engine_self_sign tests/security/tpm2/tpm2_engine/tpm2_engine_self_sign.pm[0m
+[2026-10-15T07:53:39.413441Z] [debug] [pid:2589489] [1;34m||| starting tpm2_tools_self_contain_tool tests/security/tpm2/tpm2_tools/tpm2_tools_self_contain_tool.pm[0m
+[2026-10-15T07:53:40.261645Z] [debug] [pid:2589489] [1;34m||| starting tpm2_tools_encrypt tests/security/tpm2/tpm2_tools/tpm2_tools_encrypt.pm[0m
+[2026-10-15T07:53:42.167695Z] [debug] [pid:2589489] [1;34m||| starting tpm2_tools_sign_verify tests/security/tpm2/tpm2_tools/tpm2_tools_sign_verify.pm[0m
+[2026-10-15T07:53:45.622483Z] [debug] [pid:2589489] [1;34m||| starting tpm2_tools_auth tests/security/tpm2/tpm2_tools/tpm2_tools_auth.pm[0m
+[2026-10-15T07:53:48.941461Z] [debug] [pid:2589489] [1;34m||| starting tpm2_measured_boot tests/security/tpm2/tpm2_measured_boot.pm[0m
+[2026-10-15T07:53:49.013826Z] [debug] [pid:2589489] [1;34m||| starting rust_keylime tests/security/tpm2/keylime/rust_keylime.pm[0m

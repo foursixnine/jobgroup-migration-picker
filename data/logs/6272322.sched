@@ -1,0 +1,52 @@
+[2026-10-15T07:31:12.063189Z] [debug] [pid:3770355] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:31:12.064213Z] [debug] [pid:3770355] [37mscheduling setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:31:12.064943Z] [debug] [pid:3770355] [37mscheduling accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:31:12.065481Z] [debug] [pid:3770355] [37mscheduling disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:31:12.066317Z] [debug] [pid:3770355] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:31:12.067058Z] [debug] [pid:3770355] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:31:12.067590Z] [debug] [pid:3770355] [37mscheduling select_role_generic_desktop tests/installation/system_role/select_role_generic_desktop.pm[0m
+[2026-10-15T07:31:12.068310Z] [debug] [pid:3770355] [37mscheduling select_guided_setup tests/installation/partitioning/select_guided_setup.pm[0m
+[2026-10-15T07:31:12.069063Z] [debug] [pid:3770355] [37mscheduling encrypt_lvm_simple_pwd tests/installation/partitioning/guided_setup/encrypt_lvm_simple_pwd.pm[0m
+[2026-10-15T07:31:12.069609Z] [debug] [pid:3770355] [37mscheduling accept_default_fs_options tests/installation/partitioning/guided_setup/accept_default_fs_options.pm[0m
+[2026-10-15T07:31:12.070149Z] [debug] [pid:3770355] [37mscheduling accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:31:12.070693Z] [debug] [pid:3770355] [37mscheduling accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:31:12.071452Z] [debug] [pid:3770355] [37mscheduling disable_autologin tests/installation/authentication/disable_autologin.pm[0m
+[2026-10-15T07:31:12.072236Z] [debug] [pid:3770355] [37mscheduling default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:31:12.074050Z] [debug] [pid:3770355] [37mscheduling installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:31:12.074765Z] [debug] [pid:3770355] [37mscheduling disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:31:12.075273Z] [debug] [pid:3770355] [37mscheduling launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:31:12.075798Z] [debug] [pid:3770355] [37mscheduling confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:31:12.076609Z] [debug] [pid:3770355] [37mscheduling perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:31:12.078043Z] [debug] [pid:3770355] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:31:12.078588Z] [debug] [pid:3770355] [37mscheduling confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:31:12.080207Z] [debug] [pid:3770355] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:31:12.080925Z] [debug] [pid:3770355] [37mscheduling boot_encrypt tests/installation/boot_encrypt.pm[0m
+[2026-10-15T07:31:12.082260Z] [debug] [pid:3770355] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:31:12.084103Z] [debug] [pid:3770355] [37mscheduling validate_lvm tests/console/validate_lvm.pm[0m
+[2026-10-15T07:31:12.086254Z] [debug] [pid:3770355] [37mscheduling validate_encrypt tests/console/validate_encrypt.pm[0m
+[2026-10-15T07:31:15.646696Z] [debug] [pid:3772621] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:34:25.620613Z] [debug] [pid:3772621] [1;34m||| starting setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:35:52.576692Z] [debug] [pid:3772621] [1;34m||| starting accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:35:55.696535Z] [debug] [pid:3772621] [1;34m||| starting disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:36:10.783108Z] [debug] [pid:3772621] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:36:11.932812Z] [debug] [pid:3772621] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:36:54.111266Z] [debug] [pid:3772621] [1;34m||| starting select_role_generic_desktop tests/installation/system_role/select_role_generic_desktop.pm[0m
+[2026-10-15T07:37:00.178474Z] [debug] [pid:3772621] [1;34m||| starting select_guided_setup tests/installation/partitioning/select_guided_setup.pm[0m
+[2026-10-15T07:37:04.234824Z] [debug] [pid:3772621] [1;34m||| starting encrypt_lvm_simple_pwd tests/installation/partitioning/guided_setup/encrypt_lvm_simple_pwd.pm[0m
+[2026-10-15T07:37:19.324355Z] [debug] [pid:3772621] [1;34m||| starting accept_default_fs_options tests/installation/partitioning/guided_setup/accept_default_fs_options.pm[0m
+[2026-10-15T07:37:22.382268Z] [debug] [pid:3772621] [1;34m||| starting accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:37:25.440545Z] [debug] [pid:3772621] [1;34m||| starting accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:37:44.545212Z] [debug] [pid:3772621] [1;34m||| starting disable_autologin tests/installation/authentication/disable_autologin.pm[0m
+[2026-10-15T07:37:58.734672Z] [debug] [pid:3772621] [1;34m||| starting default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:38:11.966564Z] [debug] [pid:3772621] [1;34m||| starting installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:38:13.132527Z] [debug] [pid:3772621] [1;34m||| starting disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:38:26.219707Z] [debug] [pid:3772621] [1;34m||| starting launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:38:28.273038Z] [debug] [pid:3772621] [1;34m||| starting confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:38:31.330608Z] [debug] [pid:3772621] [1;34m||| starting perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:42:19.894333Z] [debug] [pid:3772621] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:43:03.564929Z] [debug] [pid:3772621] [1;34m||| starting confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:43:06.644173Z] [debug] [pid:3772621] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:43:15.616451Z] [debug] [pid:3772621] [1;34m||| starting boot_encrypt tests/installation/boot_encrypt.pm[0m
+[2026-10-15T07:43:56.008061Z] [debug] [pid:3772621] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:44:55.261226Z] [debug] [pid:3772621] [1;34m||| starting validate_lvm tests/console/validate_lvm.pm[0m
+[2026-10-15T07:44:56.119613Z] [debug] [pid:3772621] [1;34m||| starting validate_encrypt tests/console/validate_encrypt.pm[0m

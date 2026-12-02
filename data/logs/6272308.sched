@@ -1,0 +1,44 @@
+[2026-10-15T07:31:25.225120Z] [debug] [pid:1769791] [37mscheduling prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:31:25.226066Z] [debug] [pid:1769791] [37mscheduling isosize tests/installation/isosize.pm[0m
+[2026-10-15T07:31:25.231338Z] [debug] [pid:1769791] [37mscheduling bootloader tests/installation/bootloader.pm[0m
+[2026-10-15T07:31:25.238673Z] [debug] [pid:1769791] [37mscheduling installation tests/autoyast/installation.pm[0m
+[2026-10-15T07:31:25.239946Z] [debug] [pid:1769791] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:31:25.240808Z] [debug] [pid:1769791] [37mscheduling console tests/autoyast/console.pm[0m
+[2026-10-15T07:31:25.241714Z] [debug] [pid:1769791] [37mscheduling login tests/autoyast/login.pm[0m
+[2026-10-15T07:31:25.242780Z] [debug] [pid:1769791] [37mscheduling repos tests/autoyast/repos.pm[0m
+[2026-10-15T07:31:25.243652Z] [debug] [pid:1769791] [37mscheduling clone tests/autoyast/clone.pm[0m
+[2026-10-15T07:31:25.244422Z] [debug] [pid:1769791] [37mscheduling logs tests/autoyast/logs.pm[0m
+[2026-10-15T07:31:25.245258Z] [debug] [pid:1769791] [37mscheduling autoyast_reboot tests/autoyast/autoyast_reboot.pm[0m
+[2026-10-15T07:31:25.247072Z] [debug] [pid:1769791] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:31:25.248513Z] [debug] [pid:1769791] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:31:25.257014Z] [debug] [pid:1769791] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:31:25.258279Z] [debug] [pid:1769791] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T07:31:25.259377Z] [debug] [pid:1769791] [37mscheduling force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:31:25.260180Z] [debug] [pid:1769791] [37mscheduling check_selinux_fails tests/console/check_selinux_fails.pm[0m
+[2026-10-15T07:31:25.261253Z] [debug] [pid:1769791] [37mscheduling zypper_clear_repos tests/update/zypper_clear_repos.pm[0m
+[2026-10-15T07:31:25.262275Z] [debug] [pid:1769791] [37mscheduling zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:31:25.263096Z] [debug] [pid:1769791] [37mscheduling zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:31:25.264066Z] [debug] [pid:1769791] [37mscheduling grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T07:31:25.265178Z] [debug] [pid:1769791] [37mscheduling autoyast_smoke tests/console/autoyast_smoke.pm[0m
+[2026-10-15T07:31:31.311108Z] [debug] [pid:1775480] [1;34m||| starting prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:31:31.381746Z] [debug] [pid:1775480] [1;34m||| starting isosize tests/installation/isosize.pm[0m
+[2026-10-15T07:31:31.383556Z] [debug] [pid:1775480] [1;34m||| starting bootloader tests/installation/bootloader.pm[0m
+[2026-10-15T07:34:39.929587Z] [debug] [pid:1775480] [1;34m||| starting installation tests/autoyast/installation.pm[0m
+[2026-10-15T07:43:10.904381Z] [debug] [pid:1775480] [1;34m||| starting opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:43:23.949263Z] [debug] [pid:1775480] [1;34m||| starting console tests/autoyast/console.pm[0m
+[2026-10-15T07:44:00.275360Z] [debug] [pid:1775480] [1;34m||| starting login tests/autoyast/login.pm[0m
+[2026-10-15T07:44:03.955779Z] [debug] [pid:1775480] [1;34m||| starting repos tests/autoyast/repos.pm[0m
+[2026-10-15T07:44:36.377208Z] [debug] [pid:1775480] [1;34m||| starting clone tests/autoyast/clone.pm[0m
+[2026-10-15T07:45:51.964266Z] [debug] [pid:1775480] [1;34m||| starting logs tests/autoyast/logs.pm[0m
+[2026-10-15T07:46:17.483476Z] [debug] [pid:1775480] [1;34m||| starting autoyast_reboot tests/autoyast/autoyast_reboot.pm[0m
+[2026-10-15T07:46:17.812674Z] [debug] [pid:1775480] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:46:26.502080Z] [debug] [pid:1775480] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:47:03.464235Z] [debug] [pid:1775480] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:47:05.666933Z] [debug] [pid:1775480] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T07:47:05.775732Z] [debug] [pid:1775480] [1;34m||| starting force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:50:15.078349Z] [debug] [pid:1775480] [1;34m||| starting check_selinux_fails tests/console/check_selinux_fails.pm[0m
+[2026-10-15T07:50:15.212156Z] [debug] [pid:1775480] [1;34m||| starting zypper_clear_repos tests/update/zypper_clear_repos.pm[0m
+[2026-10-15T07:50:15.897110Z] [debug] [pid:1775480] [1;34m||| starting zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:50:17.078197Z] [debug] [pid:1775480] [1;34m||| starting zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:50:30.028292Z] [debug] [pid:1775480] [1;34m||| starting grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T07:50:34.285925Z] [debug] [pid:1775480] [1;34m||| starting autoyast_smoke tests/console/autoyast_smoke.pm[0m

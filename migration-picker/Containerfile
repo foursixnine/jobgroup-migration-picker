@@ -1,0 +1,11 @@
+FROM registry.opensuse.org/devel/openqa/containers/opensuse/openqa_devel:latest
+
+WORKDIR /app
+
+# Copy application code into image (can also be bind-mounted at runtime for instant iteration)
+COPY app /app
+
+EXPOSE 8081
+
+ENTRYPOINT ["python3", "/app/server.py"]
+CMD ["--host", "0.0.0.0", "--port", "8081"]

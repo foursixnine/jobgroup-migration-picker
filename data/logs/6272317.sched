@@ -1,0 +1,58 @@
+[2026-10-15T07:31:12.058005Z] [debug] [pid:3833415] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:31:12.058835Z] [debug] [pid:3833415] [37mscheduling setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:31:12.059417Z] [debug] [pid:3833415] [37mscheduling accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:31:12.059861Z] [debug] [pid:3833415] [37mscheduling disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:31:12.060532Z] [debug] [pid:3833415] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:31:12.061129Z] [debug] [pid:3833415] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:31:12.061574Z] [debug] [pid:3833415] [37mscheduling select_role_desktop_with_KDE_plasma tests/installation/system_role/select_role_desktop_with_KDE_plasma.pm[0m
+[2026-10-15T07:31:12.062372Z] [debug] [pid:3833415] [37mscheduling no_root tests/installation/partitioning/warning/no_root.pm[0m
+[2026-10-15T07:31:12.063157Z] [debug] [pid:3833415] [37mscheduling snapshots_small_root tests/installation/partitioning/warning/snapshots_small_root.pm[0m
+[2026-10-15T07:31:12.064013Z] [debug] [pid:3833415] [37mscheduling no_boot tests/installation/partitioning/warning/no_boot.pm[0m
+[2026-10-15T07:31:12.064817Z] [debug] [pid:3833415] [37mscheduling boot_small_for_kernel tests/installation/partitioning/warning/boot_small_for_kernel.pm[0m
+[2026-10-15T07:31:12.065642Z] [debug] [pid:3833415] [37mscheduling bios_boot_small_for_bootloader tests/installation/partitioning/warning/bios_boot_small_for_bootloader.pm[0m
+[2026-10-15T07:31:12.066426Z] [debug] [pid:3833415] [37mscheduling prep_small tests/installation/partitioning/warning/prep_small.pm[0m
+[2026-10-15T07:31:12.067229Z] [debug] [pid:3833415] [37mscheduling zipl_small tests/installation/partitioning/warning/zipl_small.pm[0m
+[2026-10-15T07:31:12.068030Z] [debug] [pid:3833415] [37mscheduling rootfs_small tests/installation/partitioning/warning/rootfs_small.pm[0m
+[2026-10-15T07:31:12.068495Z] [debug] [pid:3833415] [37mscheduling accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:31:12.068926Z] [debug] [pid:3833415] [37mscheduling accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:31:12.069545Z] [debug] [pid:3833415] [37mscheduling default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:31:12.070912Z] [debug] [pid:3833415] [37mscheduling installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:31:12.071397Z] [debug] [pid:3833415] [37mscheduling disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:31:12.071825Z] [debug] [pid:3833415] [37mscheduling launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:31:12.072244Z] [debug] [pid:3833415] [37mscheduling confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:31:12.072878Z] [debug] [pid:3833415] [37mscheduling perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:31:12.073975Z] [debug] [pid:3833415] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:31:12.074411Z] [debug] [pid:3833415] [37mscheduling confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:31:12.075686Z] [debug] [pid:3833415] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:31:12.076741Z] [debug] [pid:3833415] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:31:12.077610Z] [debug] [pid:3833415] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:31:12.083560Z] [debug] [pid:3833415] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:31:17.575720Z] [debug] [pid:3833919] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:34:13.339968Z] [debug] [pid:3833919] [1;34m||| starting setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:35:20.227236Z] [debug] [pid:3833919] [1;34m||| starting accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:35:23.829689Z] [debug] [pid:3833919] [1;34m||| starting disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:35:33.102803Z] [debug] [pid:3833919] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:35:36.232211Z] [debug] [pid:3833919] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:36:18.713676Z] [debug] [pid:3833919] [1;34m||| starting select_role_desktop_with_KDE_plasma tests/installation/system_role/select_role_desktop_with_KDE_plasma.pm[0m
+[2026-10-15T07:36:24.791524Z] [debug] [pid:3833919] [1;34m||| starting no_root tests/installation/partitioning/warning/no_root.pm[0m
+[2026-10-15T07:36:47.509956Z] [debug] [pid:3833919] [1;34m||| starting snapshots_small_root tests/installation/partitioning/warning/snapshots_small_root.pm[0m
+[2026-10-15T07:37:16.242061Z] [debug] [pid:3833919] [1;34m||| starting no_boot tests/installation/partitioning/warning/no_boot.pm[0m
+[2026-10-15T07:37:44.953894Z] [debug] [pid:3833919] [1;34m||| starting boot_small_for_kernel tests/installation/partitioning/warning/boot_small_for_kernel.pm[0m
+[2026-10-15T07:38:37.743858Z] [debug] [pid:3833919] [1;34m||| starting bios_boot_small_for_bootloader tests/installation/partitioning/warning/bios_boot_small_for_bootloader.pm[0m
+[2026-10-15T07:39:26.546637Z] [debug] [pid:3833919] [1;34m||| starting prep_small tests/installation/partitioning/warning/prep_small.pm[0m
+[2026-10-15T07:40:15.328610Z] [debug] [pid:3833919] [1;34m||| starting zipl_small tests/installation/partitioning/warning/zipl_small.pm[0m
+[2026-10-15T07:41:09.150206Z] [debug] [pid:3833919] [1;34m||| starting rootfs_small tests/installation/partitioning/warning/rootfs_small.pm[0m
+[2026-10-15T07:41:58.963845Z] [debug] [pid:3833919] [1;34m||| starting accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:42:02.032391Z] [debug] [pid:3833919] [1;34m||| starting accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:42:11.129147Z] [debug] [pid:3833919] [1;34m||| starting default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:42:26.465704Z] [debug] [pid:3833919] [1;34m||| starting installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:42:44.248349Z] [debug] [pid:3833919] [1;34m||| starting disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:42:56.352663Z] [debug] [pid:3833919] [1;34m||| starting launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:42:58.423931Z] [debug] [pid:3833919] [1;34m||| starting confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:43:01.510673Z] [debug] [pid:3833919] [1;34m||| starting perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:49:45.418863Z] [debug] [pid:3833919] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:50:25.554158Z] [debug] [pid:3833919] [1;34m||| starting confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:50:28.624041Z] [debug] [pid:3833919] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:50:37.324172Z] [debug] [pid:3833919] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:51:47.522197Z] [debug] [pid:3833919] [1;34m||| starting opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:52:55.684800Z] [debug] [pid:3833919] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m

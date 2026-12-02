@@ -1,0 +1,5 @@
+[2026-10-15T08:22:35.132614Z] [debug] [pid:1884759] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:22:35.138340Z] [debug] [pid:1884759] [37mscheduling host_configuration tests/containers/host_configuration.pm[0m
+[2026-10-15T08:22:35.141111Z] [debug] [pid:1884759] [37mscheduling bci_prepare tests/containers/bci_prepare.pm[0m
+[2026-10-15T08:22:35.142427Z] [debug] [pid:1884759] [37mscheduling bci_test_podman tests/containers/bci_test.pm[0m
+[2026-10-15T08:22:35.143378Z] [debug] [pid:1884759] [37mscheduling bci_logs tests/containers/bci_logs.pm[0m

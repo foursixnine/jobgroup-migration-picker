@@ -1,0 +1,9 @@
+[2026-10-15T10:13:21.837595Z] [debug] [pid:2718117] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T10:13:21.839512Z] [debug] [pid:2718117] [37mscheduling agama tests/installation/agama.pm[0m
+[2026-10-15T10:13:21.840431Z] [debug] [pid:2718117] [37mscheduling agama_reboot tests/installation/agama_reboot.pm[0m
+[2026-10-15T10:13:21.841561Z] [debug] [pid:2718117] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T10:13:21.842067Z] [debug] [pid:2718117] [37mscheduling boot_encrypt tests/installation/boot_encrypt.pm[0m
+[2026-10-15T10:13:21.842994Z] [debug] [pid:2718117] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T10:13:21.844303Z] [debug] [pid:2718117] [37mscheduling validate_lvm tests/console/validate_lvm.pm[0m
+[2026-10-15T10:13:21.845814Z] [debug] [pid:2718117] [37mscheduling validate_encrypt tests/console/validate_encrypt.pm[0m
+[2026-10-15T10:13:21.846524Z] [debug] [pid:2718117] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m

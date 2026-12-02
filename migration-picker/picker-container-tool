@@ -1,0 +1,220 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+IMAGE_NAME="${IMAGE_NAME:-agama-migration-picker:latest}"
+CONTAINER_NAME="${CONTAINER_NAME:-agama-migration-picker-app}"
+NETWORK_NAME="${NETWORK_NAME:-agama-picker-net}"
+DNS_SERVER="${DNS_SERVER:-192.168.178.1}"
+HOST_PORT="${HOST_PORT:-8081}"
+BASE_URL="http://127.0.0.1:${HOST_PORT}"
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
+cd "${SCRIPT_DIR}"
+
+ensure_network() {
+  if ! podman network exists "${NETWORK_NAME}" 2>/dev/null; then
+    echo "[tool] Creating container network '${NETWORK_NAME}' (public internet via ${DNS_SERVER})..."
+    podman network create --dns "${DNS_SERVER}" "${NETWORK_NAME}" >/dev/null
+  fi
+}
+
+cmd_build() {
+  ensure_network
+  echo "[tool] Building container image '${IMAGE_NAME}'..."
+  podman build --network "${NETWORK_NAME}" -t "${IMAGE_NAME}" -f Containerfile .
+  echo "[tool] Image built successfully: ${IMAGE_NAME}"
+}
+
+cmd_start() {
+  ensure_network
+
+  if podman container exists "${CONTAINER_NAME}" 2>/dev/null; then
+    if [ "$(podman container inspect -f '{{.State.Running}}' "${CONTAINER_NAME}" 2>/dev/null)" = "true" ]; then
+      echo "[tool] Container '${CONTAINER_NAME}' is already running."
+      echo "[tool] Accessible at: ${BASE_URL}"
+      return 0
+    fi
+    echo "[tool] Removing existing stopped container '${CONTAINER_NAME}'..."
+    podman rm -f "${CONTAINER_NAME}" >/dev/null 2>&1 || true
+  fi
+
+  echo "[tool] Starting '${CONTAINER_NAME}' on network '${NETWORK_NAME}' (bound to 127.0.0.1:${HOST_PORT})..."
+  podman run -d \
+    --name "${CONTAINER_NAME}" \
+    --network "${NETWORK_NAME}" \
+    --dns "${DNS_SERVER}" \
+    -p "127.0.0.1:${HOST_PORT}:8081" \
+    -v "${SCRIPT_DIR}/app:/app:Z" \
+    -v "${REPO_ROOT}/docs:/data/docs:Z" \
+    -v "${REPO_ROOT}/job_groups:/data/job_groups:Z" \
+    -v "${REPO_ROOT}/opensuse-tumbleweed-templates.json:/data/opensuse-tumbleweed-templates.json:ro" \
+    "${IMAGE_NAME}" >/dev/null
+
+  echo -n "[tool] Waiting for service to become ready..."
+  for _ in $(seq 1 30); do
+    if curl -s -f -o /dev/null "${BASE_URL}/api/status" 2>/dev/null; then
+      echo " ready."
+      cmd_status
+      return 0
+    fi
+    echo -n "."
+    sleep 0.5
+  done
+
+  echo " timeout."
+  echo "[tool] Warning: Service did not report ready within timeout. Check logs with: $0 logs"
+  return 1
+}
+
+cmd_stop() {
+  if podman container exists "${CONTAINER_NAME}" 2>/dev/null; then
+    echo "[tool] Stopping and removing container '${CONTAINER_NAME}'..."
+    podman rm -f "${CONTAINER_NAME}" >/dev/null
+    echo "[tool] Container stopped."
+  else
+    echo "[tool] Container '${CONTAINER_NAME}' does not exist."
+  fi
+}
+
+cmd_restart() {
+  cmd_stop
+  cmd_start
+}
+
+cmd_status() {
+  if ! podman container exists "${CONTAINER_NAME}" 2>/dev/null; then
+    echo "[tool] Container '${CONTAINER_NAME}' is not running."
+    return 1
+  fi
+
+  local running
+  running="$(podman container inspect -f '{{.State.Running}}' "${CONTAINER_NAME}" 2>/dev/null || echo "false")"
+  echo "=================================================="
+  echo " Container Name:    ${CONTAINER_NAME}"
+  echo " Running:           ${running}"
+  echo " Network:           ${NETWORK_NAME} (DNS ${DNS_SERVER})"
+  echo " Host Bind:         127.0.0.1:${HOST_PORT}"
+  echo " Base URL:          ${BASE_URL}"
+  echo " Status URL:        ${BASE_URL}/api/status"
+  echo " Scenarios URL:     ${BASE_URL}/api/scenarios"
+  echo "=================================================="
+
+  if [ "${running}" = "true" ]; then
+    echo -n "[tool] Health check: "
+    if curl -s "${BASE_URL}/api/status" | grep -q "ok"; then
+      echo "OK (Service active)"
+    else
+      echo "FAIL (Service not responding correctly)"
+      return 1
+    fi
+  fi
+}
+
+cmd_logs() {
+  if ! podman container exists "${CONTAINER_NAME}" 2>/dev/null; then
+    echo "[tool] Container '${CONTAINER_NAME}' does not exist."
+    return 1
+  fi
+  podman logs "$@" "${CONTAINER_NAME}"
+}
+
+cmd_exec() {
+  ensure_network
+  if podman container exists "${CONTAINER_NAME}" 2>/dev/null && \
+     [ "$(podman container inspect -f '{{.State.Running}}' "${CONTAINER_NAME}" 2>/dev/null)" = "true" ]; then
+    podman exec "${CONTAINER_NAME}" "$@"
+  else
+    podman run --rm \
+      --network "${NETWORK_NAME}" \
+      --dns "${DNS_SERVER}" \
+      -v "${SCRIPT_DIR}/app:/app:Z" \
+      -v "${REPO_ROOT}/docs:/data/docs:Z" \
+      -v "${REPO_ROOT}/job_groups:/data/job_groups:Z" \
+      -v "${REPO_ROOT}/opensuse-tumbleweed-templates.json:/data/opensuse-tumbleweed-templates.json:ro" \
+      --entrypoint "" \
+      "${IMAGE_NAME}" "$@"
+  fi
+}
+
+cmd_curl() {
+  local target="${1:-/}"
+  shift || true
+  if [[ "${target}" != http* ]]; then
+    if [[ "${target}" != /* ]]; then
+      target="/${target}"
+    fi
+    target="${BASE_URL}${target}"
+  fi
+  curl -s -i "$@" "${target}"
+}
+
+cmd_test() {
+  echo "[tool] Running verification tests on ${BASE_URL}..."
+  echo -n "1. GET /api/status: "
+  local status_res
+  status_res="$(curl -s "${BASE_URL}/api/status")"
+  if echo "${status_res}" | grep -q "ok"; then
+    echo "PASS (${status_res})"
+  else
+    echo "FAIL: ${status_res}"
+    return 1
+  fi
+
+  echo -n "2. GET /api/scenarios: "
+  if python3 -c "import urllib.request; assert b'\"items\"' in urllib.request.urlopen('${BASE_URL}/api/scenarios', timeout=5).read()"; then
+    echo "PASS"
+  else
+    echo "FAIL"
+    return 1
+  fi
+
+  echo -n "3. GET / (UI HTML): "
+  if python3 -c "import urllib.request; assert b'<!doctype html>' in urllib.request.urlopen('${BASE_URL}/', timeout=5).read().lower()"; then
+    echo "PASS"
+  else
+    echo "FAIL"
+    return 1
+  fi
+
+  echo "[tool] All verification tests passed!"
+}
+
+cmd_help() {
+  cat <<EOF
+Usage: $0 <command> [arguments]
+
+Commands:
+  build       Build the Podman container image
+  start       Start the container on network '${NETWORK_NAME}' (127.0.0.1:${HOST_PORT})
+  stop        Stop and remove the container
+  restart     Restart the container
+  status      Show container status and endpoint health
+  logs        Show container logs
+  exec        Run a command inside the container
+  test        Execute endpoint verification checks
+  curl        Make HTTP request to the running application
+  help        Display this help message
+EOF
+}
+
+ACTION="${1:-help}"
+shift || true
+
+case "${ACTION}" in
+  build)   cmd_build "$@" ;;
+  start)   cmd_start "$@" ;;
+  stop)    cmd_stop "$@" ;;
+  restart) cmd_restart "$@" ;;
+  status)  cmd_status "$@" ;;
+  logs)    cmd_logs "$@" ;;
+  exec)    cmd_exec "$@" ;;
+  test)    cmd_test "$@" ;;
+  curl)    cmd_curl "$@" ;;
+  help)    cmd_help ;;
+  *)
+    echo "[tool] Unknown command: ${ACTION}" >&2
+    cmd_help
+    exit 1
+    ;;
+esac

@@ -1,0 +1,9 @@
+[2026-10-15T08:30:11.455781Z] [debug] [pid:3888994] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:30:11.457125Z] [debug] [pid:3888994] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:30:11.458502Z] [debug] [pid:3888994] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:30:11.459152Z] [debug] [pid:3888994] [37mscheduling inkscape tests/x11/inkscape.pm[0m
+[2026-10-15T08:30:11.459746Z] [debug] [pid:3888994] [37mscheduling gimp tests/x11/gimp.pm[0m
+[2026-10-15T08:30:11.460515Z] [debug] [pid:3888994] [37mscheduling vlc tests/x11/vlc.pm[0m
+[2026-10-15T08:30:11.461114Z] [debug] [pid:3888994] [37mscheduling glxgears tests/x11/glxgears.pm[0m
+[2026-10-15T08:30:11.461893Z] [debug] [pid:3888994] [37mscheduling graphicsMagick tests/x11/graphicsMagick.pm[0m
+[2026-10-15T08:30:11.462827Z] [debug] [pid:3888994] [37mscheduling exiv2 tests/x11/exiv2.pm[0m

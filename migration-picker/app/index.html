@@ -1,0 +1,1508 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Agama Migration Picker · openSUSE Tumbleweed x86_64</title>
+  <style>
+    @layer reset, tokens, base, layout, components;
+
+    @layer reset {
+      *, *::before, *::after {
+        box-sizing: border-box;
+        min-inline-size: 0;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        color-scheme: light dark;
+        scrollbar-gutter: stable;
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+        interpolate-size: allow-keywords;
+      }
+
+      body {
+        min-block-size: 100svh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      h1, h2, h3, h4 {
+        text-wrap: balance;
+      }
+
+      p, li, dd {
+        text-wrap: pretty;
+      }
+
+      button, input, select, textarea {
+        font: inherit;
+        color: inherit;
+      }
+
+      table {
+        border-collapse: collapse;
+        inline-size: 100%;
+      }
+    }
+
+    @layer tokens {
+      :root {
+        --bg-canvas: light-dark(oklch(0.982 0.004 250), oklch(0.145 0.012 255));
+        --bg-surface: light-dark(oklch(1 0 none), oklch(0.19 0.014 255));
+        --bg-elevated: light-dark(oklch(0.962 0.006 250), oklch(0.228 0.016 255));
+        --bg-subtle: light-dark(oklch(0.942 0.008 250), oklch(0.258 0.018 255));
+
+        --text-primary: light-dark(oklch(0.18 0.015 255), oklch(0.955 0.006 255));
+        --text-secondary: light-dark(oklch(0.41 0.018 255), oklch(0.75 0.012 255));
+        --text-muted: light-dark(oklch(0.54 0.015 255), oklch(0.61 0.012 255));
+
+        --border-subtle: light-dark(oklch(0.89 0.008 250), oklch(0.285 0.016 255));
+        --border-strong: light-dark(oklch(0.79 0.014 250), oklch(0.38 0.02 255));
+
+        --accent-brand: light-dark(oklch(0.51 0.165 152), oklch(0.72 0.165 152));
+        --accent-agama: light-dark(oklch(0.50 0.17 152), oklch(0.73 0.16 152));
+        --accent-offline: light-dark(oklch(0.51 0.18 265), oklch(0.74 0.155 265));
+        --accent-warn: light-dark(oklch(0.56 0.165 68), oklch(0.78 0.155 75));
+        --accent-danger: light-dark(oklch(0.53 0.195 25), oklch(0.73 0.175 25));
+        --accent-info: light-dark(oklch(0.52 0.16 238), oklch(0.74 0.14 238));
+        --accent-neutral: light-dark(oklch(0.50 0.02 250), oklch(0.68 0.02 250));
+
+        --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        --font-mono: ui-monospace, "Cascadia Code", "Fira Code", Menlo, Consolas, monospace;
+
+        --text-xs: clamp(0.73rem, 0.7rem + 0.12vw, 0.79rem);
+        --text-sm: clamp(0.82rem, 0.79rem + 0.15vw, 0.89rem);
+        --text-base: clamp(0.92rem, 0.89rem + 0.18vw, 1rem);
+        --text-lg: clamp(1.08rem, 1.02rem + 0.3vw, 1.24rem);
+        --text-xl: clamp(1.32rem, 1.2rem + 0.55vw, 1.68rem);
+
+        --radius-sm: 0.375rem;
+        --radius-md: 0.625rem;
+        --radius-lg: 0.875rem;
+        --radius-pill: 999rem;
+
+        --space-1: 0.25rem;
+        --space-2: 0.5rem;
+        --space-3: 0.75rem;
+        --space-4: 1rem;
+        --space-5: 1.25rem;
+        --space-6: 1.5rem;
+        --space-8: 2rem;
+      }
+    }
+
+    @layer base {
+      body {
+        background-color: var(--bg-canvas);
+        color: var(--text-primary);
+        font-family: var(--font-sans);
+        font-size: var(--text-base);
+        line-height: 1.5;
+      }
+
+      code, pre, .mono {
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .num {
+        font-variant-numeric: tabular-nums;
+      }
+
+      a {
+        color: var(--accent-info);
+        text-decoration-thickness: 0.08em;
+        text-underline-offset: 0.18em;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--accent-brand);
+        outline-offset: 2px;
+      }
+    }
+
+    @layer layout {
+      .app-shell {
+        inline-size: min(100% - 2rem, 98rem);
+        margin-inline: auto;
+        padding-block: var(--space-5) 6.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-5);
+      }
+
+      .hero-header {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-lg);
+        padding-block: var(--space-5);
+        padding-inline: var(--space-6);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: var(--space-4);
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 13.5rem), 1fr));
+        gap: var(--space-3);
+      }
+
+      .control-panel {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-lg);
+        padding-block: var(--space-4);
+        padding-inline: var(--space-5);
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-4);
+        position: sticky;
+        inset-block-start: var(--space-2);
+        z-index: 20;
+        box-shadow: 0 8px 24px -12px color-mix(in oklch, var(--text-primary) 16%, transparent);
+      }
+
+      .scenario-list {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-3);
+      }
+    }
+
+    @layer components {
+      .brand-kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--space-2);
+        font-size: var(--text-xs);
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent-brand);
+        margin-block-end: var(--space-1);
+      }
+
+      .hero-title {
+        font-size: var(--text-xl);
+        font-weight: 750;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+      }
+
+      .hero-subtitle {
+        color: var(--text-secondary);
+        font-size: var(--text-sm);
+        max-inline-size: 74ch;
+        margin-block-start: var(--space-2);
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--space-2);
+      }
+
+      .stat-card {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-inline-start-width: 4px;
+        border-radius: var(--radius-md);
+        padding-block: var(--space-3);
+        padding-inline: var(--space-4);
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-1);
+        cursor: pointer;
+        text-align: start;
+      }
+
+      .stat-card[data-active="true"] {
+        background-color: color-mix(in oklch, var(--card-accent, var(--accent-brand)) 11%, var(--bg-surface));
+        border-color: var(--card-accent, var(--accent-brand));
+      }
+
+      .stat-card-value {
+        font-size: var(--text-xl);
+        font-weight: 750;
+        font-variant-numeric: tabular-nums;
+        line-height: 1.1;
+      }
+
+      .stat-card-label {
+        font-size: var(--text-xs);
+        font-weight: 650;
+        color: var(--text-secondary);
+      }
+
+      .stat-card-hint {
+        font-size: var(--text-xs);
+        color: var(--text-muted);
+      }
+
+      .tabs-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-2);
+        border-block-end: 1px solid var(--border-subtle);
+        padding-block-end: var(--space-3);
+      }
+
+      .tab-btn {
+        background-color: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-pill);
+        padding-block: 0.4rem;
+        padding-inline: 0.9rem;
+        font-size: var(--text-sm);
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: var(--space-2);
+      }
+
+      .tab-btn[aria-selected="true"] {
+        background-color: var(--accent-brand);
+        border-color: var(--accent-brand);
+        color: oklch(0.99 0 none);
+      }
+
+      .tab-count {
+        font-size: var(--text-xs);
+        font-variant-numeric: tabular-nums;
+        padding-inline: 0.45rem;
+        padding-block: 0.05rem;
+        border-radius: var(--radius-pill);
+        background-color: color-mix(in oklch, currentColor 16%, transparent);
+      }
+
+      .filters-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--space-3);
+      }
+
+      .filter-group {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--space-2);
+        flex: 1 1 28rem;
+      }
+
+      .search-input, .select-ctrl, .text-ctrl {
+        background-color: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-sm);
+        padding-block: 0.42rem;
+        padding-inline: 0.7rem;
+        font-size: var(--text-sm);
+      }
+
+      .search-input {
+        flex: 1 1 16rem;
+        min-inline-size: 13rem;
+      }
+
+      .chip-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-2);
+      }
+
+      .filter-chip {
+        background-color: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-pill);
+        padding-block: 0.25rem;
+        padding-inline: 0.68rem;
+        font-size: var(--text-xs);
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+      }
+
+      .filter-chip[data-selected="true"] {
+        background-color: color-mix(in oklch, var(--chip-color, var(--accent-info)) 18%, var(--bg-surface));
+        border-color: var(--chip-color, var(--accent-info));
+        color: var(--chip-color, var(--accent-info));
+      }
+
+      .btn {
+        background-color: var(--bg-elevated);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        padding-block: 0.44rem;
+        padding-inline: 0.85rem;
+        font-size: var(--text-sm);
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        white-space: nowrap;
+      }
+
+      .btn-primary {
+        background-color: var(--accent-brand);
+        border-color: var(--accent-brand);
+        color: oklch(0.99 0 none);
+      }
+
+      .btn-offline {
+        background-color: color-mix(in oklch, var(--accent-offline) 16%, var(--bg-surface));
+        border-color: var(--accent-offline);
+        color: var(--accent-offline);
+      }
+
+      .btn-warn {
+        background-color: color-mix(in oklch, var(--accent-warn) 16%, var(--bg-surface));
+        border-color: var(--accent-warn);
+        color: var(--accent-warn);
+      }
+
+      .btn-danger {
+        background-color: color-mix(in oklch, var(--accent-danger) 15%, var(--bg-surface));
+        border-color: var(--accent-danger);
+        color: var(--accent-danger);
+      }
+
+      .btn-sm {
+        padding-block: 0.28rem;
+        padding-inline: 0.6rem;
+        font-size: var(--text-xs);
+      }
+
+      .scenario-card {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-inline-start: 4px solid var(--row-accent, var(--border-strong));
+        border-radius: var(--radius-md);
+        overflow: clip;
+      }
+
+      .scenario-card[data-modified="true"] {
+        box-shadow: 0 0 0 1px var(--accent-brand);
+      }
+
+      .scenario-main {
+        padding-block: var(--space-3);
+        padding-inline: var(--space-4);
+        display: grid;
+        grid-template-columns: auto minmax(15rem, 1.5fr) minmax(14rem, 1.4fr) minmax(22rem, 2fr);
+        align-items: center;
+        gap: var(--space-3);
+      }
+
+      @media (max-width: 72rem) {
+        .scenario-main {
+          grid-template-columns: auto 1fr;
+        }
+      }
+
+      .scenario-identity {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+      }
+
+      .scenario-title-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--space-2);
+      }
+
+      .scenario-name {
+        font-family: var(--font-mono);
+        font-weight: 700;
+        font-size: var(--text-base);
+        overflow-wrap: anywhere;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        padding-block: 0.14rem;
+        padding-inline: 0.5rem;
+        border-radius: var(--radius-pill);
+        font-size: var(--text-xs);
+        font-weight: 650;
+        font-variant-numeric: tabular-nums;
+        background-color: color-mix(in oklch, var(--badge-color, var(--accent-neutral)) 15%, var(--bg-surface));
+        color: var(--badge-color, var(--text-secondary));
+        border: 1px solid color-mix(in oklch, var(--badge-color, var(--accent-neutral)) 35%, transparent);
+      }
+
+      .scenario-context {
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+        font-size: var(--text-xs);
+        color: var(--text-secondary);
+      }
+
+      .scenario-controls {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-end;
+        gap: var(--space-2);
+      }
+
+      .action-segmented {
+        display: inline-flex;
+        flex-wrap: wrap;
+        background-color: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-sm);
+        padding: 0.15rem;
+        gap: 0.15rem;
+      }
+
+      .seg-btn {
+        border: none;
+        background: transparent;
+        padding-block: 0.28rem;
+        padding-inline: 0.55rem;
+        border-radius: calc(var(--radius-sm) - 0.1rem);
+        font-size: var(--text-xs);
+        font-weight: 650;
+        cursor: pointer;
+        color: var(--text-secondary);
+      }
+
+      .seg-btn[data-active="true"][data-val="agama-installer"] {
+        background-color: var(--accent-agama);
+        color: oklch(0.99 0 none);
+      }
+
+      .seg-btn[data-active="true"][data-val="offline-installer"] {
+        background-color: var(--accent-offline);
+        color: oklch(0.99 0 none);
+      }
+
+      .seg-btn[data-active="true"][data-val="keep-dvd-net"] {
+        background-color: var(--accent-warn);
+        color: oklch(0.99 0 none);
+      }
+
+      .seg-btn[data-active="true"][data-val="drop"] {
+        background-color: var(--accent-danger);
+        color: oklch(0.99 0 none);
+      }
+
+      .scenario-details {
+        border-block-start: 1px solid var(--border-subtle);
+        background-color: var(--bg-elevated);
+      }
+
+      .scenario-details summary {
+        padding-block: 0.45rem;
+        padding-inline: var(--space-4);
+        font-size: var(--text-xs);
+        font-weight: 600;
+        color: var(--text-secondary);
+        cursor: pointer;
+        user-select: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .details-body {
+        padding-block: var(--space-3) var(--space-4);
+        padding-inline: var(--space-4);
+        border-block-start: 1px solid var(--border-subtle);
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+        gap: var(--space-4);
+      }
+
+      .code-box {
+        background-color: var(--bg-canvas);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-sm);
+        padding-block: var(--space-3);
+        padding-inline: var(--space-3);
+        font-family: var(--font-mono);
+        font-size: var(--text-xs);
+        overflow-x: auto;
+        white-space: pre;
+        line-height: 1.45;
+      }
+
+      .sticky-footer {
+        position: fixed;
+        inset-block-end: 0;
+        inset-inline: 0;
+        background-color: color-mix(in oklch, var(--bg-surface) 92%, transparent);
+        backdrop-filter: blur(10px);
+        border-block-start: 1px solid var(--border-strong);
+        padding-block: var(--space-3);
+        padding-inline: var(--space-5);
+        z-index: 30;
+      }
+
+      .footer-inner {
+        inline-size: min(100%, 98rem);
+        margin-inline: auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--space-3);
+      }
+
+      .drawer-backdrop {
+        position: fixed;
+        inset: 0;
+        background-color: oklch(0.1 0 none / 0.55);
+        z-index: 50;
+        display: flex;
+        justify-content: flex-end;
+      }
+
+      .drawer-backdrop[hidden] {
+        display: none;
+      }
+
+      .drawer-panel {
+        inline-size: min(100%, 58rem);
+        block-size: 100svh;
+        background-color: var(--bg-surface);
+        border-inline-start: 1px solid var(--border-strong);
+        display: flex;
+        flex-direction: column;
+        overflow: clip;
+      }
+
+      .drawer-header {
+        padding-block: var(--space-4);
+        padding-inline: var(--space-5);
+        border-block-end: 1px solid var(--border-subtle);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--space-3);
+      }
+
+      .drawer-body {
+        padding-block: var(--space-4);
+        padding-inline: var(--space-5);
+        overflow-y: auto;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-4);
+      }
+
+      .drawer-footer {
+        padding-block: var(--space-3);
+        padding-inline: var(--space-5);
+        border-block-start: 1px solid var(--border-subtle);
+        background-color: var(--bg-elevated);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--space-3);
+      }
+
+      .diff-add {
+        color: var(--accent-agama);
+      }
+
+      .diff-del {
+        color: var(--accent-danger);
+      }
+
+      .toast-banner {
+        padding-block: var(--space-2);
+        padding-inline: var(--space-3);
+        border-radius: var(--radius-sm);
+        font-size: var(--text-sm);
+        font-weight: 600;
+        background-color: color-mix(in oklch, var(--accent-agama) 18%, var(--bg-surface));
+        border: 1px solid var(--accent-agama);
+        color: var(--accent-agama);
+      }
+
+      @media (hover: hover) and (pointer: fine) {
+        .stat-card:hover {
+          border-color: var(--card-accent, var(--accent-brand));
+        }
+        .btn:hover, .filter-chip:hover, .tab-btn:hover {
+          filter: brightness(1.06);
+        }
+        .seg-btn:hover:not([data-active="true"]) {
+          background-color: var(--bg-subtle);
+          color: var(--text-primary);
+        }
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .stat-card, .btn, .tab-btn, .filter-chip, .seg-btn {
+          transition: background-color 140ms ease-out, border-color 140ms ease-out, color 140ms ease-out;
+        }
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero-header">
+      <div>
+        <div class="brand-kicker">openQA Migration Decision Studio · Build 20261014</div>
+        <h1 class="hero-title">Tumbleweed x86_64 DVD/NET → Agama &amp; Offline Installer Picker</h1>
+        <p class="hero-subtitle">
+          Interactive review for ambiguous YaST/libyui HDD tests, missing AppArmor jsonnet profiles, HDD publisher clashes,
+          <code>OFFLINE_SUT</code> routing, and remaining <code>opensuse_development.yaml</code> DVD scenarios.
+        </p>
+      </div>
+      <div class="hero-actions">
+        <button type="button" class="btn" id="btn-reset-defaults" title="Reset all choices to current staging defaults">
+          Reset to Current Staging
+        </button>
+        <button type="button" class="btn btn-primary" id="btn-open-preview">
+          Live YAML Diff &amp; Apply (<span class="num" id="header-mod-count">0</span>)
+        </button>
+      </div>
+    </header>
+
+    <section class="stats-grid" aria-label="Ambiguity and Risk Categories">
+      <button type="button" class="stat-card" data-risk-filter="all-needs-decision" style="--card-accent: var(--accent-warn)" data-active="true">
+        <span class="stat-card-value" id="stat-needs-decision">0</span>
+        <span class="stat-card-label">Needs Decision (Ambiguous &amp; Risky)</span>
+        <span class="stat-card-hint">All non-trivial migration items</span>
+      </button>
+      <button type="button" class="stat-card" data-risk-filter="ambiguous-yast" style="--card-accent: var(--accent-info)">
+        <span class="stat-card-value" id="stat-yast">0</span>
+        <span class="stat-card-label">Ambiguous YaST / libyui on HDD</span>
+        <span class="stat-card-hint">Can move to Agama parent + EXCLUDE_MODULES</span>
+      </button>
+      <button type="button" class="stat-card" data-risk-filter="high-risk" style="--card-accent: var(--accent-danger)">
+        <span class="stat-card-value" id="stat-high-risk">0</span>
+        <span class="stat-card-label">Risky Moves (AppArmor / Clashes)</span>
+        <span class="stat-card-hint">Missing upstream jsonnet or asset collision</span>
+      </button>
+      <button type="button" class="stat-card" data-risk-filter="dev-dvd" style="--card-accent: var(--accent-brand)">
+        <span class="stat-card-value" id="stat-dev-dvd">0</span>
+        <span class="stat-card-label">Remaining in Dev DVD</span>
+        <span class="stat-card-hint">wicked_*, iscsi_*, extra_gnome_software, etc.</span>
+      </button>
+      <button type="button" class="stat-card" data-risk-filter="offline-sut" style="--card-accent: var(--accent-offline)">
+        <span class="stat-card-value" id="stat-offline">0</span>
+        <span class="stat-card-label">Offline Installer Candidates</span>
+        <span class="stat-card-hint">OFFLINE_SUT / full media repository tests</span>
+      </button>
+      <button type="button" class="stat-card" data-risk-filter="ambiguous-jsonnet" style="--card-accent: var(--accent-warn)">
+        <span class="stat-card-value" id="stat-jsonnet">0</span>
+        <span class="stat-card-label">Needs INST_AUTO Jsonnet Profile</span>
+        <span class="stat-card-hint">26 installer-flow tests (xfs, gpt, nvme, etc.)</span>
+      </button>
+    </section>
+
+    <section class="control-panel" aria-label="View Tabs, Filters, and Bulk Actions">
+      <div class="tabs-row" role="tablist">
+        <button type="button" class="tab-btn" role="tab" data-tab="needs-decision" aria-selected="true">
+          Needs Decision: Ambiguous &amp; Risky <span class="tab-count" id="tab-count-needs">0</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" data-tab="staged-dev" aria-selected="false">
+          Staged in Development (<code>opensuse_development.yaml</code>) <span class="tab-count" id="tab-count-dev">0</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" data-tab="all" aria-selected="false">
+          All Scenarios <span class="tab-count" id="tab-count-all">0</span>
+        </button>
+      </div>
+
+      <div class="filters-row">
+        <div class="filter-group">
+          <input type="search" id="search-input" class="search-input" placeholder="Filter by testsuite name, parent image, module (e.g. yast2_gui, wicked, apparmor)..." />
+          <select id="filter-decision" class="select-ctrl" aria-label="Filter by chosen target">
+            <option value="">All Target Decisions</option>
+            <option value="agama-installer">Target: Move to agama-installer</option>
+            <option value="offline-installer">Target: Move to offline-installer</option>
+            <option value="keep-dvd-net">Target: Keep on DVD/NET</option>
+            <option value="drop">Target: Drop (Redundant)</option>
+            <option value="modified">Modified in this session</option>
+          </select>
+          <select id="filter-parent" class="select-ctrl" aria-label="Filter by root parent">
+            <option value="">All Parent Images</option>
+            <option value="create_hdd_textmode">Parent: create_hdd_textmode</option>
+            <option value="create_hdd_gnome">Parent: create_hdd_gnome</option>
+            <option value="create_hdd_kde">Parent: create_hdd_kde</option>
+            <option value="create_hdd_xfce">Parent: create_hdd_xfce</option>
+            <option value="create_hdd_minimalx">Parent: create_hdd_minimalx</option>
+            <option value="apparmor">Parent: *apparmor</option>
+            <option value="none">No HDD Parent (Installer / Foreign)</option>
+          </select>
+        </div>
+
+        <div class="chip-group" aria-label="Quick Preset Playbooks">
+          <button type="button" class="btn btn-sm" id="preset-move-yast" title="Move the 15 YaST/libyui HDD tests to Agama parents">
+            + Move 15 YaST HDD Tests
+          </button>
+          <button type="button" class="btn btn-sm" id="preset-move-dev-dvd" title="Move HDD-booting tests remaining in opensuse_development.yaml DVD to Agama">
+            + Move Dev DVD HDD Tests
+          </button>
+          <button type="button" class="btn btn-sm btn-warn" id="preset-park-apparmor" title="Unstage AppArmor tests that lack upstream jsonnet profiles">
+            Unstage Missing AppArmor
+          </button>
+        </div>
+      </div>
+
+      <div class="filters-row">
+        <div style="display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap;">
+          <label style="display: inline-flex; align-items: center; gap: 0.4rem; font-size: var(--text-sm); font-weight: 600; cursor: pointer;">
+            <input type="checkbox" id="select-all-visible" />
+            Select Visible (<span class="num" id="visible-count">0</span>)
+          </label>
+          <span style="font-size: var(--text-xs); color: var(--text-muted);" id="selected-status-text">0 rows checked</span>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap;">
+          <span style="font-size: var(--text-xs); color: var(--text-secondary); font-weight: 600;">Bulk apply to checked:</span>
+          <button type="button" class="btn btn-sm btn-primary" data-bulk-action="agama-installer">→ agama-installer</button>
+          <button type="button" class="btn btn-sm btn-offline" data-bulk-action="offline-installer">→ offline-installer</button>
+          <button type="button" class="btn btn-sm btn-warn" data-bulk-action="keep-dvd-net">Keep on DVD/NET</button>
+          <button type="button" class="btn btn-sm btn-danger" data-bulk-action="drop">Drop</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="scenario-list" id="scenario-list" aria-live="polite">
+      <div style="padding: var(--space-6); text-align: center; color: var(--text-secondary);">
+        Loading openQA Tumbleweed classification &amp; development staging data…
+      </div>
+    </section>
+  </main>
+
+  <footer class="sticky-footer">
+    <div class="footer-inner">
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4);">
+        <div>
+          <strong class="num" id="footer-agama-count">0</strong>
+          <span style="font-size: var(--text-xs); color: var(--text-secondary);">in agama-installer</span>
+        </div>
+        <div>
+          <strong class="num" id="footer-offline-count">0</strong>
+          <span style="font-size: var(--text-xs); color: var(--text-secondary);">in offline-installer</span>
+        </div>
+        <div>
+          <strong class="num" id="footer-keep-count">0</strong>
+          <span style="font-size: var(--text-xs); color: var(--text-secondary);">kept on DVD/NET</span>
+        </div>
+        <div>
+          <strong class="num" id="footer-mod-count" style="color: var(--accent-brand);">0</strong>
+          <span style="font-size: var(--text-xs); color: var(--text-secondary);">custom overrides</span>
+        </div>
+      </div>
+      <div style="display: flex; align-items: center; gap: var(--space-2);">
+        <button type="button" class="btn" id="footer-preview-btn">Preview YAML Diff</button>
+        <button type="button" class="btn btn-primary" id="footer-apply-btn">Save Decisions &amp; Apply to opensuse_development.yaml</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="preview-drawer" hidden>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <header class="drawer-header">
+        <div>
+          <h2 id="drawer-title" style="font-size: var(--text-lg); font-weight: 700;">Live YAML Diff &amp; Validation</h2>
+          <p style="font-size: var(--text-xs); color: var(--text-secondary);">
+            Target: <code>job_groups/opensuse_development.yaml</code> + <code>docs/data/user-decisions.json</code>
+          </p>
+        </div>
+        <button type="button" class="btn btn-sm" id="btn-close-drawer">Close (Esc)</button>
+      </header>
+      <div class="drawer-body">
+        <div id="drawer-validation-banner" class="toast-banner">
+          Validating with PyYAML safe_load…
+        </div>
+        <div id="drawer-apply-feedback" hidden></div>
+
+        <div>
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-block-end: var(--space-2);">
+            <h3 style="font-size: var(--text-sm); font-weight: 700;">Unified Diff against <code>job_groups/opensuse_development.yaml</code></h3>
+            <button type="button" class="btn btn-sm" id="btn-copy-diff">Copy Diff</button>
+          </div>
+          <pre class="code-box" id="drawer-diff-content"># Loading diff...</pre>
+        </div>
+
+        <div>
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-block-end: var(--space-2);">
+            <h3 style="font-size: var(--text-sm); font-weight: 700;">Generated YAML Scenarios Snippet</h3>
+            <button type="button" class="btn btn-sm" id="btn-copy-snippet">Copy YAML Snippet</button>
+          </div>
+          <pre class="code-box" id="drawer-snippet-content"># Loading snippet...</pre>
+        </div>
+      </div>
+      <footer class="drawer-footer">
+        <label style="display: inline-flex; align-items: center; gap: 0.45rem; font-size: var(--text-sm); font-weight: 600; cursor: pointer;">
+          <input type="checkbox" id="chk-write-dev-yaml" checked />
+          Write changes directly to <code>job_groups/opensuse_development.yaml</code>
+        </label>
+        <div style="display: flex; gap: var(--space-2);">
+          <button type="button" class="btn" id="btn-save-json-only">Save Decisions JSON Only</button>
+          <button type="button" class="btn btn-primary" id="btn-confirm-apply">Confirm &amp; Apply Changes</button>
+        </div>
+      </footer>
+    </aside>
+  </div>
+
+  <script>
+    (() => {
+      const state = {
+        items: [],
+        anchors: [],
+        machines: [],
+        activeTab: 'needs-decision',
+        riskFilter: 'all-needs-decision',
+        search: '',
+        decisionFilter: '',
+        parentFilter: '',
+        selectedNames: new Set(),
+        decisions: {},
+      };
+
+      const RISK_BADGE_META = {
+        'ambiguous-yast': { label: 'Ambiguous YaST / libyui HDD', color: 'var(--accent-info)' },
+        'high-risk': { label: 'High Risk / Clash / AppArmor', color: 'var(--accent-danger)' },
+        'offline-sut': { label: 'OFFLINE_SUT / Offline ISO', color: 'var(--accent-offline)' },
+        'dev-dvd': { label: 'In opensuse_development.yaml DVD', color: 'var(--accent-brand)' },
+        'ambiguous-jsonnet': { label: 'Needs INST_AUTO Jsonnet', color: 'var(--accent-warn)' },
+        'safe-move': { label: 'Clean HDD Move', color: 'var(--accent-agama)' },
+        'redundant': { label: 'Redundant', color: 'var(--accent-neutral)' },
+        'blocked': { label: 'Blocked (YaST/DVD)', color: 'var(--accent-danger)' },
+      };
+
+      function escapeHtml(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function isItemModified(item) {
+        const d = state.decisions[item.name];
+        if (!d) return false;
+        return (
+          d.target_flavor !== item.default_flavor ||
+          d.target_anchor !== item.default_anchor ||
+          d.machine !== item.default_machine ||
+          Boolean(d.exclude_modules)
+        );
+      }
+
+      function getEffectiveDecision(item) {
+        return state.decisions[item.name] || {
+          target_flavor: item.target_flavor,
+          target_anchor: item.target_anchor,
+          machine: item.target_machine,
+          exclude_modules: item.exclude_modules || '',
+        };
+      }
+
+      function buildClientSnippet(item, dec) {
+        if (dec.target_flavor === 'drop') {
+          return `      # [DROP] ${item.name} — removed as redundant`;
+        }
+        const lines = [
+          `      # Decision: ${dec.target_flavor} | parent anchor: ${dec.target_anchor}`,
+          `      - ${item.name}:`,
+        ];
+        if (dec.machine) {
+          lines.push(`          machine: ${dec.machine}`);
+        }
+        if ((dec.target_anchor && dec.target_anchor !== 'none') || dec.exclude_modules) {
+          lines.push(`          settings:`);
+          if (dec.target_anchor && dec.target_anchor !== 'none') {
+            lines.push(`            <<: ${dec.target_anchor}`);
+          }
+          if (dec.exclude_modules) {
+            lines.push(`            EXCLUDE_MODULES: '${dec.exclude_modules}'`);
+          }
+        }
+        return lines.join('\n');
+      }
+
+      function getFilteredItems() {
+        return state.items.filter((item) => {
+          const dec = getEffectiveDecision(item);
+          if (state.activeTab === 'needs-decision') {
+            if (!item.needs_decision && !isItemModified(item)) return false;
+            if (state.riskFilter && state.riskFilter !== 'all-needs-decision') {
+              if (item.risk_level !== state.riskFilter && !(item.risk_tags || []).includes(state.riskFilter)) {
+                return false;
+              }
+            }
+          } else if (state.activeTab === 'staged-dev') {
+            if (!item.in_dev_agama && !item.in_dev_offline && !item.in_dev_dvd && !isItemModified(item)) {
+              return false;
+            }
+          }
+
+          if (state.decisionFilter) {
+            if (state.decisionFilter === 'modified') {
+              if (!isItemModified(item)) return false;
+            } else if (dec.target_flavor !== state.decisionFilter) {
+              return false;
+            }
+          }
+
+          if (state.parentFilter) {
+            const root = item.root || item.parent || '';
+            if (state.parentFilter === 'none') {
+              if (root) return false;
+            } else if (state.parentFilter === 'apparmor') {
+              if (!root.includes('apparmor') && !item.name.includes('apparmor')) return false;
+            } else if (!root.includes(state.parentFilter)) {
+              return false;
+            }
+          }
+
+          if (state.search) {
+            const q = state.search.toLowerCase();
+            const hay = [
+              item.name,
+              item.reason,
+              item.proposal,
+              item.risk_explanation,
+              item.root,
+              item.parent,
+              ...(item.flags?.yast_modules || []),
+              ...(item.risk_tags || []),
+            ].join(' ').toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+      }
+
+      function updateCounters() {
+        const needsCount = state.items.filter((i) => i.needs_decision).length;
+        const yastCount = state.items.filter((i) => (i.risk_tags || []).includes('ambiguous-yast')).length;
+        const highRiskCount = state.items.filter((i) => i.risk_level === 'high-risk').length;
+        const devDvdCount = state.items.filter((i) => i.in_dev_dvd).length;
+        const offlineCount = state.items.filter((i) => (i.risk_tags || []).includes('offline-sut')).length;
+        const jsonnetCount = state.items.filter((i) => (i.risk_tags || []).includes('ambiguous-jsonnet')).length;
+        const stagedDevCount = state.items.filter((i) => i.in_dev_agama || i.in_dev_offline || i.in_dev_dvd).length;
+
+        document.getElementById('stat-needs-decision').textContent = needsCount;
+        document.getElementById('stat-yast').textContent = yastCount;
+        document.getElementById('stat-high-risk').textContent = highRiskCount;
+        document.getElementById('stat-dev-dvd').textContent = devDvdCount;
+        document.getElementById('stat-offline').textContent = offlineCount;
+        document.getElementById('stat-jsonnet').textContent = jsonnetCount;
+
+        document.getElementById('tab-count-needs').textContent = needsCount;
+        document.getElementById('tab-count-dev').textContent = stagedDevCount;
+        document.getElementById('tab-count-all').textContent = state.items.length;
+
+        let agamaTotal = 0;
+        let offlineTotal = 0;
+        let keepTotal = 0;
+        let modTotal = 0;
+
+        for (const item of state.items) {
+          const dec = getEffectiveDecision(item);
+          if (dec.target_flavor === 'agama-installer') agamaTotal++;
+          else if (dec.target_flavor === 'offline-installer') offlineTotal++;
+          else if (dec.target_flavor === 'keep-dvd-net') keepTotal++;
+          if (isItemModified(item)) modTotal++;
+        }
+
+        document.getElementById('footer-agama-count').textContent = agamaTotal;
+        document.getElementById('footer-offline-count').textContent = offlineTotal;
+        document.getElementById('footer-keep-count').textContent = keepTotal;
+        document.getElementById('footer-mod-count').textContent = modTotal;
+        document.getElementById('header-mod-count').textContent = modTotal;
+      }
+
+      function renderList() {
+        updateCounters();
+        const filtered = getFilteredItems();
+        document.getElementById('visible-count').textContent = filtered.length;
+        document.getElementById('selected-status-text').textContent = `${state.selectedNames.size} rows checked`;
+
+        const container = document.getElementById('scenario-list');
+        if (!filtered.length) {
+          container.innerHTML = `
+            <div style="padding: var(--space-6); text-align: center; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); color: var(--text-secondary);">
+              No scenarios match the current filter criteria. Try clearing search or switching tabs.
+            </div>
+          `;
+          return;
+        }
+
+        container.innerHTML = filtered.map((item) => {
+          const dec = getEffectiveDecision(item);
+          const modified = isItemModified(item);
+          const riskMeta = RISK_BADGE_META[item.risk_level] || RISK_BADGE_META['safe-move'];
+          const checked = state.selectedNames.has(item.name) ? 'checked' : '';
+          const yastMods = item.flags?.yast_modules || [];
+
+          const devStatusBadges = [];
+          if (item.in_dev_agama) {
+            devStatusBadges.push(`<span class="badge" style="--badge-color: var(--accent-agama)">Staged: dev agama-installer</span>`);
+          }
+          if (item.in_dev_offline) {
+            devStatusBadges.push(`<span class="badge" style="--badge-color: var(--accent-offline)">Staged: dev offline-installer</span>`);
+          }
+          if (item.in_dev_dvd) {
+            devStatusBadges.push(`<span class="badge" style="--badge-color: var(--accent-warn)">In dev DVD</span>`);
+          }
+          if (modified) {
+            devStatusBadges.push(`<span class="badge" style="--badge-color: var(--accent-brand)">Modified</span>`);
+          }
+
+          const anchorOptions = state.anchors.map((a) => {
+            const sel = a === dec.target_anchor ? 'selected' : '';
+            return `<option value="${escapeHtml(a)}" ${sel}>${escapeHtml(a)}</option>`;
+          }).join('');
+
+          const machineOptions = state.machines.map((m) => {
+            const sel = m === dec.machine ? 'selected' : '';
+            return `<option value="${escapeHtml(m)}" ${sel}>${escapeHtml(m)}</option>`;
+          }).join('');
+
+          const yastQuickBtn = yastMods.length > 0 ? `
+            <button type="button" class="btn btn-sm" data-action="toggle-exclude-yast" data-name="${escapeHtml(item.name)}"
+              title="Toggle EXCLUDE_MODULES for YaST modules (${escapeHtml(yastMods.join(','))})">
+              ${dec.exclude_modules ? '✓ EXCLUDE_MODULES Set' : '+ Exclude YaST Modules'}
+            </button>
+          ` : '';
+
+          const jobLinks = (item.jobs || []).map((j) =>
+            `<a href="https://openqa.opensuse.org/tests/${j.id}" target="_blank" rel="noopener">${escapeHtml(j.flavor)}@${escapeHtml(j.machine)} (#${j.id}: ${escapeHtml(j.result)})</a>`
+          ).join(' · ') || '<span>No build 20261014 DVD/NET job record</span>';
+
+          const snippetPreview = modified ? buildClientSnippet(item, dec) : (item.yaml_snippet || buildClientSnippet(item, dec));
+
+          return `
+            <article class="scenario-card" data-name="${escapeHtml(item.name)}" data-modified="${modified}" style="--row-accent: ${riskMeta.color}">
+              <div class="scenario-main">
+                <div>
+                  <input type="checkbox" class="row-check" data-name="${escapeHtml(item.name)}" ${checked} aria-label="Select ${escapeHtml(item.name)}" />
+                </div>
+
+                <div class="scenario-identity">
+                  <div class="scenario-title-row">
+                    <span class="scenario-name">${escapeHtml(item.name)}</span>
+                    <span class="badge" style="--badge-color: ${riskMeta.color}">${escapeHtml(riskMeta.label)}</span>
+                    ${devStatusBadges.join('')}
+                  </div>
+                  <div class="scenario-context">
+                    <span>
+                      Orig: <strong>${escapeHtml((item.flavors || []).join('/'))}</strong>
+                      ${item.root ? ` · Root HDD: <code>${escapeHtml(item.root)}</code>` : ''}
+                      ${item.agama_parent ? ` → <code>${escapeHtml(item.agama_parent)}</code>` : ''}
+                    </span>
+                  </div>
+                </div>
+
+                <div class="scenario-context">
+                  <div style="color: var(--text-primary); font-weight: 500;">${escapeHtml(item.risk_explanation)}</div>
+                  ${yastMods.length ? `<div>YaST modules: <code>${escapeHtml(yastMods.join(', '))}</code></div>` : ''}
+                </div>
+
+                <div class="scenario-controls">
+                  <div class="action-segmented" role="group" aria-label="Migration target for ${escapeHtml(item.name)}">
+                    <button type="button" class="seg-btn" data-action="set-flavor" data-name="${escapeHtml(item.name)}" data-val="agama-installer" data-active="${dec.target_flavor === 'agama-installer'}">
+                      agama-installer
+                    </button>
+                    <button type="button" class="seg-btn" data-action="set-flavor" data-name="${escapeHtml(item.name)}" data-val="offline-installer" data-active="${dec.target_flavor === 'offline-installer'}">
+                      offline-installer
+                    </button>
+                    <button type="button" class="seg-btn" data-action="set-flavor" data-name="${escapeHtml(item.name)}" data-val="keep-dvd-net" data-active="${dec.target_flavor === 'keep-dvd-net'}">
+                      Keep DVD/NET
+                    </button>
+                    <button type="button" class="seg-btn" data-action="set-flavor" data-name="${escapeHtml(item.name)}" data-val="drop" data-active="${dec.target_flavor === 'drop'}">
+                      Drop
+                    </button>
+                  </div>
+
+                  <select class="select-ctrl" data-action="set-anchor" data-name="${escapeHtml(item.name)}" aria-label="Target YAML anchor" style="font-size: var(--text-xs); max-inline-size: 14rem;">
+                    ${anchorOptions}
+                  </select>
+
+                  <select class="select-ctrl" data-action="set-machine" data-name="${escapeHtml(item.name)}" aria-label="Target machine" style="font-size: var(--text-xs);">
+                    ${machineOptions}
+                  </select>
+
+                  ${yastQuickBtn}
+                </div>
+              </div>
+
+              <details class="scenario-details">
+                <summary>
+                  <span>Inspect YAML preview, o3 build 20261014 jobs (${(item.jobs || []).length}), chain &amp; flags</span>
+                  <span class="mono">${escapeHtml(dec.target_flavor)} · ${escapeHtml(dec.machine)}</span>
+                </summary>
+                <div class="details-body">
+                  <div style="display: flex; flex-direction: column; gap: var(--space-2); font-size: var(--text-xs);">
+                    <div><strong>Classification Reason:</strong> ${escapeHtml(item.reason)}</div>
+                    <div><strong>Proposal:</strong> ${escapeHtml(item.proposal)}</div>
+                    <div><strong>Dependency Chain:</strong> <code>${escapeHtml((item.chain || []).join(' → ') || 'None (direct install or standalone HDD)')}</code></div>
+                    <div><strong>YAML Schedule:</strong> <code>${escapeHtml(item.yaml_schedule || 'default testsuite schedule')}</code></div>
+                    <div><strong>o3 Jobs (Build 20261014):</strong> ${jobLinks}</div>
+                    ${(item.notes || []).length ? `<div><strong>Notes:</strong> ${escapeHtml(item.notes.join(' | '))}</div>` : ''}
+                    <div style="display: flex; align-items: center; gap: var(--space-2); margin-block-start: var(--space-1);">
+                      <label for="excl-${escapeHtml(item.name)}" style="font-weight: 600;">EXCLUDE_MODULES:</label>
+                      <input id="excl-${escapeHtml(item.name)}" type="text" class="text-ctrl mono" style="flex: 1; font-size: var(--text-xs);"
+                        data-action="set-exclude" data-name="${escapeHtml(item.name)}"
+                        placeholder="e.g. yast2_i,yast2_lan" value="${escapeHtml(dec.exclude_modules || '')}" />
+                    </div>
+                  </div>
+                  <div>
+                    <div style="font-size: var(--text-xs); font-weight: 650; margin-block-end: var(--space-1); color: var(--text-secondary);">
+                      Scenario YAML Snippet:
+                    </div>
+                    <pre class="code-box">${escapeHtml(snippetPreview)}</pre>
+                  </div>
+                </div>
+              </details>
+            </article>
+          `;
+        }).join('');
+      }
+
+      function ensureDecisionEntry(name) {
+        const item = state.items.find((i) => i.name === name);
+        if (!item) return null;
+        if (!state.decisions[name]) {
+          state.decisions[name] = {
+            target_flavor: item.target_flavor,
+            target_anchor: item.target_anchor,
+            machine: item.target_machine,
+            exclude_modules: item.exclude_modules || '',
+            modified: false,
+          };
+        }
+        return { item, dec: state.decisions[name] };
+      }
+
+      function buildPayloadDecisions() {
+        const out = {};
+        for (const item of state.items) {
+          const dec = getEffectiveDecision(item);
+          if (isItemModified(item)) {
+            out[item.name] = {
+              target_flavor: dec.target_flavor,
+              target_anchor: dec.target_anchor,
+              machine: dec.machine,
+              exclude_modules: dec.exclude_modules || '',
+              modified: true,
+            };
+          }
+        }
+        return out;
+      }
+
+      async function openPreviewDrawer() {
+        const drawer = document.getElementById('preview-drawer');
+        drawer.hidden = false;
+        document.getElementById('drawer-apply-feedback').hidden = true;
+        document.getElementById('drawer-diff-content').textContent = '# Computing unified YAML diff...';
+        document.getElementById('drawer-snippet-content').textContent = '# Generating scenario blocks...';
+
+        try {
+          const res = await fetch('/api/preview', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ decisions: buildPayloadDecisions() }),
+          });
+          const data = await res.json();
+          const banner = document.getElementById('drawer-validation-banner');
+          if (data.validation?.valid) {
+            banner.textContent = `✓ PyYAML safe_load Validated · agama-installer: ${data.validation.agama_count} scenarios · offline-installer: ${data.validation.offline_count} scenarios · dev DVD: ${data.validation.dvd_count} scenarios (${data.changes_count} net changes queued)`;
+            banner.style.borderColor = 'var(--accent-agama)';
+            banner.style.color = 'var(--accent-agama)';
+          } else {
+            banner.textContent = `✗ YAML Validation Error: ${data.validation?.error || data.message}`;
+            banner.style.borderColor = 'var(--accent-danger)';
+            banner.style.color = 'var(--accent-danger)';
+          }
+          document.getElementById('drawer-diff-content').textContent = data.diff || '# No changes';
+          document.getElementById('drawer-snippet-content').textContent = data.snippet || '# No snippet changes';
+        } catch (err) {
+          document.getElementById('drawer-diff-content').textContent = `Error fetching preview: ${err}`;
+        }
+      }
+
+      async function applyChanges(writeToYaml) {
+        const feedback = document.getElementById('drawer-apply-feedback');
+        feedback.hidden = false;
+        feedback.className = 'toast-banner';
+        feedback.textContent = 'Saving decisions & validating YAML...';
+
+        try {
+          const res = await fetch('/api/apply', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              decisions: buildPayloadDecisions(),
+              apply_to_yaml: writeToYaml,
+            }),
+          });
+          const data = await res.json();
+          if (data.status === 'ok') {
+            feedback.textContent = writeToYaml
+              ? `✓ Saved to docs/data/user-decisions.json and applied ${data.changes_count} changes to job_groups/opensuse_development.yaml!`
+              : `✓ Saved decisions to docs/data/user-decisions.json (${Object.keys(buildPayloadDecisions()).length} overrides recorded).`;
+            document.getElementById('drawer-diff-content').textContent = data.diff || '# Applied!';
+            await loadScenarios(true);
+          } else {
+            feedback.style.borderColor = 'var(--accent-danger)';
+            feedback.style.color = 'var(--accent-danger)';
+            feedback.textContent = `✗ Failed: ${data.message || 'Unknown error'}`;
+          }
+        } catch (err) {
+          feedback.textContent = `✗ Error applying changes: ${err}`;
+        }
+      }
+
+      async function loadScenarios(forceFetch = false) {
+        let data;
+        if (!forceFetch && window.__INITIAL_SCENARIOS__) {
+          data = window.__INITIAL_SCENARIOS__;
+        } else {
+          const res = await fetch('/api/scenarios');
+          data = await res.json();
+        }
+        state.items = data.items || [];
+        state.anchors = data.anchors || [];
+        state.machines = data.machines || [];
+        state.decisions = {};
+        for (const item of state.items) {
+          state.decisions[item.name] = {
+            target_flavor: item.target_flavor,
+            target_anchor: item.target_anchor,
+            machine: item.target_machine,
+            exclude_modules: item.exclude_modules || '',
+          };
+        }
+        renderList();
+      }
+
+      // Event Listeners
+      document.querySelectorAll('.tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.tab-btn').forEach((b) => b.setAttribute('aria-selected', 'false'));
+          btn.setAttribute('aria-selected', 'true');
+          state.activeTab = btn.dataset.tab;
+          renderList();
+        });
+      });
+
+      document.querySelectorAll('.stat-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          document.querySelectorAll('.stat-card').forEach((c) => c.setAttribute('data-active', 'false'));
+          card.setAttribute('data-active', 'true');
+          state.activeTab = 'needs-decision';
+          document.querySelectorAll('.tab-btn').forEach((b) => {
+            b.setAttribute('aria-selected', b.dataset.tab === 'needs-decision' ? 'true' : 'false');
+          });
+          state.riskFilter = card.dataset.riskFilter;
+          renderList();
+        });
+      });
+
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        state.search = e.target.value.trim();
+        renderList();
+      });
+
+      document.getElementById('filter-decision').addEventListener('change', (e) => {
+        state.decisionFilter = e.target.value;
+        renderList();
+      });
+
+      document.getElementById('filter-parent').addEventListener('change', (e) => {
+        state.parentFilter = e.target.value;
+        renderList();
+      });
+
+      document.getElementById('select-all-visible').addEventListener('change', (e) => {
+        const visible = getFilteredItems();
+        if (e.target.checked) {
+          visible.forEach((i) => state.selectedNames.add(i.name));
+        } else {
+          visible.forEach((i) => state.selectedNames.delete(i.name));
+        }
+        renderList();
+      });
+
+      document.querySelectorAll('[data-bulk-action]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetFlavor = btn.dataset.bulkAction;
+          const targets = state.selectedNames.size > 0
+            ? Array.from(state.selectedNames)
+            : getFilteredItems().map((i) => i.name);
+          for (const name of targets) {
+            const entry = ensureDecisionEntry(name);
+            if (!entry) continue;
+            entry.dec.target_flavor = targetFlavor;
+            if (targetFlavor === 'agama-installer' && entry.dec.target_anchor === 'none' && entry.item.default_anchor !== 'none') {
+              entry.dec.target_anchor = entry.item.default_anchor;
+            }
+          }
+          renderList();
+        });
+      });
+
+      // Preset playbooks
+      document.getElementById('preset-move-yast').addEventListener('click', () => {
+        for (const item of state.items) {
+          if ((item.risk_tags || []).includes('ambiguous-yast')) {
+            const entry = ensureDecisionEntry(item.name);
+            entry.dec.target_flavor = 'agama-installer';
+            if (item.default_anchor && item.default_anchor !== 'none') {
+              entry.dec.target_anchor = item.default_anchor;
+            }
+          }
+        }
+        renderList();
+      });
+
+      document.getElementById('preset-move-dev-dvd').addEventListener('click', () => {
+        for (const item of state.items) {
+          if (item.in_dev_dvd && item.flags?.boot_hdd && item.default_anchor !== 'none') {
+            const entry = ensureDecisionEntry(item.name);
+            entry.dec.target_flavor = 'agama-installer';
+            entry.dec.target_anchor = item.default_anchor;
+            entry.dec.machine = 'uefi-3G';
+          }
+        }
+        renderList();
+      });
+
+      document.getElementById('preset-park-apparmor').addEventListener('click', () => {
+        for (const item of state.items) {
+          if ((item.risk_tags || []).includes('apparmor-missing-jsonnet')) {
+            const entry = ensureDecisionEntry(item.name);
+            entry.dec.target_flavor = 'keep-dvd-net';
+          }
+        }
+        renderList();
+      });
+
+      document.getElementById('btn-reset-defaults').addEventListener('click', () => {
+        for (const item of state.items) {
+          state.decisions[item.name] = {
+            target_flavor: item.default_flavor,
+            target_anchor: item.default_anchor,
+            machine: item.default_machine,
+            exclude_modules: '',
+          };
+        }
+        state.selectedNames.clear();
+        renderList();
+      });
+
+      document.getElementById('scenario-list').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-action]');
+        if (!btn) return;
+        const action = btn.dataset.action;
+        const name = btn.dataset.name;
+        const entry = ensureDecisionEntry(name);
+        if (!entry) return;
+
+        if (action === 'set-flavor') {
+          entry.dec.target_flavor = btn.dataset.val;
+          if (btn.dataset.val === 'offline-installer' && entry.dec.target_anchor === 'none') {
+            entry.dec.target_anchor = '*agama';
+          }
+          renderList();
+        } else if (action === 'toggle-exclude-yast') {
+          const mods = (entry.item.flags?.yast_modules || []).join(',');
+          entry.dec.exclude_modules = entry.dec.exclude_modules ? '' : mods;
+          entry.dec.target_flavor = 'agama-installer';
+          renderList();
+        }
+      });
+
+      document.getElementById('scenario-list').addEventListener('change', (e) => {
+        const el = e.target;
+        if (el.classList.contains('row-check')) {
+          const name = el.dataset.name;
+          if (el.checked) state.selectedNames.add(name);
+          else state.selectedNames.delete(name);
+          document.getElementById('selected-status-text').textContent = `${state.selectedNames.size} rows checked`;
+          return;
+        }
+        const action = el.dataset.action;
+        const name = el.dataset.name;
+        if (!action || !name) return;
+        const entry = ensureDecisionEntry(name);
+        if (!entry) return;
+
+        if (action === 'set-anchor') {
+          entry.dec.target_anchor = el.value;
+          renderList();
+        } else if (action === 'set-machine') {
+          entry.dec.machine = el.value;
+          renderList();
+        } else if (action === 'set-exclude') {
+          entry.dec.exclude_modules = el.value.trim();
+          renderList();
+        }
+      });
+
+      document.getElementById('btn-open-preview').addEventListener('click', openPreviewDrawer);
+      document.getElementById('footer-preview-btn').addEventListener('click', openPreviewDrawer);
+      document.getElementById('footer-apply-btn').addEventListener('click', async () => {
+        await openPreviewDrawer();
+        await applyChanges(true);
+      });
+
+      document.getElementById('btn-close-drawer').addEventListener('click', () => {
+        document.getElementById('preview-drawer').hidden = true;
+      });
+
+      document.getElementById('preview-drawer').addEventListener('click', (e) => {
+        if (e.target.id === 'preview-drawer') {
+          document.getElementById('preview-drawer').hidden = true;
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          document.getElementById('preview-drawer').hidden = true;
+        }
+      });
+
+      document.getElementById('btn-save-json-only').addEventListener('click', () => applyChanges(false));
+      document.getElementById('btn-confirm-apply').addEventListener('click', () => {
+        const writeYaml = document.getElementById('chk-write-dev-yaml').checked;
+        applyChanges(writeYaml);
+      });
+
+      document.getElementById('btn-copy-diff').addEventListener('click', () => {
+        navigator.clipboard?.writeText(document.getElementById('drawer-diff-content').textContent || '');
+      });
+
+      document.getElementById('btn-copy-snippet').addEventListener('click', () => {
+        navigator.clipboard?.writeText(document.getElementById('drawer-snippet-content').textContent || '');
+      });
+
+      loadScenarios();
+    })();
+  </script>
+</body>
+</html>

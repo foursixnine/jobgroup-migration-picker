@@ -1,0 +1,12 @@
+[2026-10-15T08:07:57.594820Z] [debug] [pid:3230167] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:07:57.601554Z] [debug] [pid:3230167] [37mscheduling host_configuration tests/containers/host_configuration.pm[0m
+[2026-10-15T08:07:57.608889Z] [debug] [pid:3230167] [37mscheduling image_docker tests/containers/image.pm[0m
+[2026-10-15T08:07:57.609793Z] [debug] [pid:3230167] [37mscheduling container_diff tests/containers/container_diff.pm[0m
+[2026-10-15T08:07:57.609990Z] [debug] [pid:3230167] [37mscheduling image_podman tests/containers/image.pm[0m
+[2026-10-15T08:07:57.610629Z] [debug] [pid:3230167] [37mscheduling coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T08:08:03.710411Z] [debug] [pid:3230418] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:08:21.917352Z] [debug] [pid:3230418] [1;34m||| starting host_configuration tests/containers/host_configuration.pm[0m
+[2026-10-15T08:10:07.983466Z] [debug] [pid:3230418] [1;34m||| starting image_docker tests/containers/image.pm[0m
+[2026-10-15T08:11:16.231561Z] [debug] [pid:3230418] [1;34m||| starting container_diff tests/containers/container_diff.pm[0m
+[2026-10-15T08:11:29.676099Z] [debug] [pid:3230418] [1;34m||| starting image_podman tests/containers/image.pm[0m
+[2026-10-15T08:13:02.010546Z] [debug] [pid:3230418] [1;34m||| starting coredump_collect tests/console/coredump_collect.pm[0m

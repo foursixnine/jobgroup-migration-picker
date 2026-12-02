@@ -1,0 +1,4 @@
+[2026-10-15T07:30:56.485494Z] [debug] [pid:2558541] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:30:56.486195Z] [debug] [pid:2558541] [37mscheduling remote_target tests/remote/remote_target.pm[0m
+[2026-10-15T07:31:02.155080Z] [debug] [pid:2559186] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:33:34.013733Z] [debug] [pid:2559186] [1;34m||| starting remote_target tests/remote/remote_target.pm[0m

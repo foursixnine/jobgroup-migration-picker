@@ -1,0 +1,5 @@
+[2026-10-15T08:36:22.310285Z] [debug] [pid:1900294] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:36:22.311761Z] [debug] [pid:1900294] [37mscheduling force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T08:36:22.312776Z] [debug] [pid:1900294] [37mscheduling install tests/toolchain/install.pm[0m
+[2026-10-15T08:36:22.313611Z] [debug] [pid:1900294] [37mscheduling gcc_fortran_compilation tests/toolchain/gcc_fortran_compilation.pm[0m
+[2026-10-15T08:36:22.314239Z] [debug] [pid:1900294] [37mscheduling gcc_compilation tests/toolchain/gcc_compilation.pm[0m

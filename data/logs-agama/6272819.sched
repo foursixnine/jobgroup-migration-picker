@@ -1,0 +1,6 @@
+[2026-10-15T08:37:18.703683Z] [debug] [pid:1903628] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:37:18.704891Z] [debug] [pid:1903628] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:37:18.705509Z] [debug] [pid:1903628] [37mscheduling ooffice tests/x11/ooffice.pm[0m
+[2026-10-15T08:37:18.706134Z] [debug] [pid:1903628] [37mscheduling oomath tests/x11/oomath.pm[0m
+[2026-10-15T08:37:18.706724Z] [debug] [pid:1903628] [37mscheduling oocalc tests/x11/oocalc.pm[0m
+[2026-10-15T08:37:18.707422Z] [debug] [pid:1903628] [37mscheduling gnucash tests/x11/gnucash.pm[0m

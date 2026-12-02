@@ -1,0 +1,17 @@
+[2026-10-15T07:34:01.760250Z] [debug] [pid:3842020] [37mscheduling prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:34:01.776221Z] [debug] [pid:3842020] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:34:01.779499Z] [debug] [pid:3842020] [37mscheduling installation tests/autoyast/installation.pm[0m
+[2026-10-15T07:34:01.780901Z] [debug] [pid:3842020] [37mscheduling firstboot_language_and_keyboard tests/installation/yast_firstboot/firstboot_language_and_keyboard.pm[0m
+[2026-10-15T07:34:01.781427Z] [debug] [pid:3842020] [37mscheduling firstboot_welcome tests/installation/yast_firstboot/firstboot_welcome.pm[0m
+[2026-10-15T07:34:01.781988Z] [debug] [pid:3842020] [37mscheduling firstboot_license_agreement tests/installation/yast_firstboot/firstboot_license_agreement.pm[0m
+[2026-10-15T07:34:01.782490Z] [debug] [pid:3842020] [37mscheduling validate_timezone_configuration tests/installation/clock_and_timezone/validate_timezone_configuration.pm[0m
+[2026-10-15T07:34:01.782927Z] [debug] [pid:3842020] [37mscheduling accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:34:01.783518Z] [debug] [pid:3842020] [37mscheduling enable_autologin tests/installation/authentication/enable_autologin.pm[0m
+[2026-10-15T07:34:01.784138Z] [debug] [pid:3842020] [37mscheduling firstboot_user_simple_pwd tests/installation/authentication/firstboot_user_simple_pwd.pm[0m
+[2026-10-15T07:34:01.784748Z] [debug] [pid:3842020] [37mscheduling root_simple_pwd tests/installation/authentication/root_simple_pwd.pm[0m
+[2026-10-15T07:34:01.785264Z] [debug] [pid:3842020] [37mscheduling firstboot_finish_setup tests/installation/yast_firstboot/firstboot_finish_setup.pm[0m
+[2026-10-15T07:34:01.786314Z] [debug] [pid:3842020] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:34:01.787016Z] [debug] [pid:3842020] [37mscheduling validate_yast2_firstboot_configuration tests/console/validate_yast2_firstboot_configuration.pm[0m
+[2026-10-15T07:34:07.682308Z] [debug] [pid:3842366] [1;34m||| starting prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:34:07.785933Z] [debug] [pid:3842366] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:38:25.867187Z] [debug] [pid:3842366] [1;34m||| starting installation tests/autoyast/installation.pm[0m

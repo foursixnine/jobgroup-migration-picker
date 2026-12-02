@@ -1,0 +1,278 @@
+Diff: What is in 'job_groups/opensuse_tumbleweed.yaml' (opensuse-Tumbleweed-NET-x86_64) but missing in 'job_groups/opensuse_tumbleweed.yaml' (opensuse-Tumbleweed-agama-installer-x86_64)?
+--------------------------------------------------------------------------------
+--- In 'job_groups/opensuse_tumbleweed.yaml:opensuse-Tumbleweed-NET-x86_64' but MISSING in 'job_groups/opensuse_tumbleweed.yaml:opensuse-Tumbleweed-agama-installer-x86_64' ---
+- autoyast_gnome
+- containers_tw_image_on_centos_host
+- containers_tw_image_on_ubuntu_host
+- create_hdd_minimalx
+- create_hdd_tumbleweed
+- create_hdd_tumbleweed_kde
+- cryptlvm
+- gnome+apparmor
+- gnome+selinux
+- gnome-gdm
+- install_only
+- kde+apparmor
+- kde+selinux
+- kde_dual_windows10
+- lvm-encrypt-separate-boot
+- lxde
+- minimalx
+- otherDE_awesome
+- otherDE_enlightenment
+- otherDE_lxqt
+- otherDE_mate
+- textmode
+- textmode+apparmor
+- textmode+selinux
+- uefi
+- uefi-os
+- update_tw2twnext_gnome
+- update_tw2twnext_kde
+- upgrade_Leap_15.0_gnome
+- xfce
+- zdup_in_x_tw2twnext_gnome
+- zdup_in_x_tw2twnext_kde
+- zdup_tw2twnext_gnome
+- zdup_tw2twnext_kde
+
+--- In 'job_groups/opensuse_tumbleweed.yaml:opensuse-Tumbleweed-agama-installer-x86_64' but MISSING in 'job_groups/opensuse_tumbleweed.yaml:opensuse-Tumbleweed-NET-x86_64' ---
++ RAID6_gpt_uefi
++ autofs_client
++ autofs_server
++ base_os_gnome
++ base_os_kde
++ base_os_xfce
++ boot_to_snapshot
++ core_gnome
++ core_kde
++ core_xfce
++ create_hdd_agama_gnome
++ create_hdd_agama_kde
++ create_hdd_agama_minimalx
++ create_hdd_agama_textmode
++ create_hdd_agama_xfce
++ desktop_amusement_gnome
++ desktop_amusement_kde
++ desktop_amusement_xfce
++ desktop_browsers_gnome
++ desktop_browsers_kde
++ desktop_browsers_xfce
++ desktop_extra_consoles_gnome
++ desktop_extra_consoles_kde
++ desktop_extra_consoles_xfce
++ desktop_multimedia_gnome
++ desktop_multimedia_kde
++ desktop_multimedia_xfce
++ desktop_office_gnome
++ desktop_office_kde
++ desktop_office_xfce
++ desktopapps-documentation
++ desktopapps-gb18030
++ desktopapps-gnome
++ desktopapps-message-gnome
++ extra_tests_dracut
++ extra_tests_gnome
++ extra_tests_himmelblau
++ extra_tests_webserver
++ firewalld-policy-client
++ firewalld-policy-firewall
++ firewalld-policy-server
++ gnuhealth
++ kea-client
++ kea-server
++ openldap_to_389ds
++ openqa_bootstrap
++ openqa_bootstrap_container
++ openqa_bootstrap_nginx
++ oqs_provider
++ qemu
++ rsync-client
++ rsync-server
++ rsyslog_ossl_client
++ rsyslog_ossl_server
++ salt-master
++ salt-minion
++ security_crypto_policies
++ security_misc_o3
++ security_pam
++ security_tpm2
++ security_tpm_selftest
++ selinux
++ stack_tests_python
++ storage_fde
++ storage_fde_tpm
++ storage_lvm
++ storage_lvm_fde_password
++ storage_lvm_fde_tpm
++ sway
++ system_check
++ systemd-networkd
++ systemd_boot
++ textmode_extra_tests_development
++ textmode_extra_tests_kernel
++ textmode_extra_tests_networking
++ textmode_extra_tests_utils
++ toolchain_zypper
++ toolkits
++ toolkits-kde
++ zdup-Leap-16.1-gnome
+
+
+--- Present in both ---
+= RAID0_gpt_uefi
+= RAID10_gpt_uefi
+= RAID1_gpt_uefi
+= RAID5_gpt_uefi
+= gnome
+= kde
+= zdup-Leap-15.6-gnome
+= zdup-Leap-15.6-kde
+
+
+# Copy the block below into a .dot file or viewer (e.g. https://dreampuf.github.io/GraphvizOnline/)
+digraph G {
+  rankdir=LR;
+  node [shape=box, style=filled, fontname="Helvetica"];
+  edge [color=gray50];
+
+  "opensuse-Tumbleweed-NET-x86_64" [fillcolor="#e1f5fe", shape=ellipse];
+  "opensuse-Tumbleweed-agama-installer-x86_64" [fillcolor="#e1f5fe", shape=ellipse];
+
+  // Unique to Source
+  node [fillcolor="#ffcdd2"];
+  "opensuse-Tumbleweed-NET-x86_64" -> "autoyast_gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "containers_tw_image_on_centos_host";
+  "opensuse-Tumbleweed-NET-x86_64" -> "containers_tw_image_on_ubuntu_host";
+  "opensuse-Tumbleweed-NET-x86_64" -> "create_hdd_minimalx";
+  "opensuse-Tumbleweed-NET-x86_64" -> "create_hdd_tumbleweed";
+  "opensuse-Tumbleweed-NET-x86_64" -> "create_hdd_tumbleweed_kde";
+  "opensuse-Tumbleweed-NET-x86_64" -> "cryptlvm";
+  "opensuse-Tumbleweed-NET-x86_64" -> "gnome+apparmor";
+  "opensuse-Tumbleweed-NET-x86_64" -> "gnome+selinux";
+  "opensuse-Tumbleweed-NET-x86_64" -> "gnome-gdm";
+  "opensuse-Tumbleweed-NET-x86_64" -> "install_only";
+  "opensuse-Tumbleweed-NET-x86_64" -> "kde+apparmor";
+  "opensuse-Tumbleweed-NET-x86_64" -> "kde+selinux";
+  "opensuse-Tumbleweed-NET-x86_64" -> "kde_dual_windows10";
+  "opensuse-Tumbleweed-NET-x86_64" -> "lvm-encrypt-separate-boot";
+  "opensuse-Tumbleweed-NET-x86_64" -> "lxde";
+  "opensuse-Tumbleweed-NET-x86_64" -> "minimalx";
+  "opensuse-Tumbleweed-NET-x86_64" -> "otherDE_awesome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "otherDE_enlightenment";
+  "opensuse-Tumbleweed-NET-x86_64" -> "otherDE_lxqt";
+  "opensuse-Tumbleweed-NET-x86_64" -> "otherDE_mate";
+  "opensuse-Tumbleweed-NET-x86_64" -> "textmode";
+  "opensuse-Tumbleweed-NET-x86_64" -> "textmode+apparmor";
+  "opensuse-Tumbleweed-NET-x86_64" -> "textmode+selinux";
+  "opensuse-Tumbleweed-NET-x86_64" -> "uefi";
+  "opensuse-Tumbleweed-NET-x86_64" -> "uefi-os";
+  "opensuse-Tumbleweed-NET-x86_64" -> "update_tw2twnext_gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "update_tw2twnext_kde";
+  "opensuse-Tumbleweed-NET-x86_64" -> "upgrade_Leap_15.0_gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "xfce";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup_in_x_tw2twnext_gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup_in_x_tw2twnext_kde";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup_tw2twnext_gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup_tw2twnext_kde";
+  // Unique to Target
+  node [fillcolor="#c8e6c9"];
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "RAID6_gpt_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "autofs_client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "autofs_server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "base_os_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "base_os_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "base_os_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "boot_to_snapshot";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "core_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "core_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "core_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_minimalx";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_textmode";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_amusement_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_amusement_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_amusement_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_browsers_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_browsers_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_browsers_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_extra_consoles_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_extra_consoles_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_extra_consoles_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_multimedia_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_multimedia_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_multimedia_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_office_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_office_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_office_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-documentation";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-gb18030";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-message-gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_dracut";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_himmelblau";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_webserver";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "firewalld-policy-client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "firewalld-policy-firewall";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "firewalld-policy-server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "gnuhealth";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "kea-client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "kea-server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "openldap_to_389ds";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "openqa_bootstrap";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "openqa_bootstrap_container";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "openqa_bootstrap_nginx";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "oqs_provider";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "qemu";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "rsync-client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "rsync-server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "rsyslog_ossl_client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "rsyslog_ossl_server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "salt-master";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "salt-minion";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_crypto_policies";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_misc_o3";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_pam";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_tpm2";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_tpm_selftest";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "selinux";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "stack_tests_python";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "storage_fde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "storage_fde_tpm";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "storage_lvm";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "storage_lvm_fde_password";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "storage_lvm_fde_tpm";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "sway";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "system_check";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "systemd-networkd";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "systemd_boot";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "textmode_extra_tests_development";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "textmode_extra_tests_kernel";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "textmode_extra_tests_networking";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "textmode_extra_tests_utils";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "toolchain_zypper";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "toolkits";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "toolkits-kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "zdup-Leap-16.1-gnome";
+  // Common Intersection
+  node [fillcolor="#f5f5f5"];
+  "opensuse-Tumbleweed-NET-x86_64" -> "RAID0_gpt_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "RAID0_gpt_uefi";
+  "opensuse-Tumbleweed-NET-x86_64" -> "RAID10_gpt_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "RAID10_gpt_uefi";
+  "opensuse-Tumbleweed-NET-x86_64" -> "RAID1_gpt_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "RAID1_gpt_uefi";
+  "opensuse-Tumbleweed-NET-x86_64" -> "RAID5_gpt_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "RAID5_gpt_uefi";
+  "opensuse-Tumbleweed-NET-x86_64" -> "gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "kde";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup-Leap-15.6-gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "zdup-Leap-15.6-gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup-Leap-15.6-kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "zdup-Leap-15.6-kde";
+}

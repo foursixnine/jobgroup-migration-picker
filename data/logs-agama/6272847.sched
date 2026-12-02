@@ -1,0 +1,4 @@
+[2026-10-15T08:17:17.187295Z] [debug] [pid:1864790] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:17:17.188528Z] [debug] [pid:1864790] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:17.190330Z] [debug] [pid:1864790] [37mscheduling firewalld_policy_objects tests/network/firewalld_policy_objects.pm[0m
+[2026-10-15T08:17:17.191126Z] [debug] [pid:1864790] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m

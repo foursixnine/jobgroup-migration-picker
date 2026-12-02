@@ -1,0 +1,6 @@
+[2026-10-15T07:51:44.195405Z] [debug] [pid:2588927] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:51:44.196999Z] [debug] [pid:2588927] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:51:44.197762Z] [debug] [pid:2588927] [37mscheduling kernel_lockdown tests/security/secureboot/kernel_lockdown.pm[0m
+[2026-10-15T07:51:49.989764Z] [debug] [pid:2589092] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:52:09.059214Z] [debug] [pid:2589092] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:53:04.885856Z] [debug] [pid:2589092] [1;34m||| starting kernel_lockdown tests/security/secureboot/kernel_lockdown.pm[0m

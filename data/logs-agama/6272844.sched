@@ -1,0 +1,14 @@
+[2026-10-15T08:37:48.007378Z] [debug] [pid:3288344] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:37:48.008628Z] [debug] [pid:3288344] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:37:48.009240Z] [debug] [pid:3288344] [37mscheduling user_gui_login tests/x11/user_gui_login.pm[0m
+[2026-10-15T08:37:48.009831Z] [debug] [pid:3288344] [37mscheduling desktop_runner tests/x11/desktop_runner.pm[0m
+[2026-10-15T08:37:48.010509Z] [debug] [pid:3288344] [37mscheduling desktop_mainmenu tests/x11/desktop_mainmenu.pm[0m
+[2026-10-15T08:37:48.011774Z] [debug] [pid:3288344] [37mscheduling keymap_or_locale_x11 tests/locale/keymap_or_locale_x11.pm[0m
+[2026-10-15T08:37:48.012335Z] [debug] [pid:3288344] [37mscheduling konsole tests/x11/konsole.pm[0m
+[2026-10-15T08:37:48.012891Z] [debug] [pid:3288344] [37mscheduling khelpcenter tests/x11/khelpcenter.pm[0m
+[2026-10-15T08:37:48.013438Z] [debug] [pid:3288344] [37mscheduling systemsettings tests/x11/systemsettings.pm[0m
+[2026-10-15T08:37:48.014152Z] [debug] [pid:3288344] [37mscheduling dolphin tests/x11/dolphin.pm[0m
+[2026-10-15T08:37:48.014782Z] [debug] [pid:3288344] [37mscheduling kate tests/x11/kate.pm[0m
+[2026-10-15T08:37:48.015403Z] [debug] [pid:3288344] [37mscheduling amarok tests/x11/amarok.pm[0m
+[2026-10-15T08:37:48.016044Z] [debug] [pid:3288344] [37mscheduling kontact tests/x11/kontact.pm[0m
+[2026-10-15T08:37:48.016828Z] [debug] [pid:3288344] [37mscheduling reboot_plasma5 tests/x11/reboot_plasma5.pm[0m

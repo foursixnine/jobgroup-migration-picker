@@ -1,0 +1,6 @@
+[2026-10-15T08:36:41.441138Z] [debug] [pid:1901116] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:36:41.444744Z] [debug] [pid:1901116] [37mscheduling tomcat tests/x11/tomcat.pm[0m
+[2026-10-15T08:36:41.445539Z] [debug] [pid:1901116] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m
+[2026-10-15T08:36:47.201974Z] [debug] [pid:1901240] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:37:19.645482Z] [debug] [pid:1901240] [1;34m||| starting tomcat tests/x11/tomcat.pm[0m
+[2026-10-15T08:38:50.286976Z] [debug] [pid:1901240] [1;34m||| starting shutdown tests/shutdown/shutdown.pm[0m

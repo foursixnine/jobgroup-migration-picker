@@ -1,0 +1,34 @@
+[2026-10-15T07:30:55.461805Z] [debug] [pid:2558482] [37mscheduling login tests/support_server/login.pm[0m
+[2026-10-15T07:30:55.465750Z] [debug] [pid:2558482] [37mscheduling setup tests/support_server/setup.pm[0m
+[2026-10-15T07:30:55.466739Z] [debug] [pid:2558482] [37mscheduling remote_controller tests/remote/remote_controller.pm[0m
+[2026-10-15T07:30:55.470137Z] [debug] [pid:2558482] [37mscheduling welcome tests/installation/welcome.pm[0m
+[2026-10-15T07:30:55.470998Z] [debug] [pid:2558482] [37mscheduling online_repos tests/installation/online_repos.pm[0m
+[2026-10-15T07:30:55.471664Z] [debug] [pid:2558482] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:30:55.472639Z] [debug] [pid:2558482] [37mscheduling system_role tests/installation/system_role.pm[0m
+[2026-10-15T07:30:55.475491Z] [debug] [pid:2558482] [37mscheduling partitioning tests/installation/partitioning.pm[0m
+[2026-10-15T07:30:55.476034Z] [debug] [pid:2558482] [37mscheduling partitioning_finish tests/installation/partitioning_finish.pm[0m
+[2026-10-15T07:30:55.476676Z] [debug] [pid:2558482] [37mscheduling installer_timezone tests/installation/installer_timezone.pm[0m
+[2026-10-15T07:30:55.477541Z] [debug] [pid:2558482] [37mscheduling user_settings tests/installation/user_settings.pm[0m
+[2026-10-15T07:30:55.479095Z] [debug] [pid:2558482] [37mscheduling installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:30:55.480177Z] [debug] [pid:2558482] [37mscheduling disable_grub_timeout tests/installation/disable_grub_timeout.pm[0m
+[2026-10-15T07:30:55.481213Z] [debug] [pid:2558482] [37mscheduling start_install tests/installation/start_install.pm[0m
+[2026-10-15T07:30:55.482732Z] [debug] [pid:2558482] [37mscheduling await_install tests/installation/await_install.pm[0m
+[2026-10-15T07:30:55.483718Z] [debug] [pid:2558482] [37mscheduling reboot_after_installation tests/installation/reboot_after_installation.pm[0m
+[2026-10-15T07:30:55.484458Z] [debug] [pid:2558482] [37mscheduling wait_children tests/support_server/wait_children.pm[0m
+[2026-10-15T07:31:01.081485Z] [debug] [pid:2558805] [1;34m||| starting login tests/support_server/login.pm[0m
+[2026-10-15T07:32:05.375262Z] [debug] [pid:2558805] [1;34m||| starting setup tests/support_server/setup.pm[0m
+[2026-10-15T07:32:17.663016Z] [debug] [pid:2558805] [1;34m||| starting remote_controller tests/remote/remote_controller.pm[0m
+[2026-10-15T07:35:20.304210Z] [debug] [pid:2558805] [1;34m||| starting welcome tests/installation/welcome.pm[0m
+[2026-10-15T07:35:42.400164Z] [debug] [pid:2558805] [1;34m||| starting online_repos tests/installation/online_repos.pm[0m
+[2026-10-15T07:35:45.874061Z] [debug] [pid:2558805] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:35:47.526272Z] [debug] [pid:2558805] [1;34m||| starting system_role tests/installation/system_role.pm[0m
+[2026-10-15T07:35:54.062387Z] [debug] [pid:2558805] [1;34m||| starting partitioning tests/installation/partitioning.pm[0m
+[2026-10-15T07:35:56.506258Z] [debug] [pid:2558805] [1;34m||| starting partitioning_finish tests/installation/partitioning_finish.pm[0m
+[2026-10-15T07:36:17.540445Z] [debug] [pid:2558805] [1;34m||| starting installer_timezone tests/installation/installer_timezone.pm[0m
+[2026-10-15T07:36:18.791957Z] [debug] [pid:2558805] [1;34m||| starting user_settings tests/installation/user_settings.pm[0m
+[2026-10-15T07:36:28.701953Z] [debug] [pid:2558805] [1;34m||| starting installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:36:31.455858Z] [debug] [pid:2558805] [1;34m||| starting disable_grub_timeout tests/installation/disable_grub_timeout.pm[0m
+[2026-10-15T07:36:48.447502Z] [debug] [pid:2558805] [1;34m||| starting start_install tests/installation/start_install.pm[0m
+[2026-10-15T07:36:54.984197Z] [debug] [pid:2558805] [1;34m||| starting await_install tests/installation/await_install.pm[0m
+[2026-10-15T07:41:29.581137Z] [debug] [pid:2558805] [1;34m||| starting reboot_after_installation tests/installation/reboot_after_installation.pm[0m
+[2026-10-15T07:41:30.575444Z] [debug] [pid:2558805] [1;34m||| starting wait_children tests/support_server/wait_children.pm[0m

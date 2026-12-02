@@ -1,0 +1,16 @@
+[2026-10-15T08:08:06.267697Z] [debug] [pid:1842941] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:08:06.274179Z] [debug] [pid:1842941] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:08:06.274952Z] [debug] [pid:1842941] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:08:06.275799Z] [debug] [pid:1842941] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:08:06.276877Z] [debug] [pid:1842941] [37mscheduling chrome tests/x11/chrome.pm[0m
+[2026-10-15T08:08:06.278022Z] [debug] [pid:1842941] [37mscheduling multi_users_dm tests/x11/multi_users_dm.pm[0m
+[2026-10-15T08:08:06.278690Z] [debug] [pid:1842941] [37mscheduling wine tests/x11/wine.pm[0m
+[2026-10-15T08:08:06.308675Z] [debug] [pid:1842941] [37mscheduling doom tests/x11/doom.py[0m
+[2026-10-15T08:08:12.095852Z] [debug] [pid:1843059] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:08:38.909342Z] [debug] [pid:1843059] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:08:40.278078Z] [debug] [pid:1843059] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:09:23.611472Z] [debug] [pid:1843059] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:10:22.424552Z] [debug] [pid:1843059] [1;34m||| starting chrome tests/x11/chrome.pm[0m
+[2026-10-15T08:12:57.664796Z] [debug] [pid:1843059] [1;34m||| starting multi_users_dm tests/x11/multi_users_dm.pm[0m
+[2026-10-15T08:15:50.196754Z] [debug] [pid:1843059] [1;34m||| starting wine tests/x11/wine.pm[0m
+[2026-10-15T08:18:59.500068Z] [debug] [pid:1843059] [1;34m||| starting doom tests/x11/doom.py[0m

@@ -1,0 +1,32 @@
+[2026-10-15T07:31:10.113661Z] [debug] [pid:3768083] [37mscheduling isosize tests/installation/isosize.pm[0m
+[2026-10-15T07:31:10.133064Z] [debug] [pid:3768083] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:31:10.133858Z] [debug] [pid:3768083] [37mscheduling setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:31:10.134725Z] [debug] [pid:3768083] [37mscheduling switch_keyboard_layout tests/installation/language_keyboard/switch_keyboard_layout.pm[0m
+[2026-10-15T07:31:10.135301Z] [debug] [pid:3768083] [37mscheduling accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:31:10.135750Z] [debug] [pid:3768083] [37mscheduling disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:31:10.136429Z] [debug] [pid:3768083] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:31:10.137045Z] [debug] [pid:3768083] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:31:10.137499Z] [debug] [pid:3768083] [37mscheduling select_role_desktop_with_KDE_plasma tests/installation/system_role/select_role_desktop_with_KDE_plasma.pm[0m
+[2026-10-15T07:31:10.137968Z] [debug] [pid:3768083] [37mscheduling accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:31:10.138405Z] [debug] [pid:3768083] [37mscheduling accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:31:10.139032Z] [debug] [pid:3768083] [37mscheduling default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:31:10.139651Z] [debug] [pid:3768083] [37mscheduling validate_default_target tests/installation/installation_settings/validate_default_target.pm[0m
+[2026-10-15T07:31:10.140151Z] [debug] [pid:3768083] [37mscheduling disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:31:10.140585Z] [debug] [pid:3768083] [37mscheduling launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:31:10.141008Z] [debug] [pid:3768083] [37mscheduling confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:31:13.759365Z] [debug] [pid:3769944] [1;34m||| starting isosize tests/installation/isosize.pm[0m
+[2026-10-15T07:31:13.763897Z] [debug] [pid:3769944] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:34:38.279602Z] [debug] [pid:3769944] [1;34m||| starting setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:36:04.851754Z] [debug] [pid:3769944] [1;34m||| starting switch_keyboard_layout tests/installation/language_keyboard/switch_keyboard_layout.pm[0m
+[2026-10-15T07:36:15.151956Z] [debug] [pid:3769944] [1;34m||| starting accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:36:18.213631Z] [debug] [pid:3769944] [1;34m||| starting disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:36:37.327928Z] [debug] [pid:3769944] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:36:40.457727Z] [debug] [pid:3769944] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:37:22.758181Z] [debug] [pid:3769944] [1;34m||| starting select_role_desktop_with_KDE_plasma tests/installation/system_role/select_role_desktop_with_KDE_plasma.pm[0m
+[2026-10-15T07:37:28.830274Z] [debug] [pid:3769944] [1;34m||| starting accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:37:35.891708Z] [debug] [pid:3769944] [1;34m||| starting accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:37:55.080194Z] [debug] [pid:3769944] [1;34m||| starting default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:38:18.381571Z] [debug] [pid:3769944] [1;34m||| starting validate_default_target tests/installation/installation_settings/validate_default_target.pm[0m
+[2026-10-15T07:38:32.331502Z] [debug] [pid:3769944] [1;34m||| starting disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:38:45.430639Z] [debug] [pid:3769944] [1;34m||| starting launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:38:47.484806Z] [debug] [pid:3769944] [1;34m||| starting confirm_installation tests/installation/confirm_installation.pm[0m

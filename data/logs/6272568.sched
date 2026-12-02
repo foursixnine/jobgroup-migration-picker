@@ -1,0 +1,16 @@
+[2026-10-15T08:01:41.952736Z] [debug] [pid:2602833] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:01:41.953880Z] [debug] [pid:2602833] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:01:41.955147Z] [debug] [pid:2602833] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:01:41.957172Z] [debug] [pid:2602833] [37mscheduling php_version tests/console/php_version.pm[0m
+[2026-10-15T08:01:41.957921Z] [debug] [pid:2602833] [37mscheduling php_mysql tests/console/php_mysql.pm[0m
+[2026-10-15T08:01:41.958655Z] [debug] [pid:2602833] [37mscheduling php_postgresql tests/console/php_postgresql.pm[0m
+[2026-10-15T08:01:41.959571Z] [debug] [pid:2602833] [37mscheduling php_timezone tests/console/php_timezone.pm[0m
+[2026-10-15T08:01:41.960926Z] [debug] [pid:2602833] [37mscheduling apache2_php_fpm tests/console/apache2_php_fpm.pm[0m
+[2026-10-15T08:01:45.373137Z] [debug] [pid:2602954] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:01:45.425328Z] [debug] [pid:2602954] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:02:01.942010Z] [debug] [pid:2602954] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:02:47.312341Z] [debug] [pid:2602954] [1;34m||| starting php_version tests/console/php_version.pm[0m
+[2026-10-15T08:03:00.246469Z] [debug] [pid:2602954] [1;34m||| starting php_mysql tests/console/php_mysql.pm[0m
+[2026-10-15T08:03:11.977837Z] [debug] [pid:2602954] [1;34m||| starting php_postgresql tests/console/php_postgresql.pm[0m
+[2026-10-15T08:03:53.624297Z] [debug] [pid:2602954] [1;34m||| starting php_timezone tests/console/php_timezone.pm[0m
+[2026-10-15T08:03:54.531474Z] [debug] [pid:2602954] [1;34m||| starting apache2_php_fpm tests/console/apache2_php_fpm.pm[0m

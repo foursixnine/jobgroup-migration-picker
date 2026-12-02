@@ -1,0 +1,35 @@
+{
+  "updated_at": "2026-10-28T14:15:00.607848+00:00",
+  "decisions_count": 4,
+  "changes_applied": 3,
+  "decisions": {
+    "create_hdd_gnome_libyui": {
+      "target_flavor": "drop",
+      "target_anchor": "*agama_gnome_recycled_testsuite",
+      "machine": "uefi-3G",
+      "exclude_modules": "",
+      "modified": true
+    },
+    "create_hdd_agama_textmode_apparmor": {
+      "target_flavor": "agama-installer",
+      "target_anchor": "*agama",
+      "machine": "uefi-3G",
+      "exclude_modules": "",
+      "modified": true
+    },
+    "create_hdd_gnome_apparmor": {
+      "target_flavor": "agama-installer",
+      "target_anchor": "*agama",
+      "machine": "uefi-3G",
+      "exclude_modules": "",
+      "modified": true
+    },
+    "install_offline": {
+      "target_flavor": "offline-installer",
+      "target_anchor": "*agama",
+      "machine": "64bit-3G",
+      "exclude_modules": "",
+      "modified": true
+    }
+  }
+}

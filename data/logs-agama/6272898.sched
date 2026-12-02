@@ -1,0 +1,12 @@
+[2026-10-15T08:36:44.664382Z] [debug] [pid:3948207] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:36:44.665552Z] [debug] [pid:3948207] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:36:44.666132Z] [debug] [pid:3948207] [37mscheduling user_gui_login tests/x11/user_gui_login.pm[0m
+[2026-10-15T08:36:44.666683Z] [debug] [pid:3948207] [37mscheduling desktop_runner tests/x11/desktop_runner.pm[0m
+[2026-10-15T08:36:44.667373Z] [debug] [pid:3948207] [37mscheduling desktop_mainmenu tests/x11/desktop_mainmenu.pm[0m
+[2026-10-15T08:36:44.668591Z] [debug] [pid:3948207] [37mscheduling keymap_or_locale_x11 tests/locale/keymap_or_locale_x11.pm[0m
+[2026-10-15T08:36:44.669186Z] [debug] [pid:3948207] [37mscheduling xfce4_terminal tests/x11/xfce4_terminal.pm[0m
+[2026-10-15T08:36:44.669751Z] [debug] [pid:3948207] [37mscheduling ristretto tests/x11/ristretto.pm[0m
+[2026-10-15T08:36:44.670305Z] [debug] [pid:3948207] [37mscheduling thunar tests/x11/thunar.pm[0m
+[2026-10-15T08:36:44.670939Z] [debug] [pid:3948207] [37mscheduling xfce4_appfinder tests/x11/xfce4_appfinder.pm[0m
+[2026-10-15T08:36:44.671565Z] [debug] [pid:3948207] [37mscheduling xfce_lightdm_logout_login tests/x11/xfce_lightdm_logout_login.pm[0m
+[2026-10-15T08:36:44.672300Z] [debug] [pid:3948207] [37mscheduling reboot_xfce tests/x11/reboot_xfce.pm[0m

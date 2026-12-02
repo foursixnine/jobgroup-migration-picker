@@ -1,0 +1,56 @@
+[2026-10-15T07:31:23.930869Z] [debug] [pid:1769632] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:31:23.931701Z] [debug] [pid:1769632] [37mscheduling setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:31:23.932287Z] [debug] [pid:1769632] [37mscheduling accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:31:23.932735Z] [debug] [pid:1769632] [37mscheduling disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:31:23.933402Z] [debug] [pid:1769632] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:31:23.934004Z] [debug] [pid:1769632] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:31:23.934440Z] [debug] [pid:1769632] [37mscheduling select_role_desktop_with_GNOME tests/installation/system_role/select_role_desktop_with_GNOME.pm[0m
+[2026-10-15T07:31:23.935022Z] [debug] [pid:1769632] [37mscheduling select_guided_setup tests/installation/partitioning/select_guided_setup.pm[0m
+[2026-10-15T07:31:23.935460Z] [debug] [pid:1769632] [37mscheduling accept_default_part_scheme tests/installation/partitioning/guided_setup/accept_default_part_scheme.pm[0m
+[2026-10-15T07:31:23.935893Z] [debug] [pid:1769632] [37mscheduling select_filesystem_option_xfs tests/installation/partitioning/guided_setup/select_filesystem_option_xfs.pm[0m
+[2026-10-15T07:31:23.936334Z] [debug] [pid:1769632] [37mscheduling accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:31:23.936757Z] [debug] [pid:1769632] [37mscheduling accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:31:23.937346Z] [debug] [pid:1769632] [37mscheduling disable_autologin tests/installation/authentication/disable_autologin.pm[0m
+[2026-10-15T07:31:23.937970Z] [debug] [pid:1769632] [37mscheduling default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:31:23.938587Z] [debug] [pid:1769632] [37mscheduling select_patterns tests/installation/select_patterns.pm[0m
+[2026-10-15T07:31:23.939163Z] [debug] [pid:1769632] [37mscheduling validate_default_target tests/installation/installation_settings/validate_default_target.pm[0m
+[2026-10-15T07:31:23.939660Z] [debug] [pid:1769632] [37mscheduling disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:31:23.940079Z] [debug] [pid:1769632] [37mscheduling launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:31:23.940506Z] [debug] [pid:1769632] [37mscheduling confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:31:23.941129Z] [debug] [pid:1769632] [37mscheduling perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:31:23.942219Z] [debug] [pid:1769632] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:31:23.942665Z] [debug] [pid:1769632] [37mscheduling confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:31:23.944093Z] [debug] [pid:1769632] [37mscheduling handle_reboot tests/installation/handle_reboot.pm[0m
+[2026-10-15T07:31:23.945151Z] [debug] [pid:1769632] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:31:23.947410Z] [debug] [pid:1769632] [37mscheduling validate_partition_table_via_blkid tests/console/validate_partition_table_via_blkid.pm[0m
+[2026-10-15T07:31:23.948121Z] [debug] [pid:1769632] [37mscheduling validate_blockdevices tests/console/validate_blockdevices.pm[0m
+[2026-10-15T07:31:23.948873Z] [debug] [pid:1769632] [37mscheduling validate_free_space tests/console/validate_free_space.pm[0m
+[2026-10-15T07:31:23.949622Z] [debug] [pid:1769632] [37mscheduling validate_read_write tests/console/validate_read_write.pm[0m
+[2026-10-15T07:31:29.912839Z] [debug] [pid:1771767] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:34:39.043338Z] [debug] [pid:1771767] [1;34m||| starting setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:36:05.856173Z] [debug] [pid:1771767] [1;34m||| starting accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:36:08.928702Z] [debug] [pid:1771767] [1;34m||| starting disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:36:28.465474Z] [debug] [pid:1771767] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:36:31.607771Z] [debug] [pid:1771767] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:37:13.936217Z] [debug] [pid:1771767] [1;34m||| starting select_role_desktop_with_GNOME tests/installation/system_role/select_role_desktop_with_GNOME.pm[0m
+[2026-10-15T07:37:20.040580Z] [debug] [pid:1771767] [1;34m||| starting select_guided_setup tests/installation/partitioning/select_guided_setup.pm[0m
+[2026-10-15T07:37:26.122020Z] [debug] [pid:1771767] [1;34m||| starting accept_default_part_scheme tests/installation/partitioning/guided_setup/accept_default_part_scheme.pm[0m
+[2026-10-15T07:37:29.190360Z] [debug] [pid:1771767] [1;34m||| starting select_filesystem_option_xfs tests/installation/partitioning/guided_setup/select_filesystem_option_xfs.pm[0m
+[2026-10-15T07:37:34.258747Z] [debug] [pid:1771767] [1;34m||| starting accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:37:37.321488Z] [debug] [pid:1771767] [1;34m||| starting accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:37:58.508109Z] [debug] [pid:1771767] [1;34m||| starting disable_autologin tests/installation/authentication/disable_autologin.pm[0m
+[2026-10-15T07:38:14.762839Z] [debug] [pid:1771767] [1;34m||| starting default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:38:28.116939Z] [debug] [pid:1771767] [1;34m||| starting select_patterns tests/installation/select_patterns.pm[0m
+[2026-10-15T07:39:13.302403Z] [debug] [pid:1771767] [1;34m||| starting validate_default_target tests/installation/installation_settings/validate_default_target.pm[0m
+[2026-10-15T07:39:28.062140Z] [debug] [pid:1771767] [1;34m||| starting disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:39:41.234805Z] [debug] [pid:1771767] [1;34m||| starting launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:39:43.302718Z] [debug] [pid:1771767] [1;34m||| starting confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:39:46.366938Z] [debug] [pid:1771767] [1;34m||| starting perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:45:20.440605Z] [debug] [pid:1771767] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:45:58.715878Z] [debug] [pid:1771767] [1;34m||| starting confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:46:01.772387Z] [debug] [pid:1771767] [1;34m||| starting handle_reboot tests/installation/handle_reboot.pm[0m
+[2026-10-15T07:46:11.992520Z] [debug] [pid:1771767] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:47:43.612478Z] [debug] [pid:1771767] [1;34m||| starting validate_partition_table_via_blkid tests/console/validate_partition_table_via_blkid.pm[0m
+[2026-10-15T07:47:45.617945Z] [debug] [pid:1771767] [1;34m||| starting validate_blockdevices tests/console/validate_blockdevices.pm[0m
+[2026-10-15T07:47:45.949009Z] [debug] [pid:1771767] [1;34m||| starting validate_free_space tests/console/validate_free_space.pm[0m
+[2026-10-15T07:47:46.004308Z] [debug] [pid:1771767] [1;34m||| starting validate_read_write tests/console/validate_read_write.pm[0m

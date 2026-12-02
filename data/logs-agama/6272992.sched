@@ -1,0 +1,6 @@
+[2026-10-15T09:09:47.343593Z] [debug] [pid:2683747] [37mscheduling boot_agama tests/yam/agama/boot_agama.pm[0m
+[2026-10-15T09:09:47.344283Z] [debug] [pid:2683747] [37mscheduling agama_auto tests/yam/agama/agama_auto.pm[0m
+[2026-10-15T09:09:47.345466Z] [debug] [pid:2683747] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T09:09:47.346425Z] [debug] [pid:2683747] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T09:09:47.347384Z] [debug] [pid:2683747] [37mscheduling validate_md_raid tests/console/validate_md_raid.pm[0m
+[2026-10-15T09:09:47.348534Z] [debug] [pid:2683747] [37mscheduling validate_raid tests/console/validate_raid.pm[0m

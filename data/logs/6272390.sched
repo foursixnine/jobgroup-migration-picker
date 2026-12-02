@@ -1,0 +1,17 @@
+[2026-10-15T07:31:09.469089Z] [debug] [pid:3767682] [37mscheduling prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:31:09.469815Z] [debug] [pid:3767682] [37mscheduling isosize tests/installation/isosize.pm[0m
+[2026-10-15T07:31:09.471514Z] [debug] [pid:3767682] [37mscheduling bootloader_uefi tests/installation/bootloader_uefi.pm[0m
+[2026-10-15T07:31:09.476798Z] [debug] [pid:3767682] [37mscheduling installation tests/autoyast/installation.pm[0m
+[2026-10-15T07:31:09.477459Z] [debug] [pid:3767682] [37mscheduling console tests/autoyast/console.pm[0m
+[2026-10-15T07:31:09.478093Z] [debug] [pid:3767682] [37mscheduling login tests/autoyast/login.pm[0m
+[2026-10-15T07:31:09.478864Z] [debug] [pid:3767682] [37mscheduling repos tests/autoyast/repos.pm[0m
+[2026-10-15T07:31:09.479496Z] [debug] [pid:3767682] [37mscheduling clone tests/autoyast/clone.pm[0m
+[2026-10-15T07:31:09.480070Z] [debug] [pid:3767682] [37mscheduling logs tests/autoyast/logs.pm[0m
+[2026-10-15T07:31:09.480700Z] [debug] [pid:3767682] [37mscheduling autoyast_reboot tests/autoyast/autoyast_reboot.pm[0m
+[2026-10-15T07:31:09.482017Z] [debug] [pid:3767682] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:31:09.483092Z] [debug] [pid:3767682] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:31:09.489137Z] [debug] [pid:3767682] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:31:13.091807Z] [debug] [pid:3768657] [1;34m||| starting prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:31:13.167699Z] [debug] [pid:3768657] [1;34m||| starting isosize tests/installation/isosize.pm[0m
+[2026-10-15T07:31:13.170096Z] [debug] [pid:3768657] [1;34m||| starting bootloader_uefi tests/installation/bootloader_uefi.pm[0m
+[2026-10-15T07:34:37.040217Z] [debug] [pid:3768657] [1;34m||| starting installation tests/autoyast/installation.pm[0m

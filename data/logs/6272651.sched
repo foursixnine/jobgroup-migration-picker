@@ -1,0 +1,36 @@
+[2026-10-15T08:08:04.162702Z] [debug] [pid:3829888] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:08:04.166468Z] [debug] [pid:3829888] [37mscheduling selinux_setup tests/security/selinux/selinux_setup.pm[0m
+[2026-10-15T08:08:04.167228Z] [debug] [pid:3829888] [37mscheduling sestatus tests/security/selinux/sestatus.pm[0m
+[2026-10-15T08:08:04.168325Z] [debug] [pid:3829888] [37mscheduling selinux_smoke tests/security/selinux/selinux_smoke.pm[0m
+[2026-10-15T08:08:04.169256Z] [debug] [pid:3829888] [37mscheduling enforcing_mode_setup tests/security/selinux/enforcing_mode_setup.pm[0m
+[2026-10-15T08:08:04.170207Z] [debug] [pid:3829888] [37mscheduling semanage_fcontext tests/security/selinux/semanage_fcontext.pm[0m
+[2026-10-15T08:08:04.171159Z] [debug] [pid:3829888] [37mscheduling semanage_boolean tests/security/selinux/semanage_boolean.pm[0m
+[2026-10-15T08:08:04.172120Z] [debug] [pid:3829888] [37mscheduling fixfiles tests/security/selinux/fixfiles.pm[0m
+[2026-10-15T08:08:04.173103Z] [debug] [pid:3829888] [37mscheduling print_se_context tests/security/selinux/print_se_context.pm[0m
+[2026-10-15T08:08:04.174519Z] [debug] [pid:3829888] [37mscheduling audit2allow tests/security/selinux/audit2allow.pm[0m
+[2026-10-15T08:08:04.175477Z] [debug] [pid:3829888] [37mscheduling semodule tests/security/selinux/semodule.pm[0m
+[2026-10-15T08:08:04.176368Z] [debug] [pid:3829888] [37mscheduling setsebool tests/security/selinux/setsebool.pm[0m
+[2026-10-15T08:08:04.177231Z] [debug] [pid:3829888] [37mscheduling restorecon tests/security/selinux/restorecon.pm[0m
+[2026-10-15T08:08:04.178051Z] [debug] [pid:3829888] [37mscheduling chcon tests/security/selinux/chcon.pm[0m
+[2026-10-15T08:08:04.178949Z] [debug] [pid:3829888] [37mscheduling chcat tests/security/selinux/chcat.pm[0m
+[2026-10-15T08:08:04.179808Z] [debug] [pid:3829888] [37mscheduling set_get_enforce tests/security/selinux/set_get_enforce.pm[0m
+[2026-10-15T08:08:04.180549Z] [debug] [pid:3829888] [37mscheduling selinuxexeccon tests/security/selinux/selinuxexeccon.pm[0m
+[2026-10-15T08:08:04.181731Z] [debug] [pid:3829888] [37mscheduling setroubleshootd tests/security/selinux/setroubleshootd.pm[0m
+[2026-10-15T08:08:10.214826Z] [debug] [pid:3830290] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:08:28.815326Z] [debug] [pid:3830290] [1;34m||| starting selinux_setup tests/security/selinux/selinux_setup.pm[0m
+[2026-10-15T08:08:55.810344Z] [debug] [pid:3830290] [1;34m||| starting sestatus tests/security/selinux/sestatus.pm[0m
+[2026-10-15T08:08:55.819131Z] [debug] [pid:3830290] [1;34m||| starting selinux_smoke tests/security/selinux/selinux_smoke.pm[0m
+[2026-10-15T08:09:24.352268Z] [debug] [pid:3830290] [1;34m||| starting enforcing_mode_setup tests/security/selinux/enforcing_mode_setup.pm[0m
+[2026-10-15T08:09:26.832721Z] [debug] [pid:3830290] [1;34m||| starting semanage_fcontext tests/security/selinux/semanage_fcontext.pm[0m
+[2026-10-15T08:09:32.164153Z] [debug] [pid:3830290] [1;34m||| starting semanage_boolean tests/security/selinux/semanage_boolean.pm[0m
+[2026-10-15T08:10:37.089181Z] [debug] [pid:3830290] [1;34m||| starting fixfiles tests/security/selinux/fixfiles.pm[0m
+[2026-10-15T08:11:11.327687Z] [debug] [pid:3830290] [1;34m||| starting print_se_context tests/security/selinux/print_se_context.pm[0m
+[2026-10-15T08:11:11.403067Z] [debug] [pid:3830290] [1;34m||| starting audit2allow tests/security/selinux/audit2allow.pm[0m
+[2026-10-15T08:11:11.574658Z] [debug] [pid:3830290] [1;34m||| starting semodule tests/security/selinux/semodule.pm[0m
+[2026-10-15T08:11:32.514134Z] [debug] [pid:3830290] [1;34m||| starting setsebool tests/security/selinux/setsebool.pm[0m
+[2026-10-15T08:13:32.853130Z] [debug] [pid:3830290] [1;34m||| starting restorecon tests/security/selinux/restorecon.pm[0m
+[2026-10-15T08:14:13.943479Z] [debug] [pid:3830290] [1;34m||| starting chcon tests/security/selinux/chcon.pm[0m
+[2026-10-15T08:14:13.996735Z] [debug] [pid:3830290] [1;34m||| starting chcat tests/security/selinux/chcat.pm[0m
+[2026-10-15T08:14:18.109637Z] [debug] [pid:3830290] [1;34m||| starting set_get_enforce tests/security/selinux/set_get_enforce.pm[0m
+[2026-10-15T08:16:17.083960Z] [debug] [pid:3830290] [1;34m||| starting selinuxexeccon tests/security/selinux/selinuxexeccon.pm[0m
+[2026-10-15T08:16:17.096179Z] [debug] [pid:3830290] [1;34m||| starting setroubleshootd tests/security/selinux/setroubleshootd.pm[0m

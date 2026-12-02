@@ -1,0 +1,3 @@
+[2026-10-15T08:17:29.342669Z] [debug] [pid:3907296] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:29.344688Z] [debug] [pid:3907296] [37mscheduling setup_multimachine tests/network/setup_multimachine.pm[0m
+[2026-10-15T08:17:29.345886Z] [debug] [pid:3907296] [37mscheduling rsyslog_ossl_client tests/console/rsyslog_ossl_client.pm[0m

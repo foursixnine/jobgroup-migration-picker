@@ -1,0 +1,10 @@
+[2026-10-15T08:09:58.411152Z] [debug] [pid:1847950] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:09:58.411810Z] [debug] [pid:1847950] [37mscheduling disable_screensaver tests/x11/disable_screensaver.pm[0m
+[2026-10-15T08:09:58.413263Z] [debug] [pid:1847950] [37mscheduling openqa_bootstrap_container tests/openqa/install/openqa_bootstrap_container.pm[0m
+[2026-10-15T08:09:58.413887Z] [debug] [pid:1847950] [37mscheduling dashboard tests/openqa/webui/dashboard.pm[0m
+[2026-10-15T08:09:58.414452Z] [debug] [pid:1847950] [37mscheduling login tests/openqa/webui/login.pm[0m
+[2026-10-15T08:10:04.551945Z] [debug] [pid:1849208] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:10:40.219898Z] [debug] [pid:1849208] [1;34m||| starting disable_screensaver tests/x11/disable_screensaver.pm[0m
+[2026-10-15T08:11:27.918827Z] [debug] [pid:1849208] [1;34m||| starting openqa_bootstrap_container tests/openqa/install/openqa_bootstrap_container.pm[0m
+[2026-10-15T08:16:41.999812Z] [debug] [pid:1849208] [1;34m||| starting dashboard tests/openqa/webui/dashboard.pm[0m
+[2026-10-15T08:17:23.170775Z] [debug] [pid:1849208] [1;34m||| starting login tests/openqa/webui/login.pm[0m

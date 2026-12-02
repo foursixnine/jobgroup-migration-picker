@@ -1,0 +1,64 @@
+[2026-10-15T07:24:24.353451Z] [debug] [pid:3158498] [37mscheduling isosize tests/installation/isosize.pm[0m
+[2026-10-15T07:24:24.355475Z] [debug] [pid:3158498] [37mscheduling bootloader_uefi tests/installation/bootloader_uefi.pm[0m
+[2026-10-15T07:24:24.359178Z] [debug] [pid:3158498] [37mscheduling welcome tests/installation/welcome.pm[0m
+[2026-10-15T07:24:24.360330Z] [debug] [pid:3158498] [37mscheduling online_repos tests/installation/online_repos.pm[0m
+[2026-10-15T07:24:24.361123Z] [debug] [pid:3158498] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:24:24.361874Z] [debug] [pid:3158498] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:24:24.363199Z] [debug] [pid:3158498] [37mscheduling system_role tests/installation/system_role.pm[0m
+[2026-10-15T07:24:24.367532Z] [debug] [pid:3158498] [37mscheduling partitioning tests/installation/partitioning.pm[0m
+[2026-10-15T07:24:24.368346Z] [debug] [pid:3158498] [37mscheduling partitioning_finish tests/installation/partitioning_finish.pm[0m
+[2026-10-15T07:24:24.369232Z] [debug] [pid:3158498] [37mscheduling installer_timezone tests/installation/installer_timezone.pm[0m
+[2026-10-15T07:24:24.370509Z] [debug] [pid:3158498] [37mscheduling user_settings tests/installation/user_settings.pm[0m
+[2026-10-15T07:24:24.371395Z] [debug] [pid:3158498] [37mscheduling resolve_dependency_issues tests/installation/resolve_dependency_issues.pm[0m
+[2026-10-15T07:24:24.372184Z] [debug] [pid:3158498] [37mscheduling select_patterns tests/installation/select_patterns.pm[0m
+[2026-10-15T07:24:24.372390Z] [debug] [pid:3158498] [37mscheduling resolve_dependency_issues#1 tests/installation/resolve_dependency_issues.pm[0m
+[2026-10-15T07:24:24.374268Z] [debug] [pid:3158498] [37mscheduling installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:24:24.375593Z] [debug] [pid:3158498] [37mscheduling configure_bls tests/installation/configure_bls.pm[0m
+[2026-10-15T07:24:24.377090Z] [debug] [pid:3158498] [37mscheduling start_install tests/installation/start_install.pm[0m
+[2026-10-15T07:24:24.379428Z] [debug] [pid:3158498] [37mscheduling await_install tests/installation/await_install.pm[0m
+[2026-10-15T07:24:24.380940Z] [debug] [pid:3158498] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:24:24.382313Z] [debug] [pid:3158498] [37mscheduling reboot_after_installation tests/installation/reboot_after_installation.pm[0m
+[2026-10-15T07:24:24.384094Z] [debug] [pid:3158498] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:24:24.385495Z] [debug] [pid:3158498] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:24:24.393895Z] [debug] [pid:3158498] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:24:24.395019Z] [debug] [pid:3158498] [37mscheduling zypper_clear_repos tests/update/zypper_clear_repos.pm[0m
+[2026-10-15T07:24:24.395999Z] [debug] [pid:3158498] [37mscheduling zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:24:24.396781Z] [debug] [pid:3158498] [37mscheduling zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:24:24.397891Z] [debug] [pid:3158498] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T07:24:24.398944Z] [debug] [pid:3158498] [37mscheduling force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:24:24.399707Z] [debug] [pid:3158498] [37mscheduling check_selinux_fails tests/console/check_selinux_fails.pm[0m
+[2026-10-15T07:24:24.400645Z] [debug] [pid:3158498] [37mscheduling grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T07:24:24.402142Z] [debug] [pid:3158498] [37mscheduling cleanup_before_shutdown tests/shutdown/cleanup_before_shutdown.pm[0m
+[2026-10-15T07:24:24.403170Z] [debug] [pid:3158498] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m
+[2026-10-15T07:24:30.066595Z] [debug] [pid:3158558] [1;34m||| starting isosize tests/installation/isosize.pm[0m
+[2026-10-15T07:24:30.070035Z] [debug] [pid:3158558] [1;34m||| starting bootloader_uefi tests/installation/bootloader_uefi.pm[0m
+[2026-10-15T07:27:15.942927Z] [debug] [pid:3158558] [1;34m||| starting welcome tests/installation/welcome.pm[0m
+[2026-10-15T07:29:21.822795Z] [debug] [pid:3158558] [1;34m||| starting online_repos tests/installation/online_repos.pm[0m
+[2026-10-15T07:29:48.653680Z] [debug] [pid:3158558] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:29:54.965857Z] [debug] [pid:3158558] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:30:37.045797Z] [debug] [pid:3158558] [1;34m||| starting system_role tests/installation/system_role.pm[0m
+[2026-10-15T07:30:43.468625Z] [debug] [pid:3158558] [1;34m||| starting partitioning tests/installation/partitioning.pm[0m
+[2026-10-15T07:30:56.576915Z] [debug] [pid:3158558] [1;34m||| starting partitioning_finish tests/installation/partitioning_finish.pm[0m
+[2026-10-15T07:31:25.414454Z] [debug] [pid:3158558] [1;34m||| starting installer_timezone tests/installation/installer_timezone.pm[0m
+[2026-10-15T07:31:26.687419Z] [debug] [pid:3158558] [1;34m||| starting user_settings tests/installation/user_settings.pm[0m
+[2026-10-15T07:32:02.573550Z] [debug] [pid:3158558] [1;34m||| starting resolve_dependency_issues tests/installation/resolve_dependency_issues.pm[0m
+[2026-10-15T07:32:18.381519Z] [debug] [pid:3158558] [1;34m||| starting select_patterns tests/installation/select_patterns.pm[0m
+[2026-10-15T07:33:42.920546Z] [debug] [pid:3158558] [1;34m||| starting resolve_dependency_issues#1 tests/installation/resolve_dependency_issues.pm[0m
+[2026-10-15T07:33:56.942179Z] [debug] [pid:3158558] [1;34m||| starting installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:33:57.951515Z] [debug] [pid:3158558] [1;34m||| starting configure_bls tests/installation/configure_bls.pm[0m
+[2026-10-15T07:34:47.533140Z] [debug] [pid:3158558] [1;34m||| starting start_install tests/installation/start_install.pm[0m
+[2026-10-15T07:35:38.263641Z] [debug] [pid:3158558] [1;34m||| starting await_install tests/installation/await_install.pm[0m
+[2026-10-15T07:40:13.645024Z] [debug] [pid:3158558] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:40:53.125084Z] [debug] [pid:3158558] [1;34m||| starting reboot_after_installation tests/installation/reboot_after_installation.pm[0m
+[2026-10-15T07:41:25.590396Z] [debug] [pid:3158558] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:41:27.458706Z] [debug] [pid:3158558] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:42:54.781907Z] [debug] [pid:3158558] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:42:59.317221Z] [debug] [pid:3158558] [1;34m||| starting zypper_clear_repos tests/update/zypper_clear_repos.pm[0m
+[2026-10-15T07:42:59.807558Z] [debug] [pid:3158558] [1;34m||| starting zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:43:00.469463Z] [debug] [pid:3158558] [1;34m||| starting zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:43:06.002837Z] [debug] [pid:3158558] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T07:43:06.097204Z] [debug] [pid:3158558] [1;34m||| starting force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:44:55.062431Z] [debug] [pid:3158558] [1;34m||| starting check_selinux_fails tests/console/check_selinux_fails.pm[0m
+[2026-10-15T07:44:55.290250Z] [debug] [pid:3158558] [1;34m||| starting grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T07:44:55.873853Z] [debug] [pid:3158558] [1;34m||| starting cleanup_before_shutdown tests/shutdown/cleanup_before_shutdown.pm[0m
+[2026-10-15T07:46:06.686081Z] [debug] [pid:3158558] [1;34m||| starting shutdown tests/shutdown/shutdown.pm[0m

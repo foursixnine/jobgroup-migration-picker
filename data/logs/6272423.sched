@@ -1,0 +1,10 @@
+[2026-10-15T07:58:45.519503Z] [debug] [pid:1821167] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:58:45.520659Z] [debug] [pid:1821167] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:58:45.521492Z] [debug] [pid:1821167] [37mscheduling dracut tests/console/dracut.pm[0m
+[2026-10-15T07:58:45.522636Z] [debug] [pid:1821167] [37mscheduling coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T07:58:45.523548Z] [debug] [pid:1821167] [37mscheduling zypper_log_packages tests/console/zypper_log_packages.pm[0m
+[2026-10-15T07:58:51.762027Z] [debug] [pid:1826243] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:58:51.825719Z] [debug] [pid:1826243] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:59:11.787752Z] [debug] [pid:1826243] [1;34m||| starting dracut tests/console/dracut.pm[0m
+[2026-10-15T08:00:19.121118Z] [debug] [pid:1826243] [1;34m||| starting coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T08:00:19.686865Z] [debug] [pid:1826243] [1;34m||| starting zypper_log_packages tests/console/zypper_log_packages.pm[0m

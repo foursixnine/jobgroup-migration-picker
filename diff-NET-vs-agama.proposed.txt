@@ -1,0 +1,502 @@
+Diff: What is in 'docs/data/opensuse_tumbleweed.proposed.yaml' (opensuse-Tumbleweed-NET-x86_64) but missing in 'docs/data/opensuse_tumbleweed.proposed.yaml' (opensuse-Tumbleweed-agama-installer-x86_64)?
+--------------------------------------------------------------------------------
+--- In 'docs/data/opensuse_tumbleweed.proposed.yaml:opensuse-Tumbleweed-NET-x86_64' but MISSING in 'docs/data/opensuse_tumbleweed.proposed.yaml:opensuse-Tumbleweed-agama-installer-x86_64' ---
+- autoyast_gnome
+- create_hdd_minimalx
+- create_hdd_tumbleweed
+- create_hdd_tumbleweed_kde
+- cryptlvm
+- gnome+apparmor
+- gnome+selinux
+- gnome-gdm
+- install_only
+- kde+apparmor
+- kde+selinux
+- kde_dual_windows10
+- lvm-encrypt-separate-boot
+- lxde
+- minimalx
+- textmode
+- textmode+apparmor
+- textmode+selinux
+- uefi
+- uefi-os
+- update_tw2twnext_gnome
+- update_tw2twnext_kde
+- upgrade_Leap_15.0_gnome
+- xfce
+- zdup_in_x_tw2twnext_gnome
+- zdup_in_x_tw2twnext_kde
+- zdup_tw2twnext_gnome
+- zdup_tw2twnext_kde
+
+--- In 'docs/data/opensuse_tumbleweed.proposed.yaml:opensuse-Tumbleweed-agama-installer-x86_64' but MISSING in 'docs/data/opensuse_tumbleweed.proposed.yaml:opensuse-Tumbleweed-NET-x86_64' ---
++ RAID6_gpt_uefi
++ apparmor
++ apparmor_profile
++ autofs_client
++ autofs_server
++ base_os_gnome
++ base_os_kde
++ base_os_xfce
++ bci_389-ds_podman
++ bci_alertmanager_podman
++ bci_blackbox_exporter_podman
++ bci_busybox_podman
++ bci_cosign_podman
++ bci_gcc_13_podman
++ bci_gcc_14_podman
++ bci_gcc_15_podman
++ bci_git_podman
++ bci_golang_oldstable_podman
++ bci_golang_podman
++ bci_grafana_11_podman
++ bci_helm_latest_podman
++ bci_init_podman
++ bci_kiwi_podman
++ bci_mariadb-client_podman
++ bci_micro_podman
++ bci_minimal_podman
++ bci_nginx_podman
++ bci_nodejs_24_podman
++ bci_openjdk_11_podman
++ bci_openjdk_21_podman
++ bci_openjdk_25_podman
++ bci_pcp_podman
++ bci_postgres_14_podman
++ bci_postgres_15_podman
++ bci_postgres_16_podman
++ bci_postgres_17_podman
++ bci_postgres_18_podman
++ bci_prometheus_3_podman
++ bci_python_3.13_podman
++ bci_registry_podman
++ bci_ruby_4.0_podman
++ bci_rust_oldstable_podman
++ bci_rust_podman
++ bci_spack_podman
++ bci_tomcat_10_podman
++ bci_tomcat_9_podman
++ boot_to_snapshot
++ container_host_aardvark_testsuite
++ container_host_buildah_testsuite
++ container_host_buildah_testsuite_crun
++ container_host_conmon_testsuite
++ container_host_containerd
++ container_host_containerd_testsuite
++ container_host_docker_apparmor
++ container_host_docker_rootless_testsuite
++ container_host_docker_selinux
++ container_host_docker_stable_apparmor
++ container_host_docker_stable_selinux
++ container_host_docker_testsuite
++ container_host_helm
++ container_host_kubectl
++ container_host_multi_runtime_iptables
++ container_host_multi_runtime_nftables
++ container_host_netavark_testsuite
++ container_host_podman_apparmor
++ container_host_podman_crun
++ container_host_podman_e2e
++ container_host_podman_e2e_crun
++ container_host_podman_rootless_e2e
++ container_host_podman_rootless_e2e_crun
++ container_host_podman_selinux
++ container_host_podman_testsuite
++ container_host_podman_testsuite_crun
++ container_host_podman_tumbleweed
++ container_host_runc_testsuite
++ container_host_skopeo_testsuite
++ container_host_umoci_testsuite
++ containers_hpc_apptainer
++ containers_image
++ containers_tw_image_on_centos_host
++ containers_tw_image_on_ubuntu_host
++ core_gnome
++ core_kde
++ core_xfce
++ create_hdd_agama_gnome
++ create_hdd_agama_gnome_apparmor
++ create_hdd_agama_kde
++ create_hdd_agama_minimalx
++ create_hdd_agama_textmode
++ create_hdd_agama_textmode_apparmor
++ create_hdd_agama_xfce
++ create_hdd_gnome_wicked
++ create_swtpm_hdd
++ create_swtpm_hdd_uefi
++ desktop_amusement_gnome
++ desktop_amusement_kde
++ desktop_amusement_xfce
++ desktop_browsers_gnome
++ desktop_browsers_kde
++ desktop_browsers_xfce
++ desktop_extra_consoles_gnome
++ desktop_extra_consoles_kde
++ desktop_extra_consoles_xfce
++ desktop_multimedia_gnome
++ desktop_multimedia_kde
++ desktop_multimedia_xfce
++ desktop_office_gnome
++ desktop_office_kde
++ desktop_office_xfce
++ desktopapps-documentation
++ desktopapps-gb18030
++ desktopapps-gnome
++ desktopapps-message-gnome
++ desktopapps-other
++ desktopapps-remote-desktop-xrdp-client1
++ desktopapps-remote-desktop-xrdp-client2
++ desktopapps-remote-desktop-xrdp-server1
++ desktopapps-remote-desktop-xrdp-server2
++ extra_tests_dracut
++ extra_tests_filesystem
++ extra_tests_gnome
++ extra_tests_himmelblau
++ extra_tests_misc
++ extra_tests_on_kde
++ extra_tests_on_xfce
++ extra_tests_systemd-bsc_1241079
++ extra_tests_webserver
++ firewalld-policy-client
++ firewalld-policy-firewall
++ firewalld-policy-server
++ gnome-boot-hdd
++ gnuhealth
++ kea-client
++ kea-server
++ network_bonding_ping
++ network_bonding_target
++ openldap_to_389ds
++ openqa_bootstrap
++ openqa_bootstrap_container
++ openqa_bootstrap_nginx
++ openscap
++ oqs_provider
++ otherDE_awesome
++ otherDE_enlightenment
++ otherDE_lxqt
++ otherDE_mate
++ ovs-client
++ ovs-server
++ ping_client
++ ping_server
++ qemu
++ rsync-client
++ rsync-server
++ rsyslog_ossl_client
++ rsyslog_ossl_server
++ salt-master
++ salt-minion
++ secureboot_kernel_lockdown
++ security_389ds_server
++ security_389ds_sssd_client
++ security_audit
++ security_build_nested_hdd
++ security_crypto_policies
++ security_misc_o3
++ security_pam
++ security_swtpm
++ security_swtpm_uefi
++ security_tpm2
++ security_tpm2_uefi
++ security_tpm_selftest
++ selinux
++ stack_tests_php
++ stack_tests_python
++ storage_fde
++ storage_fde_tpm
++ storage_lvm
++ storage_lvm_fde_password
++ storage_lvm_fde_tpm
++ sway
++ sys-param-check
++ system_check
++ systemd-networkd
++ systemd_boot
++ textmode_extra_tests_development
++ textmode_extra_tests_kernel
++ textmode_extra_tests_networking
++ textmode_extra_tests_utils
++ tomcat
++ toolchain_zypper
++ toolkits
++ toolkits-kde
++ wicked_basic_ref
++ wicked_basic_sut
++ wireguard_client
++ wireguard_client_nm
++ wireguard_server
++ wireguard_server_nm
++ zdup-Leap-16.1-gnome
+
+
+--- Present in both ---
+= RAID0_gpt_uefi
+= RAID10_gpt_uefi
+= RAID1_gpt_uefi
+= RAID5_gpt_uefi
+= gnome
+= kde
+= zdup-Leap-15.6-gnome
+= zdup-Leap-15.6-kde
+
+
+# Copy the block below into a .dot file or viewer (e.g. https://dreampuf.github.io/GraphvizOnline/)
+digraph G {
+  rankdir=LR;
+  node [shape=box, style=filled, fontname="Helvetica"];
+  edge [color=gray50];
+
+  "opensuse-Tumbleweed-NET-x86_64" [fillcolor="#e1f5fe", shape=ellipse];
+  "opensuse-Tumbleweed-agama-installer-x86_64" [fillcolor="#e1f5fe", shape=ellipse];
+
+  // Unique to Source
+  node [fillcolor="#ffcdd2"];
+  "opensuse-Tumbleweed-NET-x86_64" -> "autoyast_gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "create_hdd_minimalx";
+  "opensuse-Tumbleweed-NET-x86_64" -> "create_hdd_tumbleweed";
+  "opensuse-Tumbleweed-NET-x86_64" -> "create_hdd_tumbleweed_kde";
+  "opensuse-Tumbleweed-NET-x86_64" -> "cryptlvm";
+  "opensuse-Tumbleweed-NET-x86_64" -> "gnome+apparmor";
+  "opensuse-Tumbleweed-NET-x86_64" -> "gnome+selinux";
+  "opensuse-Tumbleweed-NET-x86_64" -> "gnome-gdm";
+  "opensuse-Tumbleweed-NET-x86_64" -> "install_only";
+  "opensuse-Tumbleweed-NET-x86_64" -> "kde+apparmor";
+  "opensuse-Tumbleweed-NET-x86_64" -> "kde+selinux";
+  "opensuse-Tumbleweed-NET-x86_64" -> "kde_dual_windows10";
+  "opensuse-Tumbleweed-NET-x86_64" -> "lvm-encrypt-separate-boot";
+  "opensuse-Tumbleweed-NET-x86_64" -> "lxde";
+  "opensuse-Tumbleweed-NET-x86_64" -> "minimalx";
+  "opensuse-Tumbleweed-NET-x86_64" -> "textmode";
+  "opensuse-Tumbleweed-NET-x86_64" -> "textmode+apparmor";
+  "opensuse-Tumbleweed-NET-x86_64" -> "textmode+selinux";
+  "opensuse-Tumbleweed-NET-x86_64" -> "uefi";
+  "opensuse-Tumbleweed-NET-x86_64" -> "uefi-os";
+  "opensuse-Tumbleweed-NET-x86_64" -> "update_tw2twnext_gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "update_tw2twnext_kde";
+  "opensuse-Tumbleweed-NET-x86_64" -> "upgrade_Leap_15.0_gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "xfce";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup_in_x_tw2twnext_gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup_in_x_tw2twnext_kde";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup_tw2twnext_gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup_tw2twnext_kde";
+  // Unique to Target
+  node [fillcolor="#c8e6c9"];
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "RAID6_gpt_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "apparmor";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "apparmor_profile";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "autofs_client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "autofs_server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "base_os_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "base_os_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "base_os_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_389-ds_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_alertmanager_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_blackbox_exporter_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_busybox_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_cosign_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_gcc_13_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_gcc_14_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_gcc_15_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_git_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_golang_oldstable_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_golang_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_grafana_11_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_helm_latest_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_init_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_kiwi_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_mariadb-client_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_micro_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_minimal_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_nginx_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_nodejs_24_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_openjdk_11_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_openjdk_21_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_openjdk_25_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_pcp_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_postgres_14_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_postgres_15_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_postgres_16_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_postgres_17_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_postgres_18_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_prometheus_3_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_python_3.13_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_registry_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_ruby_4.0_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_rust_oldstable_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_rust_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_spack_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_tomcat_10_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "bci_tomcat_9_podman";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "boot_to_snapshot";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_aardvark_testsuite";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_buildah_testsuite";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_buildah_testsuite_crun";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_conmon_testsuite";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_containerd";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_containerd_testsuite";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_docker_apparmor";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_docker_rootless_testsuite";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_docker_selinux";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_docker_stable_apparmor";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_docker_stable_selinux";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_docker_testsuite";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_helm";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_kubectl";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_multi_runtime_iptables";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_multi_runtime_nftables";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_netavark_testsuite";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_podman_apparmor";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_podman_crun";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_podman_e2e";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_podman_e2e_crun";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_podman_rootless_e2e";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_podman_rootless_e2e_crun";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_podman_selinux";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_podman_testsuite";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_podman_testsuite_crun";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_podman_tumbleweed";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_runc_testsuite";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_skopeo_testsuite";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "container_host_umoci_testsuite";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "containers_hpc_apptainer";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "containers_image";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "containers_tw_image_on_centos_host";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "containers_tw_image_on_ubuntu_host";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "core_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "core_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "core_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_gnome_apparmor";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_minimalx";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_textmode";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_textmode_apparmor";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_agama_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_hdd_gnome_wicked";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_swtpm_hdd";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "create_swtpm_hdd_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_amusement_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_amusement_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_amusement_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_browsers_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_browsers_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_browsers_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_extra_consoles_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_extra_consoles_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_extra_consoles_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_multimedia_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_multimedia_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_multimedia_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_office_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_office_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktop_office_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-documentation";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-gb18030";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-message-gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-other";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-remote-desktop-xrdp-client1";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-remote-desktop-xrdp-client2";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-remote-desktop-xrdp-server1";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "desktopapps-remote-desktop-xrdp-server2";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_dracut";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_filesystem";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_himmelblau";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_misc";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_on_kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_on_xfce";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_systemd-bsc_1241079";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "extra_tests_webserver";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "firewalld-policy-client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "firewalld-policy-firewall";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "firewalld-policy-server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "gnome-boot-hdd";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "gnuhealth";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "kea-client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "kea-server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "network_bonding_ping";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "network_bonding_target";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "openldap_to_389ds";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "openqa_bootstrap";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "openqa_bootstrap_container";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "openqa_bootstrap_nginx";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "openscap";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "oqs_provider";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "otherDE_awesome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "otherDE_enlightenment";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "otherDE_lxqt";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "otherDE_mate";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "ovs-client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "ovs-server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "ping_client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "ping_server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "qemu";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "rsync-client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "rsync-server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "rsyslog_ossl_client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "rsyslog_ossl_server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "salt-master";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "salt-minion";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "secureboot_kernel_lockdown";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_389ds_server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_389ds_sssd_client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_audit";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_build_nested_hdd";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_crypto_policies";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_misc_o3";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_pam";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_swtpm";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_swtpm_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_tpm2";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_tpm2_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "security_tpm_selftest";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "selinux";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "stack_tests_php";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "stack_tests_python";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "storage_fde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "storage_fde_tpm";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "storage_lvm";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "storage_lvm_fde_password";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "storage_lvm_fde_tpm";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "sway";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "sys-param-check";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "system_check";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "systemd-networkd";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "systemd_boot";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "textmode_extra_tests_development";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "textmode_extra_tests_kernel";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "textmode_extra_tests_networking";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "textmode_extra_tests_utils";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "tomcat";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "toolchain_zypper";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "toolkits";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "toolkits-kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "wicked_basic_ref";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "wicked_basic_sut";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "wireguard_client";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "wireguard_client_nm";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "wireguard_server";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "wireguard_server_nm";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "zdup-Leap-16.1-gnome";
+  // Common Intersection
+  node [fillcolor="#f5f5f5"];
+  "opensuse-Tumbleweed-NET-x86_64" -> "RAID0_gpt_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "RAID0_gpt_uefi";
+  "opensuse-Tumbleweed-NET-x86_64" -> "RAID10_gpt_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "RAID10_gpt_uefi";
+  "opensuse-Tumbleweed-NET-x86_64" -> "RAID1_gpt_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "RAID1_gpt_uefi";
+  "opensuse-Tumbleweed-NET-x86_64" -> "RAID5_gpt_uefi";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "RAID5_gpt_uefi";
+  "opensuse-Tumbleweed-NET-x86_64" -> "gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "kde";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup-Leap-15.6-gnome";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "zdup-Leap-15.6-gnome";
+  "opensuse-Tumbleweed-NET-x86_64" -> "zdup-Leap-15.6-kde";
+  "opensuse-Tumbleweed-agama-installer-x86_64" -> "zdup-Leap-15.6-kde";
+}

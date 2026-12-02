@@ -1,0 +1,50 @@
+[2026-10-15T07:31:12.542129Z] [debug] [pid:3833451] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:31:12.542944Z] [debug] [pid:3833451] [37mscheduling setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:31:12.543530Z] [debug] [pid:3833451] [37mscheduling accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:31:12.543962Z] [debug] [pid:3833451] [37mscheduling disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:31:12.544638Z] [debug] [pid:3833451] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:31:12.545238Z] [debug] [pid:3833451] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:31:12.545679Z] [debug] [pid:3833451] [37mscheduling select_role_desktop_with_KDE_plasma tests/installation/system_role/select_role_desktop_with_KDE_plasma.pm[0m
+[2026-10-15T07:31:12.546256Z] [debug] [pid:3833451] [37mscheduling select_guided_setup tests/installation/partitioning/select_guided_setup.pm[0m
+[2026-10-15T07:31:12.546692Z] [debug] [pid:3833451] [37mscheduling accept_default_part_scheme tests/installation/partitioning/guided_setup/accept_default_part_scheme.pm[0m
+[2026-10-15T07:31:12.547108Z] [debug] [pid:3833451] [37mscheduling accept_default_fs_options tests/installation/partitioning/guided_setup/accept_default_fs_options.pm[0m
+[2026-10-15T07:31:12.547570Z] [debug] [pid:3833451] [37mscheduling accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:31:12.547998Z] [debug] [pid:3833451] [37mscheduling accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:31:12.548620Z] [debug] [pid:3833451] [37mscheduling default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:31:12.549151Z] [debug] [pid:3833451] [37mscheduling disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:31:12.549732Z] [debug] [pid:3833451] [37mscheduling validate_default_target tests/installation/installation_settings/validate_default_target.pm[0m
+[2026-10-15T07:31:12.550158Z] [debug] [pid:3833451] [37mscheduling launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:31:12.550580Z] [debug] [pid:3833451] [37mscheduling confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:31:12.551324Z] [debug] [pid:3833451] [37mscheduling perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:31:12.552896Z] [debug] [pid:3833451] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:31:12.553344Z] [debug] [pid:3833451] [37mscheduling confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:31:12.554607Z] [debug] [pid:3833451] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:31:12.555672Z] [debug] [pid:3833451] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:31:12.556569Z] [debug] [pid:3833451] [37mscheduling validate_no_cow_attribute tests/console/validate_no_cow_attribute.pm[0m
+[2026-10-15T07:31:12.557762Z] [debug] [pid:3833451] [37mscheduling verify_no_separate_home tests/console/verify_no_separate_home.pm[0m
+[2026-10-15T07:31:12.558446Z] [debug] [pid:3833451] [37mscheduling validate_subvolumes tests/console/validate_subvolumes.pm[0m
+[2026-10-15T07:31:18.541988Z] [debug] [pid:3834952] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:34:26.633197Z] [debug] [pid:3834952] [1;34m||| starting setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:35:53.485910Z] [debug] [pid:3834952] [1;34m||| starting accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:35:56.556033Z] [debug] [pid:3834952] [1;34m||| starting disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:36:16.050605Z] [debug] [pid:3834952] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:36:19.209741Z] [debug] [pid:3834952] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:37:01.707761Z] [debug] [pid:3834952] [1;34m||| starting select_role_desktop_with_KDE_plasma tests/installation/system_role/select_role_desktop_with_KDE_plasma.pm[0m
+[2026-10-15T07:37:07.802439Z] [debug] [pid:3834952] [1;34m||| starting select_guided_setup tests/installation/partitioning/select_guided_setup.pm[0m
+[2026-10-15T07:37:12.320529Z] [debug] [pid:3834952] [1;34m||| starting accept_default_part_scheme tests/installation/partitioning/guided_setup/accept_default_part_scheme.pm[0m
+[2026-10-15T07:37:15.380149Z] [debug] [pid:3834952] [1;34m||| starting accept_default_fs_options tests/installation/partitioning/guided_setup/accept_default_fs_options.pm[0m
+[2026-10-15T07:37:18.454614Z] [debug] [pid:3834952] [1;34m||| starting accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:37:21.516863Z] [debug] [pid:3834952] [1;34m||| starting accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:37:40.768627Z] [debug] [pid:3834952] [1;34m||| starting default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:38:06.244307Z] [debug] [pid:3834952] [1;34m||| starting disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:38:23.406050Z] [debug] [pid:3834952] [1;34m||| starting validate_default_target tests/installation/installation_settings/validate_default_target.pm[0m
+[2026-10-15T07:38:37.501866Z] [debug] [pid:3834952] [1;34m||| starting launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:38:39.555628Z] [debug] [pid:3834952] [1;34m||| starting confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:38:42.617588Z] [debug] [pid:3834952] [1;34m||| starting perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:45:53.012672Z] [debug] [pid:3834952] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:46:31.536129Z] [debug] [pid:3834952] [1;34m||| starting confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:46:34.596351Z] [debug] [pid:3834952] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:46:43.567125Z] [debug] [pid:3834952] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:47:48.803175Z] [debug] [pid:3834952] [1;34m||| starting validate_no_cow_attribute tests/console/validate_no_cow_attribute.pm[0m
+[2026-10-15T07:47:49.916867Z] [debug] [pid:3834952] [1;34m||| starting verify_no_separate_home tests/console/verify_no_separate_home.pm[0m
+[2026-10-15T07:47:49.971194Z] [debug] [pid:3834952] [1;34m||| starting validate_subvolumes tests/console/validate_subvolumes.pm[0m

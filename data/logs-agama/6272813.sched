@@ -1,0 +1,8 @@
+[2026-10-15T08:38:25.235591Z] [debug] [pid:1909493] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:38:25.237680Z] [debug] [pid:1909493] [37mscheduling agama tests/installation/agama.pm[0m
+[2026-10-15T08:38:25.238972Z] [debug] [pid:1909493] [37mscheduling agama_reboot tests/installation/agama_reboot.pm[0m
+[2026-10-15T08:38:25.240454Z] [debug] [pid:1909493] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T08:38:25.241858Z] [debug] [pid:1909493] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T08:38:25.242824Z] [debug] [pid:1909493] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T08:38:25.249109Z] [debug] [pid:1909493] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:38:25.249950Z] [debug] [pid:1909493] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m

@@ -1,0 +1,36 @@
+[2026-10-15T08:29:16.522371Z] [debug] [pid:2640880] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:29:16.523711Z] [debug] [pid:2640880] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:29:16.524515Z] [debug] [pid:2640880] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:29:16.525230Z] [debug] [pid:2640880] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T08:29:16.527614Z] [debug] [pid:2640880] [37mscheduling enable_y2_firstboot tests/installation/enable_y2_firstboot.pm[0m
+[2026-10-15T08:29:16.528317Z] [debug] [pid:2640880] [37mscheduling setup_libyui_firstboot tests/installation/setup_libyui_firstboot.pm[0m
+[2026-10-15T08:29:16.528916Z] [debug] [pid:2640880] [37mscheduling autoyast_reboot tests/autoyast/autoyast_reboot.pm[0m
+[2026-10-15T08:29:16.530109Z] [debug] [pid:2640880] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T08:29:16.531405Z] [debug] [pid:2640880] [37mscheduling firstboot_keyboard_layout tests/installation/yast_firstboot/firstboot_keyboard_layout.pm[0m
+[2026-10-15T08:29:16.531899Z] [debug] [pid:2640880] [37mscheduling firstboot_welcome tests/installation/yast_firstboot/firstboot_welcome.pm[0m
+[2026-10-15T08:29:16.532410Z] [debug] [pid:2640880] [37mscheduling firstboot_license_agreement_custom tests/installation/yast_firstboot/firstboot_license_agreement_custom.pm[0m
+[2026-10-15T08:29:16.532805Z] [debug] [pid:2640880] [37mscheduling firstboot_hostname tests/installation/yast_firstboot/firstboot_hostname.pm[0m
+[2026-10-15T08:29:16.533198Z] [debug] [pid:2640880] [37mscheduling firstboot_ntp_client tests/installation/yast_firstboot/firstboot_ntp_client.pm[0m
+[2026-10-15T08:29:16.533747Z] [debug] [pid:2640880] [37mscheduling enable_autologin tests/installation/authentication/enable_autologin.pm[0m
+[2026-10-15T08:29:16.534334Z] [debug] [pid:2640880] [37mscheduling firstboot_user_simple_pwd tests/installation/authentication/firstboot_user_simple_pwd.pm[0m
+[2026-10-15T08:29:16.534812Z] [debug] [pid:2640880] [37mscheduling firstboot_finish_setup tests/installation/yast_firstboot/firstboot_finish_setup.pm[0m
+[2026-10-15T08:29:16.535473Z] [debug] [pid:2640880] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T08:29:16.536081Z] [debug] [pid:2640880] [37mscheduling validate_yast2_firstboot_configuration tests/console/validate_yast2_firstboot_configuration.pm[0m
+[2026-10-15T08:29:22.271987Z] [debug] [pid:2641393] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:29:57.450073Z] [debug] [pid:2641393] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:30:41.255019Z] [debug] [pid:2641393] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:31:36.217152Z] [debug] [pid:2641393] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T08:31:38.266667Z] [debug] [pid:2641393] [1;34m||| starting enable_y2_firstboot tests/installation/enable_y2_firstboot.pm[0m
+[2026-10-15T08:32:32.884224Z] [debug] [pid:2641393] [1;34m||| starting setup_libyui_firstboot tests/installation/setup_libyui_firstboot.pm[0m
+[2026-10-15T08:32:52.827253Z] [debug] [pid:2641393] [1;34m||| starting autoyast_reboot tests/autoyast/autoyast_reboot.pm[0m
+[2026-10-15T08:32:53.143078Z] [debug] [pid:2641393] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T08:33:01.681498Z] [debug] [pid:2641393] [1;34m||| starting firstboot_keyboard_layout tests/installation/yast_firstboot/firstboot_keyboard_layout.pm[0m
+[2026-10-15T08:33:24.298494Z] [debug] [pid:2641393] [1;34m||| starting firstboot_welcome tests/installation/yast_firstboot/firstboot_welcome.pm[0m
+[2026-10-15T08:33:29.352832Z] [debug] [pid:2641393] [1;34m||| starting firstboot_license_agreement_custom tests/installation/yast_firstboot/firstboot_license_agreement_custom.pm[0m
+[2026-10-15T08:33:40.434365Z] [debug] [pid:2641393] [1;34m||| starting firstboot_hostname tests/installation/yast_firstboot/firstboot_hostname.pm[0m
+[2026-10-15T08:33:45.486935Z] [debug] [pid:2641393] [1;34m||| starting firstboot_ntp_client tests/installation/yast_firstboot/firstboot_ntp_client.pm[0m
+[2026-10-15T08:33:48.535927Z] [debug] [pid:2641393] [1;34m||| starting enable_autologin tests/installation/authentication/enable_autologin.pm[0m
+[2026-10-15T08:33:52.675500Z] [debug] [pid:2641393] [1;34m||| starting firstboot_user_simple_pwd tests/installation/authentication/firstboot_user_simple_pwd.pm[0m
+[2026-10-15T08:34:03.875136Z] [debug] [pid:2641393] [1;34m||| starting firstboot_finish_setup tests/installation/yast_firstboot/firstboot_finish_setup.pm[0m
+[2026-10-15T08:34:08.927974Z] [debug] [pid:2641393] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T08:34:32.840106Z] [debug] [pid:2641393] [1;34m||| starting validate_yast2_firstboot_configuration tests/console/validate_yast2_firstboot_configuration.pm[0m

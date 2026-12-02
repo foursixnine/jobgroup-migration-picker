@@ -1,0 +1,52 @@
+[2026-10-15T08:11:10.309528Z] [debug] [pid:3893284] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:11:10.315914Z] [debug] [pid:3893284] [37mscheduling host_configuration tests/containers/host_configuration.pm[0m
+[2026-10-15T08:11:10.316917Z] [debug] [pid:3893284] [37mscheduling enable_mac tests/console/enable_mac.pm[0m
+[2026-10-15T08:11:10.323970Z] [debug] [pid:3893284] [37mscheduling podman tests/containers/container_engine.pm[0m
+[2026-10-15T08:11:10.326892Z] [debug] [pid:3893284] [37mscheduling image_podman tests/containers/image.pm[0m
+[2026-10-15T08:11:10.327981Z] [debug] [pid:3893284] [37mscheduling podman_3rd_party_images tests/containers/third_party_images.pm[0m
+[2026-10-15T08:11:10.328934Z] [debug] [pid:3893284] [37mscheduling podman_privileged_mode tests/containers/privileged_mode.pm[0m
+[2026-10-15T08:11:10.329762Z] [debug] [pid:3893284] [37mscheduling podman_artifact tests/containers/podman_artifact.pm[0m
+[2026-10-15T08:11:10.330923Z] [debug] [pid:3893284] [37mscheduling podman_registry tests/containers/registry.pm[0m
+[2026-10-15T08:11:10.331816Z] [debug] [pid:3893284] [37mscheduling podman_bci_systemd tests/containers/podman_bci_systemd.pm[0m
+[2026-10-15T08:11:10.332874Z] [debug] [pid:3893284] [37mscheduling podman_pods tests/containers/podman_pods.pm[0m
+[2026-10-15T08:11:10.333875Z] [debug] [pid:3893284] [37mscheduling podman_firewall tests/containers/firewall.pm[0m
+[2026-10-15T08:11:10.346296Z] [debug] [pid:3893284] [37mscheduling podman_netavark tests/containers/podman_netavark.pm[0m
+[2026-10-15T08:11:10.347644Z] [debug] [pid:3893284] [37mscheduling skopeo tests/containers/skopeo.pm[0m
+[2026-10-15T08:11:10.348871Z] [debug] [pid:3893284] [37mscheduling podman_quadlet tests/containers/podman_quadlet.pm[0m
+[2026-10-15T08:11:10.349876Z] [debug] [pid:3893284] [37mscheduling secret_podman tests/containers/secret.pm[0m
+[2026-10-15T08:11:10.351392Z] [debug] [pid:3893284] [37mscheduling rootless_podman tests/containers/rootless_podman.pm[0m
+[2026-10-15T08:11:10.352386Z] [debug] [pid:3893284] [37mscheduling podman_remote tests/containers/podman_remote.pm[0m
+[2026-10-15T08:11:10.353334Z] [debug] [pid:3893284] [37mscheduling distrobox tests/containers/distrobox.pm[0m
+[2026-10-15T08:11:10.354578Z] [debug] [pid:3893284] [37mscheduling podman_buildah tests/containers/buildah.pm[0m
+[2026-10-15T08:11:10.355805Z] [debug] [pid:3893284] [37mscheduling volumes_podman tests/containers/volumes.pm[0m
+[2026-10-15T08:11:10.356885Z] [debug] [pid:3893284] [37mscheduling podman_compose tests/containers/compose.pm[0m
+[2026-10-15T08:11:10.357836Z] [debug] [pid:3893284] [37mscheduling podman_seccomp tests/containers/seccomp.pm[0m
+[2026-10-15T08:11:10.359135Z] [debug] [pid:3893284] [37mscheduling podman_isolation tests/containers/isolation.pm[0m
+[2026-10-15T08:11:10.360595Z] [debug] [pid:3893284] [37mscheduling podmansh tests/containers/podmansh.pm[0m
+[2026-10-15T08:11:10.361311Z] [debug] [pid:3893284] [37mscheduling coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T08:11:16.332521Z] [debug] [pid:3893859] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:11:32.065241Z] [debug] [pid:3893859] [1;34m||| starting host_configuration tests/containers/host_configuration.pm[0m
+[2026-10-15T08:12:57.595253Z] [debug] [pid:3893859] [1;34m||| starting enable_mac tests/console/enable_mac.pm[0m
+[2026-10-15T08:12:57.725761Z] [debug] [pid:3893859] [1;34m||| starting podman tests/containers/container_engine.pm[0m
+[2026-10-15T08:16:32.301166Z] [debug] [pid:3893859] [1;34m||| starting image_podman tests/containers/image.pm[0m
+[2026-10-15T08:17:35.659527Z] [debug] [pid:3893859] [1;34m||| starting podman_3rd_party_images tests/containers/third_party_images.pm[0m
+[2026-10-15T08:18:35.039173Z] [debug] [pid:3893859] [1;34m||| starting podman_privileged_mode tests/containers/privileged_mode.pm[0m
+[2026-10-15T08:18:51.545373Z] [debug] [pid:3893859] [1;34m||| starting podman_artifact tests/containers/podman_artifact.pm[0m
+[2026-10-15T08:18:52.005699Z] [debug] [pid:3893859] [1;34m||| starting podman_registry tests/containers/registry.pm[0m
+[2026-10-15T08:18:59.979386Z] [debug] [pid:3893859] [1;34m||| starting podman_bci_systemd tests/containers/podman_bci_systemd.pm[0m
+[2026-10-15T08:19:12.998201Z] [debug] [pid:3893859] [1;34m||| starting podman_pods tests/containers/podman_pods.pm[0m
+[2026-10-15T08:19:41.090109Z] [debug] [pid:3893859] [1;34m||| starting podman_firewall tests/containers/firewall.pm[0m
+[2026-10-15T08:20:01.751555Z] [debug] [pid:3893859] [1;34m||| starting podman_netavark tests/containers/podman_netavark.pm[0m
+[2026-10-15T08:20:36.933671Z] [debug] [pid:3893859] [1;34m||| starting skopeo tests/containers/skopeo.pm[0m
+[2026-10-15T08:20:42.484825Z] [debug] [pid:3893859] [1;34m||| starting podman_quadlet tests/containers/podman_quadlet.pm[0m
+[2026-10-15T08:21:01.218972Z] [debug] [pid:3893859] [1;34m||| starting secret_podman tests/containers/secret.pm[0m
+[2026-10-15T08:21:03.999249Z] [debug] [pid:3893859] [1;34m||| starting rootless_podman tests/containers/rootless_podman.pm[0m
+[2026-10-15T08:22:26.120756Z] [debug] [pid:3893859] [1;34m||| starting podman_remote tests/containers/podman_remote.pm[0m
+[2026-10-15T08:22:46.655308Z] [debug] [pid:3893859] [1;34m||| starting distrobox tests/containers/distrobox.pm[0m
+[2026-10-15T08:26:25.496520Z] [debug] [pid:3893859] [1;34m||| starting podman_buildah tests/containers/buildah.pm[0m
+[2026-10-15T08:46:32.089447Z] [debug] [pid:3893859] [1;34m||| starting volumes_podman tests/containers/volumes.pm[0m
+[2026-10-15T08:48:18.524367Z] [debug] [pid:3893859] [1;34m||| starting podman_compose tests/containers/compose.pm[0m
+[2026-10-15T08:50:37.170723Z] [debug] [pid:3893859] [1;34m||| starting podman_seccomp tests/containers/seccomp.pm[0m
+[2026-10-15T08:50:41.430854Z] [debug] [pid:3893859] [1;34m||| starting podman_isolation tests/containers/isolation.pm[0m
+[2026-10-15T08:59:59.930982Z] [debug] [pid:3893859] [1;34m||| starting podmansh tests/containers/podmansh.pm[0m
+[2026-10-15T09:01:03.896747Z] [debug] [pid:3893859] [1;34m||| starting coredump_collect tests/console/coredump_collect.pm[0m

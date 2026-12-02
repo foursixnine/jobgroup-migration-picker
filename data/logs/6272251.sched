@@ -1,0 +1,44 @@
+[2026-10-15T07:45:07.958668Z] [debug] [pid:3789100] [37mscheduling isosize tests/installation/isosize.pm[0m
+[2026-10-15T07:45:07.960455Z] [debug] [pid:3789100] [37mscheduling bootloader_uefi tests/installation/bootloader_uefi.pm[0m
+[2026-10-15T07:45:07.964357Z] [debug] [pid:3789100] [37mscheduling welcome tests/installation/welcome.pm[0m
+[2026-10-15T07:45:07.965321Z] [debug] [pid:3789100] [37mscheduling online_repos tests/installation/online_repos.pm[0m
+[2026-10-15T07:45:07.966005Z] [debug] [pid:3789100] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:45:07.966659Z] [debug] [pid:3789100] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:45:07.967600Z] [debug] [pid:3789100] [37mscheduling system_role tests/installation/system_role.pm[0m
+[2026-10-15T07:45:07.970530Z] [debug] [pid:3789100] [37mscheduling partitioning tests/installation/partitioning.pm[0m
+[2026-10-15T07:45:07.971143Z] [debug] [pid:3789100] [37mscheduling partitioning_finish tests/installation/partitioning_finish.pm[0m
+[2026-10-15T07:45:07.971810Z] [debug] [pid:3789100] [37mscheduling installer_timezone tests/installation/installer_timezone.pm[0m
+[2026-10-15T07:45:07.972758Z] [debug] [pid:3789100] [37mscheduling user_settings tests/installation/user_settings.pm[0m
+[2026-10-15T07:45:07.973450Z] [debug] [pid:3789100] [37mscheduling resolve_dependency_issues tests/installation/resolve_dependency_issues.pm[0m
+[2026-10-15T07:45:07.974806Z] [debug] [pid:3789100] [37mscheduling installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:45:07.975774Z] [debug] [pid:3789100] [37mscheduling configure_bls tests/installation/configure_bls.pm[0m
+[2026-10-15T07:45:07.977139Z] [debug] [pid:3789100] [37mscheduling start_install tests/installation/start_install.pm[0m
+[2026-10-15T07:45:07.978939Z] [debug] [pid:3789100] [37mscheduling await_install tests/installation/await_install.pm[0m
+[2026-10-15T07:45:07.980067Z] [debug] [pid:3789100] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:45:07.981075Z] [debug] [pid:3789100] [37mscheduling reboot_after_installation tests/installation/reboot_after_installation.pm[0m
+[2026-10-15T07:45:07.982374Z] [debug] [pid:3789100] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:45:07.983425Z] [debug] [pid:3789100] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:45:07.984299Z] [debug] [pid:3789100] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:45:07.990406Z] [debug] [pid:3789100] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:45:13.851770Z] [debug] [pid:3789600] [1;34m||| starting isosize tests/installation/isosize.pm[0m
+[2026-10-15T07:45:13.855661Z] [debug] [pid:3789600] [1;34m||| starting bootloader_uefi tests/installation/bootloader_uefi.pm[0m
+[2026-10-15T07:47:59.875610Z] [debug] [pid:3789600] [1;34m||| starting welcome tests/installation/welcome.pm[0m
+[2026-10-15T07:50:59.508285Z] [debug] [pid:3789600] [1;34m||| starting online_repos tests/installation/online_repos.pm[0m
+[2026-10-15T07:51:24.949832Z] [debug] [pid:3789600] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:51:32.666248Z] [debug] [pid:3789600] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:52:15.294966Z] [debug] [pid:3789600] [1;34m||| starting system_role tests/installation/system_role.pm[0m
+[2026-10-15T07:52:21.902761Z] [debug] [pid:3789600] [1;34m||| starting partitioning tests/installation/partitioning.pm[0m
+[2026-10-15T07:52:35.032889Z] [debug] [pid:3789600] [1;34m||| starting partitioning_finish tests/installation/partitioning_finish.pm[0m
+[2026-10-15T07:53:03.209499Z] [debug] [pid:3789600] [1;34m||| starting installer_timezone tests/installation/installer_timezone.pm[0m
+[2026-10-15T07:53:04.489612Z] [debug] [pid:3789600] [1;34m||| starting user_settings tests/installation/user_settings.pm[0m
+[2026-10-15T07:53:39.317304Z] [debug] [pid:3789600] [1;34m||| starting resolve_dependency_issues tests/installation/resolve_dependency_issues.pm[0m
+[2026-10-15T07:53:53.185818Z] [debug] [pid:3789600] [1;34m||| starting installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:54:09.159019Z] [debug] [pid:3789600] [1;34m||| starting configure_bls tests/installation/configure_bls.pm[0m
+[2026-10-15T07:54:37.223071Z] [debug] [pid:3789600] [1;34m||| starting start_install tests/installation/start_install.pm[0m
+[2026-10-15T07:55:28.011234Z] [debug] [pid:3789600] [1;34m||| starting await_install tests/installation/await_install.pm[0m
+[2026-10-15T08:06:55.760885Z] [debug] [pid:3789600] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T08:07:35.319018Z] [debug] [pid:3789600] [1;34m||| starting reboot_after_installation tests/installation/reboot_after_installation.pm[0m
+[2026-10-15T08:07:36.760800Z] [debug] [pid:3789600] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T08:07:45.586386Z] [debug] [pid:3789600] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T08:08:55.755136Z] [debug] [pid:3789600] [1;34m||| starting opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T08:10:05.014045Z] [debug] [pid:3789600] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m

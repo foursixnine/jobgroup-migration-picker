@@ -1,0 +1,48 @@
+[2026-10-15T08:49:08.543752Z] [debug] [pid:3986568] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:49:08.545437Z] [debug] [pid:3986568] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:49:08.546367Z] [debug] [pid:3986568] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:49:08.547166Z] [debug] [pid:3986568] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T08:49:08.547787Z] [debug] [pid:3986568] [37mscheduling xterm tests/x11/xterm.pm[0m
+[2026-10-15T08:49:08.548592Z] [debug] [pid:3986568] [37mscheduling setup_libyui_running_system tests/console/setup_libyui_running_system.pm[0m
+[2026-10-15T08:49:08.549190Z] [debug] [pid:3986568] [37mscheduling disable_screensaver tests/x11/disable_screensaver.pm[0m
+[2026-10-15T08:49:08.552588Z] [debug] [pid:3986568] [37mscheduling yast2_system_settings tests/yast2_gui/yast2_system_settings.pm[0m
+[2026-10-15T08:49:08.554618Z] [debug] [pid:3986568] [37mscheduling yast2_control_center tests/yast2_gui/yast2_control_center.pm[0m
+[2026-10-15T08:49:08.555767Z] [debug] [pid:3986568] [37mscheduling yast2_lan_restart tests/x11/yast2_lan_restart.pm[0m
+[2026-10-15T08:49:08.556544Z] [debug] [pid:3986568] [37mscheduling yast2_bootloader tests/yast2_gui/yast2_bootloader.pm[0m
+[2026-10-15T08:49:08.558094Z] [debug] [pid:3986568] [37mscheduling bootcode_options tests/yast2_gui/bootloader/bootcode_options.pm[0m
+[2026-10-15T08:49:08.558842Z] [debug] [pid:3986568] [37mscheduling yast2_datetime tests/yast2_gui/yast2_datetime.pm[0m
+[2026-10-15T08:49:08.559870Z] [debug] [pid:3986568] [37mscheduling yast2_firewall_stop_service tests/yast2_gui/yast2_firewall_stop_service.pm[0m
+[2026-10-15T08:49:08.560893Z] [debug] [pid:3986568] [37mscheduling yast2_firewall_start_service tests/yast2_gui/yast2_firewall_start_service.pm[0m
+[2026-10-15T08:49:08.561860Z] [debug] [pid:3986568] [37mscheduling yast2_firewall_set_default_zone tests/yast2_gui/yast2_firewall_set_default_zone.pm[0m
+[2026-10-15T08:49:08.562768Z] [debug] [pid:3986568] [37mscheduling yast2_firewall_set_interface tests/yast2_gui/yast2_firewall_set_interface.pm[0m
+[2026-10-15T08:49:08.563690Z] [debug] [pid:3986568] [37mscheduling yast2_firewall_set_service_port tests/yast2_gui/yast2_firewall_set_service_port.pm[0m
+[2026-10-15T08:49:08.564475Z] [debug] [pid:3986568] [37mscheduling yast2_hostnames tests/yast2_gui/yast2_hostnames.pm[0m
+[2026-10-15T08:49:08.565149Z] [debug] [pid:3986568] [37mscheduling yast2_lang tests/yast2_gui/yast2_lang.pm[0m
+[2026-10-15T08:49:08.566059Z] [debug] [pid:3986568] [37mscheduling yast2_network_settings tests/yast2_gui/yast2_network_settings.pm[0m
+[2026-10-15T08:49:08.566691Z] [debug] [pid:3986568] [37mscheduling yast2_software_management tests/yast2_gui/yast2_software_management.pm[0m
+[2026-10-15T08:49:08.567279Z] [debug] [pid:3986568] [37mscheduling yast2_users tests/yast2_gui/yast2_users.pm[0m
+[2026-10-15T08:49:08.568365Z] [debug] [pid:3986568] [37mscheduling yast2_security tests/yast2_gui/yast2_security.pm[0m
+[2026-10-15T08:49:14.436147Z] [debug] [pid:3986642] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:49:50.792051Z] [debug] [pid:3986642] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:50:34.761766Z] [debug] [pid:3986642] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:51:30.247290Z] [debug] [pid:3986642] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T08:51:32.914260Z] [debug] [pid:3986642] [1;34m||| starting xterm tests/x11/xterm.pm[0m
+[2026-10-15T08:54:05.573930Z] [debug] [pid:3986642] [1;34m||| starting setup_libyui_running_system tests/console/setup_libyui_running_system.pm[0m
+[2026-10-15T08:54:07.933147Z] [debug] [pid:3986642] [1;34m||| starting disable_screensaver tests/x11/disable_screensaver.pm[0m
+[2026-10-15T08:54:32.585783Z] [debug] [pid:3986642] [1;34m||| starting yast2_system_settings tests/yast2_gui/yast2_system_settings.pm[0m
+[2026-10-15T08:58:53.742284Z] [debug] [pid:3986642] [1;34m||| starting yast2_control_center tests/yast2_gui/yast2_control_center.pm[0m
+[2026-10-15T09:07:18.295176Z] [debug] [pid:3986642] [1;34m||| starting yast2_lan_restart tests/x11/yast2_lan_restart.pm[0m
+[2026-10-15T09:09:45.330010Z] [debug] [pid:3986642] [1;34m||| starting yast2_bootloader tests/yast2_gui/yast2_bootloader.pm[0m
+[2026-10-15T09:23:12.791766Z] [debug] [pid:3986642] [1;34m||| starting bootcode_options tests/yast2_gui/bootloader/bootcode_options.pm[0m
+[2026-10-15T09:34:42.312556Z] [debug] [pid:3986642] [1;34m||| starting yast2_datetime tests/yast2_gui/yast2_datetime.pm[0m
+[2026-10-15T09:45:26.012913Z] [debug] [pid:3986642] [1;34m||| starting yast2_firewall_stop_service tests/yast2_gui/yast2_firewall_stop_service.pm[0m
+[2026-10-15T09:45:57.058470Z] [debug] [pid:3986642] [1;34m||| starting yast2_firewall_start_service tests/yast2_gui/yast2_firewall_start_service.pm[0m
+[2026-10-15T09:46:26.166960Z] [debug] [pid:3986642] [1;34m||| starting yast2_firewall_set_default_zone tests/yast2_gui/yast2_firewall_set_default_zone.pm[0m
+[2026-10-15T09:50:14.528331Z] [debug] [pid:3986642] [1;34m||| starting yast2_firewall_set_interface tests/yast2_gui/yast2_firewall_set_interface.pm[0m
+[2026-10-15T09:50:25.600422Z] [debug] [pid:3986642] [1;34m||| starting yast2_firewall_set_service_port tests/yast2_gui/yast2_firewall_set_service_port.pm[0m
+[2026-10-15T09:54:17.231076Z] [debug] [pid:3986642] [1;34m||| starting yast2_hostnames tests/yast2_gui/yast2_hostnames.pm[0m
+[2026-10-15T09:55:18.160377Z] [debug] [pid:3986642] [1;34m||| starting yast2_lang tests/yast2_gui/yast2_lang.pm[0m
+[2026-10-15T10:18:44.485893Z] [debug] [pid:3986642] [1;34m||| starting yast2_network_settings tests/yast2_gui/yast2_network_settings.pm[0m
+[2026-10-15T10:19:37.582144Z] [debug] [pid:3986642] [1;34m||| starting yast2_software_management tests/yast2_gui/yast2_software_management.pm[0m
+[2026-10-15T10:20:39.745346Z] [debug] [pid:3986642] [1;34m||| starting yast2_users tests/yast2_gui/yast2_users.pm[0m
+[2026-10-15T10:40:47.868287Z] [debug] [pid:3986642] [1;34m||| starting yast2_security tests/yast2_gui/yast2_security.pm[0m

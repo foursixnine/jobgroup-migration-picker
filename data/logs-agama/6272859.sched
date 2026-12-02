@@ -1,0 +1,5 @@
+[2026-10-15T08:17:29.026429Z] [debug] [pid:3907143] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:17:29.027728Z] [debug] [pid:3907143] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:29.028615Z] [debug] [pid:3907143] [37mscheduling dracut tests/console/dracut.pm[0m
+[2026-10-15T08:17:29.029826Z] [debug] [pid:3907143] [37mscheduling coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T08:17:29.030863Z] [debug] [pid:3907143] [37mscheduling zypper_log_packages tests/console/zypper_log_packages.pm[0m

@@ -1,0 +1,31 @@
+[2026-10-15T08:29:16.232953Z] [debug] [pid:2640877] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:29:16.234318Z] [debug] [pid:2640877] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:29:16.235114Z] [debug] [pid:2640877] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:29:16.235814Z] [debug] [pid:2640877] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T08:29:16.238224Z] [debug] [pid:2640877] [37mscheduling enable_y2_firstboot tests/installation/enable_y2_firstboot.pm[0m
+[2026-10-15T08:29:16.238909Z] [debug] [pid:2640877] [37mscheduling setup_libyui_firstboot tests/installation/setup_libyui_firstboot.pm[0m
+[2026-10-15T08:29:16.239517Z] [debug] [pid:2640877] [37mscheduling autoyast_reboot tests/autoyast/autoyast_reboot.pm[0m
+[2026-10-15T08:29:16.240768Z] [debug] [pid:2640877] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T08:29:16.242066Z] [debug] [pid:2640877] [37mscheduling firstboot_language_and_keyboard tests/installation/yast_firstboot/firstboot_language_and_keyboard.pm[0m
+[2026-10-15T08:29:16.242555Z] [debug] [pid:2640877] [37mscheduling firstboot_welcome tests/installation/yast_firstboot/firstboot_welcome.pm[0m
+[2026-10-15T08:29:16.243073Z] [debug] [pid:2640877] [37mscheduling firstboot_license_agreement tests/installation/yast_firstboot/firstboot_license_agreement.pm[0m
+[2026-10-15T08:29:16.243521Z] [debug] [pid:2640877] [37mscheduling validate_timezone_configuration tests/installation/clock_and_timezone/validate_timezone_configuration.pm[0m
+[2026-10-15T08:29:16.243914Z] [debug] [pid:2640877] [37mscheduling accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T08:29:16.244448Z] [debug] [pid:2640877] [37mscheduling enable_autologin tests/installation/authentication/enable_autologin.pm[0m
+[2026-10-15T08:29:16.245018Z] [debug] [pid:2640877] [37mscheduling firstboot_user_simple_pwd tests/installation/authentication/firstboot_user_simple_pwd.pm[0m
+[2026-10-15T08:29:16.245582Z] [debug] [pid:2640877] [37mscheduling root_simple_pwd tests/installation/authentication/root_simple_pwd.pm[0m
+[2026-10-15T08:29:16.246057Z] [debug] [pid:2640877] [37mscheduling firstboot_finish_setup tests/installation/yast_firstboot/firstboot_finish_setup.pm[0m
+[2026-10-15T08:29:16.246721Z] [debug] [pid:2640877] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T08:29:16.247317Z] [debug] [pid:2640877] [37mscheduling validate_yast2_firstboot_configuration tests/console/validate_yast2_firstboot_configuration.pm[0m
+[2026-10-15T08:29:21.851555Z] [debug] [pid:2641039] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:29:56.380646Z] [debug] [pid:2641039] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:30:40.330244Z] [debug] [pid:2641039] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:31:34.080238Z] [debug] [pid:2641039] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T08:31:36.575551Z] [debug] [pid:2641039] [1;34m||| starting enable_y2_firstboot tests/installation/enable_y2_firstboot.pm[0m
+[2026-10-15T08:32:01.798161Z] [debug] [pid:2641039] [1;34m||| starting setup_libyui_firstboot tests/installation/setup_libyui_firstboot.pm[0m
+[2026-10-15T08:32:21.739880Z] [debug] [pid:2641039] [1;34m||| starting autoyast_reboot tests/autoyast/autoyast_reboot.pm[0m
+[2026-10-15T08:32:22.069229Z] [debug] [pid:2641039] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T08:32:30.620162Z] [debug] [pid:2641039] [1;34m||| starting firstboot_language_and_keyboard tests/installation/yast_firstboot/firstboot_language_and_keyboard.pm[0m
+[2026-10-15T08:32:55.281910Z] [debug] [pid:2641039] [1;34m||| starting firstboot_welcome tests/installation/yast_firstboot/firstboot_welcome.pm[0m
+[2026-10-15T08:33:10.354892Z] [debug] [pid:2641039] [1;34m||| starting firstboot_license_agreement tests/installation/yast_firstboot/firstboot_license_agreement.pm[0m
+[2026-10-15T08:33:19.431394Z] [debug] [pid:2641039] [1;34m||| starting validate_timezone_configuration tests/installation/clock_and_timezone/validate_timezone_configuration.pm[0m

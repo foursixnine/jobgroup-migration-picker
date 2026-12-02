@@ -1,0 +1,4 @@
+[2026-10-15T08:17:12.642559Z] [debug] [pid:3255577] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:12.644131Z] [debug] [pid:3255577] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:17:12.645098Z] [debug] [pid:3255577] [37mscheduling openldap_configuration tests/migration/openldap_configuration.pm[0m
+[2026-10-15T08:17:12.646175Z] [debug] [pid:3255577] [37mscheduling openldap_to_389ds tests/migration/openldap_to_389ds.pm[0m

@@ -1,0 +1,34 @@
+[2026-10-15T08:10:59.374689Z] [debug] [pid:3839879] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:10:59.381362Z] [debug] [pid:3839879] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:10:59.382168Z] [debug] [pid:3839879] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:10:59.383033Z] [debug] [pid:3839879] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:10:59.384026Z] [debug] [pid:3839879] [37mscheduling prepare tests/x11/toolkits/prepare.pm[0m
+[2026-10-15T08:10:59.384650Z] [debug] [pid:3839879] [37mscheduling x11 tests/x11/toolkits/x11.pm[0m
+[2026-10-15T08:10:59.385257Z] [debug] [pid:3839879] [37mscheduling tk tests/x11/toolkits/tk.pm[0m
+[2026-10-15T08:10:59.385896Z] [debug] [pid:3839879] [37mscheduling fltk tests/x11/toolkits/fltk.pm[0m
+[2026-10-15T08:10:59.386500Z] [debug] [pid:3839879] [37mscheduling motif tests/x11/toolkits/motif.pm[0m
+[2026-10-15T08:10:59.387097Z] [debug] [pid:3839879] [37mscheduling gtk2 tests/x11/toolkits/gtk2.pm[0m
+[2026-10-15T08:10:59.387703Z] [debug] [pid:3839879] [37mscheduling gtk3 tests/x11/toolkits/gtk3.pm[0m
+[2026-10-15T08:10:59.388293Z] [debug] [pid:3839879] [37mscheduling gtk4 tests/x11/toolkits/gtk4.pm[0m
+[2026-10-15T08:10:59.388895Z] [debug] [pid:3839879] [37mscheduling qt5 tests/x11/toolkits/qt5.pm[0m
+[2026-10-15T08:10:59.389529Z] [debug] [pid:3839879] [37mscheduling qt6 tests/x11/toolkits/qt6.pm[0m
+[2026-10-15T08:10:59.390115Z] [debug] [pid:3839879] [37mscheduling swing tests/x11/toolkits/swing.pm[0m
+[2026-10-15T08:10:59.390727Z] [debug] [pid:3839879] [37mscheduling coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T08:10:59.391676Z] [debug] [pid:3839879] [37mscheduling zypper_log_packages tests/console/zypper_log_packages.pm[0m
+[2026-10-15T08:11:05.252196Z] [debug] [pid:3839998] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:11:38.594978Z] [debug] [pid:3839998] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:11:40.174612Z] [debug] [pid:3839998] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:12:23.510205Z] [debug] [pid:3839998] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:13:17.753477Z] [debug] [pid:3839998] [1;34m||| starting prepare tests/x11/toolkits/prepare.pm[0m
+[2026-10-15T08:14:23.490132Z] [debug] [pid:3839998] [1;34m||| starting x11 tests/x11/toolkits/x11.pm[0m
+[2026-10-15T08:16:22.222690Z] [debug] [pid:3839998] [1;34m||| starting tk tests/x11/toolkits/tk.pm[0m
+[2026-10-15T08:16:49.822905Z] [debug] [pid:3839998] [1;34m||| starting fltk tests/x11/toolkits/fltk.pm[0m
+[2026-10-15T08:17:18.586682Z] [debug] [pid:3839998] [1;34m||| starting motif tests/x11/toolkits/motif.pm[0m
+[2026-10-15T08:17:46.811847Z] [debug] [pid:3839998] [1;34m||| starting gtk2 tests/x11/toolkits/gtk2.pm[0m
+[2026-10-15T08:18:18.003212Z] [debug] [pid:3839998] [1;34m||| starting gtk3 tests/x11/toolkits/gtk3.pm[0m
+[2026-10-15T08:18:46.718833Z] [debug] [pid:3839998] [1;34m||| starting gtk4 tests/x11/toolkits/gtk4.pm[0m
+[2026-10-15T08:19:16.383752Z] [debug] [pid:3839998] [1;34m||| starting qt5 tests/x11/toolkits/qt5.pm[0m
+[2026-10-15T08:19:45.964656Z] [debug] [pid:3839998] [1;34m||| starting qt6 tests/x11/toolkits/qt6.pm[0m
+[2026-10-15T08:20:17.429717Z] [debug] [pid:3839998] [1;34m||| starting swing tests/x11/toolkits/swing.pm[0m
+[2026-10-15T08:20:48.480762Z] [debug] [pid:3839998] [1;34m||| starting coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T08:20:48.639287Z] [debug] [pid:3839998] [1;34m||| starting zypper_log_packages tests/console/zypper_log_packages.pm[0m

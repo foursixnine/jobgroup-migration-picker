@@ -1,0 +1,14 @@
+[2026-10-15T08:05:51.613857Z] [debug] [pid:3224314] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:05:51.616616Z] [debug] [pid:3224314] [37mscheduling networkd_init tests/networkd/networkd_init.pm[0m
+[2026-10-15T08:05:51.617387Z] [debug] [pid:3224314] [37mscheduling networkd_dhcp tests/networkd/networkd_dhcp.pm[0m
+[2026-10-15T08:05:51.618154Z] [debug] [pid:3224314] [37mscheduling networkd_vlan tests/networkd/networkd_vlan.pm[0m
+[2026-10-15T08:05:51.618925Z] [debug] [pid:3224314] [37mscheduling networkd_bridge tests/networkd/networkd_bridge.pm[0m
+[2026-10-15T08:05:51.619581Z] [debug] [pid:3224314] [37mscheduling coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T08:05:51.620542Z] [debug] [pid:3224314] [37mscheduling zypper_log_packages tests/console/zypper_log_packages.pm[0m
+[2026-10-15T08:05:55.140981Z] [debug] [pid:3224856] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:06:15.548207Z] [debug] [pid:3224856] [1;34m||| starting networkd_init tests/networkd/networkd_init.pm[0m
+[2026-10-15T08:09:53.464457Z] [debug] [pid:3224856] [1;34m||| starting networkd_dhcp tests/networkd/networkd_dhcp.pm[0m
+[2026-10-15T08:11:47.881940Z] [debug] [pid:3224856] [1;34m||| starting networkd_vlan tests/networkd/networkd_vlan.pm[0m
+[2026-10-15T08:14:24.175931Z] [debug] [pid:3224856] [1;34m||| starting networkd_bridge tests/networkd/networkd_bridge.pm[0m
+[2026-10-15T08:17:00.710039Z] [debug] [pid:3224856] [1;34m||| starting coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T08:17:01.005427Z] [debug] [pid:3224856] [1;34m||| starting zypper_log_packages tests/console/zypper_log_packages.pm[0m

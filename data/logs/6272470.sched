@@ -1,0 +1,20 @@
+[2026-10-15T07:58:47.803136Z] [debug] [pid:1821876] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:58:47.804952Z] [debug] [pid:1821876] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:58:47.807037Z] [debug] [pid:1821876] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T07:58:47.807979Z] [debug] [pid:1821876] [37mscheduling sysctl tests/console/sysctl.pm[0m
+[2026-10-15T07:58:47.810604Z] [debug] [pid:1821876] [37mscheduling sysstat_agnostic tests/console/oqa_agnostic/sysstat_agnostic.pm[0m
+[2026-10-15T07:58:47.811650Z] [debug] [pid:1821876] [37mscheduling kmod tests/console/kmod.pm[0m
+[2026-10-15T07:58:47.813020Z] [debug] [pid:1821876] [37mscheduling perf tests/console/perf.pm[0m
+[2026-10-15T07:58:47.814271Z] [debug] [pid:1821876] [37mscheduling kdump tests/kernel/kdump.pm[0m
+[2026-10-15T07:58:47.815255Z] [debug] [pid:1821876] [37mscheduling coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T07:58:47.816627Z] [debug] [pid:1821876] [37mscheduling valgrind tests/console/valgrind.pm[0m
+[2026-10-15T07:58:51.699462Z] [debug] [pid:1825640] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:58:51.759117Z] [debug] [pid:1825640] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:59:10.294929Z] [debug] [pid:1825640] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T07:59:55.939282Z] [debug] [pid:1825640] [1;34m||| starting sysctl tests/console/sysctl.pm[0m
+[2026-10-15T07:59:56.000905Z] [debug] [pid:1825640] [1;34m||| starting sysstat_agnostic tests/console/oqa_agnostic/sysstat_agnostic.pm[0m
+[2026-10-15T08:00:16.662683Z] [debug] [pid:1825640] [1;34m||| starting kmod tests/console/kmod.pm[0m
+[2026-10-15T08:00:21.781273Z] [debug] [pid:1825640] [1;34m||| starting perf tests/console/perf.pm[0m
+[2026-10-15T08:01:16.247926Z] [debug] [pid:1825640] [1;34m||| starting kdump tests/kernel/kdump.pm[0m
+[2026-10-15T08:19:56.258456Z] [debug] [pid:1825640] [1;34m||| starting coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T08:19:56.387030Z] [debug] [pid:1825640] [1;34m||| starting valgrind tests/console/valgrind.pm[0m

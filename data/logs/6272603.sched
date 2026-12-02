@@ -1,0 +1,6 @@
+[2026-10-15T08:30:24.574679Z] [debug] [pid:2643808] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:30:24.585910Z] [debug] [pid:2643808] [37mscheduling podman tests/containers/bats/podman.pm[0m
+[2026-10-15T08:30:24.586528Z] [debug] [pid:2643808] [37mscheduling coredump_collect tests/console/coredump_collect.pm[0m
+[2026-10-15T08:30:28.001770Z] [debug] [pid:2644006] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:30:44.948842Z] [debug] [pid:2644006] [1;34m||| starting podman tests/containers/bats/podman.pm[0m
+[2026-10-15T11:17:10.277901Z] [debug] [pid:2644006] [1;34m||| starting coredump_collect tests/console/coredump_collect.pm[0m

@@ -1,0 +1,2876 @@
+############################################################
+#                         WARNING                          #
+#                                                          #
+#               This file is managed in GIT!               #
+#  Any changes via the openQA WebUI will get overwritten!  #
+#                                                          #
+#    https://github.com/os-autoinst/opensuse-jobgroups     #
+#           job_groups/opensuse_tumbleweed.yaml            #
+############################################################
+
+---
+.bci: &bci
+  BOOT_HDD_IMAGE: "1"
+  DESKTOP: "textmode"
+  NOVIDEO: "1"
+  VIDEOMODE: "text"
+  MAX_JOB_TIME: '10800'
+  BCI_TESTS: "1"
+  BCI_PREPARE: "1"
+  BCI_TESTS_REPO: "https://github.com/SUSE/BCI-tests.git"
+  BCI_TIMEOUT: "5400"  # some tests take very long, specially in aarch64
+  QEMUCPUS: "2"
+  QEMURAM: "4096"
+  START_AFTER_TEST: "create_hdd_textmode"
+  CONTAINER_RUNTIMES: "podman"
+  BCI_TARGET: "factory-totest"
+  # match -> opensuse-Tumbleweed-x86_64-20240603-textmode@64bit.qcow2
+  HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%.qcow2'
+  UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%-uefi-vars.qcow2'
+  # %DISTRI% is opensuse but we need openSUSE
+  BCI_DEVEL_REPO: 'http://openqa.opensuse.org/assets/repo/openSUSE-%VERSION%-oss-%ARCH%-Snapshot%BUILD%'
+  +FLAVOR: 'BCI'
+  _SKIP_POST_FAIL_HOOKS: '1'
+
+.agama_textmode_recycled_testsuite: &agama_textmode_recycled_testsuite
+  BOOT_HDD_IMAGE: '1'
+  +QEMURAM: '1536'
+  HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-agama@%MACHINE%.qcow2'
+  START_AFTER_TEST: 'create_hdd_agama_textmode'
+  UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-agama@%MACHINE%-uefi-vars.qcow2'
+
+.agama_gnome_recycled_testsuite: &agama_gnome_recycled_testsuite
+  BOOT_HDD_IMAGE: '1'
+  NOAUTOLOGIN: '1'
+  HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-agama@%MACHINE%.qcow2'
+  UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-agama@%MACHINE%-uefi-vars.qcow2'
+  START_AFTER_TEST: 'create_hdd_agama_gnome'
+
+.agama_kde_recycled_testsuite: &agama_kde_recycled_testsuite
+  BOOT_HDD_IMAGE: '1'
+  NOAUTOLOGIN: '1'
+  HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-agama@%MACHINE%.qcow2'
+  UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-agama@%MACHINE%-uefi-vars.qcow2'
+  START_AFTER_TEST: 'create_hdd_agama_kde'
+
+# --- NEW anchors (proposal) -------------------------------------------------
+.agama_xfce_recycled_testsuite: &agama_xfce_recycled_testsuite
+  BOOT_HDD_IMAGE: '1'
+  NOAUTOLOGIN: '1'
+  HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-agama@%MACHINE%.qcow2'
+  UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-agama@%MACHINE%-uefi-vars.qcow2'
+  START_AFTER_TEST: 'create_hdd_agama_xfce'
+
+.agama_minimalx_recycled_testsuite: &agama_minimalx_recycled_testsuite
+  BOOT_HDD_IMAGE: '1'
+  NOAUTOLOGIN: '1'
+  HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-agama@%MACHINE%.qcow2'
+  UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-agama@%MACHINE%-uefi-vars.qcow2'
+  START_AFTER_TEST: 'create_hdd_agama_minimalx'
+
+.agama_textmode_apparmor_recycled_testsuite: &agama_textmode_apparmor_recycled_testsuite
+  BOOT_HDD_IMAGE: '1'
+  HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-apparmor-agama@%MACHINE%.qcow2'
+  UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-apparmor-agama@%MACHINE%-uefi-vars.qcow2'
+  START_AFTER_TEST: 'create_hdd_agama_textmode_apparmor'
+
+.agama_gnome_apparmor_recycled_testsuite: &agama_gnome_apparmor_recycled_testsuite
+  BOOT_HDD_IMAGE: '1'
+  NOAUTOLOGIN: '1'
+  HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-apparmor-agama@%MACHINE%.qcow2'
+  UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-apparmor-agama@%MACHINE%-uefi-vars.qcow2'
+  START_AFTER_TEST: 'create_hdd_agama_gnome_apparmor'
+
+.textmode_recycled_testsuite: &textmode_recycled_testsuite
+  BOOT_HDD_IMAGE: '1'
+  HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%.qcow2'
+  START_AFTER_TEST: 'create_hdd_textmode'
+  UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%-uefi-vars.qcow2'
+
+.jeos_ltp: &jeos_ltp
+  HDD_2: "combustion_ltp.qcow2"
+  +FIRST_BOOT_CONFIG: "combustion"
+  NUMDISKS: "2"
+
+.agama: &agama
+  NOAUTOLOGIN: "1"
+  INST_INSTALL_URL: '%MIRROR_PREFIX%/%REPO_0%'
+  YAML_SCHEDULE: schedule/install/agama_install.yaml
+
+.aeon: &aeon
+  NUMDISKS: "2"
+
+defaults:
+  x86_64:
+    machine: uefi
+    priority: 50
+products:
+  microos-*-DVD-x86_64:
+    distri: microos
+    flavor: DVD
+    version: '*'
+  opensuse-Tumbleweed-DVD-x86_64:
+    distri: opensuse
+    flavor: DVD
+    version: Tumbleweed
+  opensuse-Tumbleweed-GNOME-Live-x86_64:
+    distri: opensuse
+    flavor: GNOME-Live
+    version: Tumbleweed
+  opensuse-Tumbleweed-JeOS-for-kvm-and-xen-x86_64:
+    distri: opensuse
+    flavor: JeOS-for-kvm-and-xen
+    version: Tumbleweed
+  opensuse-Tumbleweed-JeOS-for-kvm-and-xen-sdboot-x86_64:
+    distri: opensuse
+    flavor: JeOS-for-kvm-and-xen-sdboot
+    version: Tumbleweed
+  opensuse-Tumbleweed-JeOS-for-kvm-and-xen-grub-bls-x86_64:
+    distri: opensuse
+    flavor: JeOS-for-kvm-and-xen-grub-bls
+    version: Tumbleweed
+  opensuse-Tumbleweed-JeOS-for-OpenStack-Cloud-x86_64:
+    distri: opensuse
+    flavor: JeOS-for-OpenStack-Cloud
+    version: Tumbleweed
+  microos-*-MicroOS-Image-ContainerHost-x86_64:
+    distri: microos
+    flavor: MicroOS-Image-ContainerHost
+    version: Tumbleweed
+  microos-*-MicroOS-Image-x86_64:
+    distri: microos
+    flavor: MicroOS-Image
+    version: Tumbleweed
+  microos-*-MicroOS-Image-sdboot-x86_64:
+    distri: microos
+    flavor: MicroOS-Image-sdboot
+    version: Tumbleweed
+  microos-*-MicroOS-Image-grub-bls-x86_64:
+    distri: microos
+    flavor: MicroOS-Image-grub-bls
+    version: Tumbleweed
+  microos-*-MicroOS-SelfInstall-x86_64:
+    distri: microos
+    flavor: MicroOS-SelfInstall
+    version: Tumbleweed
+  microos-*-MicroOS-Image-k3s-x86_64:
+    distri: microos
+    flavor: MicroOS-Image-k3s
+    version: Tumbleweed
+  opensuse-Tumbleweed-KDE-Live-x86_64:
+    distri: opensuse
+    flavor: KDE-Live
+    version: Tumbleweed
+  opensuse-Tumbleweed-NET-x86_64:
+    distri: opensuse
+    flavor: NET
+    version: Tumbleweed
+  opensuse-Tumbleweed-Rescue-CD-x86_64:
+    distri: opensuse
+    flavor: Rescue-CD
+    version: Tumbleweed
+  opensuse-Tumbleweed-XFCE-Live-x86_64:
+    distri: opensuse
+    flavor: XFCE-Live
+    version: Tumbleweed
+  opensuse-Tumbleweed-WSL-x86_64:
+    distri: opensuse
+    flavor: WSL
+    version: Tumbleweed
+  opensuse-Tumbleweed-offline-installer-x86_64:
+    distri: opensuse
+    flavor: offline-installer
+    version: Tumbleweed
+  opensuse-Tumbleweed-agama-installer-x86_64:
+    distri: opensuse
+    flavor: agama-installer
+    version: Tumbleweed
+  aeon-*-Installer-x86_64:
+    distri: aeon
+    flavor: Installer
+    version: Tumbleweed
+scenarios:
+  x86_64:
+    microos-*-DVD-x86_64:
+      - rcshell:
+          machine: 64bit-2G
+      - microos_10G-disk:
+          machine: uefi-2G
+      - microos:
+          machine: uefi
+          settings:
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos-sdboot:
+          machine: uefi-2G
+          settings:
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos:
+          machine: 64bit
+          settings:
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos_textmode:
+          machine: uefi-2G
+          settings:
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos_textmode:
+          machine: 64bit-2G
+          settings:
+            TRANSACTIONAL_VALIDATION: '1'
+      - container_host:
+          machine: uefi-2G
+          settings:
+            CONTAINER_IMAGE_TO_TEST: registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed
+            K3S_INSTALL_UPSTREAM: '1'
+            QEMUCPUS: '2'
+      - fips-container_host:
+          machine: uefi-2G
+          settings:
+            CONTAINER_IMAGE_TO_TEST: registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed
+            K3S_INSTALL_UPSTREAM: '1'
+            QEMUCPUS: '2'
+      - fips-container_host:
+          machine: 64bit-2G
+          settings:
+            CONTAINER_IMAGE_TO_TEST: registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed
+            K3S_INSTALL_UPSTREAM: '1'
+            QEMUCPUS: '2'
+      - remote_ssh_controller:
+          machine: 64bit-2G
+          settings:
+            HDD_1: support_server_tumbleweed@64bit.qcow2
+            SYSTEM_ROLE: microos
+            DESKTOP: textmode
+            EXTRABOOTPARAMS_BOOT_LOCAL: '3'
+            +YAML_SCHEDULE: ''
+      - remote_ssh_target:
+          machine: 64bit-2G
+          settings:
+            DESKTOP: textmode
+            +YAML_SCHEDULE: ''
+    microos-*-MicroOS-Image-ContainerHost-x86_64:
+      - container_host:
+          settings:
+            CONTAINER_IMAGE_TO_TEST: registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed
+            K3S_INSTALL_UPSTREAM: '1'
+            TRANSACTIONAL_VALIDATION: '1'
+      - fips-container_host:
+          settings:
+            CONTAINER_IMAGE_TO_TEST: registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed
+            K3S_INSTALL_UPSTREAM: '1'
+            QEMUCPUS: '2'
+            TRANSACTIONAL_VALIDATION: '1'
+      - container_host2microosnext:
+          settings:
+            CONTAINER_IMAGE_TO_TEST: registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed
+            K3S_INSTALL_UPSTREAM: '1'
+            QEMUCPUS: '2'
+            TRANSACTIONAL_VALIDATION: '1'
+      - container_host-old2microosnext:
+          settings:
+            CONTAINER_IMAGE_TO_TEST: registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed
+            K3S_INSTALL_UPSTREAM: '1'
+            QEMUCPUS: '2'
+            TRANSACTIONAL_VALIDATION: '1'
+    microos-*-MicroOS-Image-x86_64:
+      - microos:
+          settings:
+            # SELinux is enabled by default, but this allows running some checks
+            ENABLE_SELINUX: '1'
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos-combustion
+      - microos-ignition
+      - microos-wizard
+      - microos2microosnext:
+          settings:
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos-old2microosnext:
+          settings:
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos_qemu:
+          settings:
+            QEMUCPU: 'host'
+      - microos_fips
+      - microos_bonding_target:
+          settings:
+            NICVLAN: '3000'
+      - microos_bonding_ping:
+          settings:
+            NICVLAN: '3000,3000'
+      - microos_networkmanager
+    microos-*-MicroOS-Image-sdboot-x86_64:
+      - microos-combustion:
+          machine: uefi
+          settings:
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos-combustion-fde:
+          machine: uefi
+          settings:
+            QEMUCPU: 'host'
+            QEMUTPM: 'instance'
+            FIRST_BOOT_CONFIG: 'combustion'
+            HDD_2: 'extended_combustion.qcow2'
+            NUMDISKS: '3'
+            QEMU_DISABLE_SNAPSHOTS: '1'
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos-wizard-tpm:
+          testsuite: microos-wizard
+          machine: uefi
+          settings:
+            # jeos-firstboot sets up FDE by default
+            ENCRYPT: '1'
+            # Test with TPM enrollment
+            QEMUTPM: 'instance'
+            QEMU_DISABLE_SNAPSHOTS: '1'
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos-wizard:
+          machine: uefi
+          settings:
+            # jeos-firstboot sets up FDE by default
+            ENCRYPT: '1'
+            # Test without TPM enrollment
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos2microosnext-combustion-fde:
+          settings:
+            +HDD_1: 'openSUSE-MicroOS.%ARCH%-kvm-and-xen-sdboot-before-%BUILD%.qcow2'
+            HDD_1_URL: 'http://download.opensuse.org/tumbleweed/appliances/openSUSE-MicroOS.x86_64-kvm-and-xen-sdboot.qcow2?foo=%BUILD%'
+      - microos-old2microosnext-combustion-fde:
+          testsuite: microos2microosnext-combustion-fde
+          settings:
+            +HDD_1: 'openSUSE-MicroOS.x86_64-16.0.0-kvm-and-xen-sdboot-Snapshot20260703.qcow2'
+    microos-*-MicroOS-Image-grub-bls-x86_64:
+      - microos-wizard:
+          machine: uefi
+          settings:
+            # jeos-firstboot sets up FDE by default
+            ENCRYPT: '1'
+            # Test without TPM enrollment
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos-wizard-tpm:
+          testsuite: microos-wizard
+          machine: uefi
+          settings:
+            # jeos-firstboot sets up FDE by default
+            ENCRYPT: '1'
+            # Test with TPM enrollment
+            QEMUTPM: 'instance'
+            QEMU_DISABLE_SNAPSHOTS: '1'
+            TRANSACTIONAL_VALIDATION: '1'
+      - microos2microosnext-combustion-fde:
+          settings:
+            +HDD_1: 'openSUSE-MicroOS.%ARCH%-kvm-and-xen-grub-bls-before-%BUILD%.qcow2'
+            HDD_1_URL: 'http://download.opensuse.org/tumbleweed/appliances/openSUSE-MicroOS.x86_64-kvm-and-xen-grub-bls.qcow2?foo=%BUILD%'
+      - microos-old2microosnext-combustion-fde:
+          testsuite: microos2microosnext-combustion-fde
+          settings:
+            +HDD_1: 'openSUSE-MicroOS.x86_64-16.0.0-kvm-and-xen-grub-bls-Snapshot20260703.qcow2'
+    microos-*-MicroOS-SelfInstall-x86_64:
+      - microos:
+          settings:
+            TRANSACTIONAL_VALIDATION: '1'
+    opensuse-Tumbleweed-DVD-x86_64:
+      - textmode:
+          machine: 64bit
+          priority: 40
+      - textmode_zypp_medianetwork:
+          testsuite: 'textmode'
+          machine: 64bit
+          priority: 40
+          settings:
+            ZYPP_MEDIANETWORK: '1'
+      - kde:
+          machine: USBboot_64
+          priority: 40
+      - kde:
+          machine: 64bit
+          priority: 40
+      - kde:
+          machine: Laptop_64
+          priority: 40
+      - uefi:
+          machine: 64bit
+          priority: 45
+      - uefi:
+          machine: uefi-usb-4G
+          priority: 45
+          settings:
+            BOOTFROM: c
+      - gnome:
+          machine: Laptop_64
+          priority: 45
+      - gnome:
+          machine: 64bit
+          priority: 45
+      - minimalx:
+          machine: 64bit
+          priority: 45
+      - minimalx+btrfs+sephome
+      # - lxde:
+      #     machine: 64bit
+      #     priority: 49
+      - xfce:
+          machine: 64bit
+          priority: 49
+      - cryptlvm:
+          machine: uefi-2G
+          settings: &cryptlvm-settings
+            YAML_SCHEDULE: schedule/yast/opensuse/encryption/cryptlvm.yaml
+            YAML_TEST_DATA: test_data/yast/encryption/lvm_encrypt_separate_boot_luks2.yaml
+      - cryptlvm:
+          machine: 64bit
+          settings:
+            <<: *cryptlvm-settings
+      - cryptlvm_with_tpm+pin:
+          description: Test LVM with separate boot partition using TPM2+PIN as authentication method, should ask for password to unlock volume
+          testsuite: cryptlvm
+          machine: uefi-4G-TPM
+          settings:
+            <<: *cryptlvm-settings
+            FDE_ENROLLMENT: 'TPM2 and PIN'
+      - cryptlvm_only_password:
+          description: Test LVM with separate boot partition using Password as authentication method, should ask for password to unlock volume
+          testsuite: cryptlvm
+          machine: uefi-4G-TPM
+          settings:
+            <<: *cryptlvm-settings
+            FDE_ENROLLMENT: 'Only Password'
+      - cryptlvm_with_tpm:
+          description: Test LVM with separate boot partition using TPM2 as authentication method, should unlock without asking for password
+          testsuite: cryptlvm
+          machine: uefi-4G-TPM
+          settings:
+            <<: *cryptlvm-settings
+            FDE_ENROLLMENT: 'TPM2'
+            ENCRYPT: '0'
+      - crypt_no_lvm_with_tpm:
+          description: Test installation with separate boot partition using TPM2 as authentication method, should unlock without asking for password
+          testsuite: crypt_no_lvm
+          machine: uefi-4G-TPM
+          settings:
+            FDE_ENROLLMENT: 'TPM2'
+            ENCRYPT: '0'
+      - install_only:
+          machine: smp_64
+          priority: 40
+      - install_only:
+          machine: 64bit-multipath
+          priority: 40
+      - guided_ext4:
+          settings:
+            DESKTOP: gnome
+            FILESYSTEM: ext4
+            NOAUTOLOGIN: '1'
+            YAML_SCHEDULE_DEFAULT: schedule/yast/tumbleweed/flows/default.yaml
+            YAML_SCHEDULE_FLOWS: gnome,guided,autologin_off
+            YAML_SCHEDULE: schedule/yast/tumbleweed/guided_ext4.yaml
+          testsuite: null
+      - guided_ext4_textmode:
+          description: |-
+            Mantainer: jeriveramoya Test selection of file system ext4 for / partition in textmode for openSUSE distributions
+          settings:
+            DESKTOP: textmode
+            FILESYSTEM: ext4
+            VIDEOMODE: text
+            YAML_SCHEDULE_DEFAULT: schedule/yast/tumbleweed/flows/default.yaml
+            YAML_SCHEDULE_FLOWS: server,guided
+            YAML_SCHEDULE: schedule/yast/tumbleweed/guided_ext4.yaml
+          testsuite: null
+      - lvm:
+          priority: 49
+      - uefi-os:
+          machine: 64bit
+          priority: 45
+      - mediacheck:
+          machine: 64bit
+      - rescue_system:
+          priority: 40
+      - gpt
+      - xfs:
+          settings:
+            YAML_SCHEDULE: schedule/yast/opensuse/xfs/xfs.yaml
+            YAML_TEST_DATA: test_data/yast/opensuse/xfs/xfs_partition.yaml
+      - minimalx_btrfs_snapper
+      - create_hdd_textmode:
+          priority: 45
+      - create_hdd_textmode:
+          priority: 45
+          machine: 64bit
+      - create_hdd_textmode_100G:
+          machine: 64bit
+          testsuite: create_hdd_textmode
+          settings:
+            +HDDSIZEGB: '100'
+            PUBLISH_HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-100G@%MACHINE%.qcow2'
+            PUBLISH_PFLASH_VARS: ''
+      - create_hdd_textmode_apparmor:
+          priority: 45
+          testsuite: 'create_hdd_textmode'
+          settings:
+            SELINUX: '0'
+            PUBLISH_HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-apparmor@%MACHINE%.qcow2'
+      - create_hdd_gnome:
+          priority: 45
+      - create_hdd_gnome:
+          priority: 45
+          machine: 64bit
+      - create_hdd_gnome_apparmor:
+          priority: 45
+          testsuite: 'create_hdd_gnome'
+          settings:
+            SELINUX: '0'
+            PUBLISH_HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-apparmor@%MACHINE%.qcow2'
+      - create_hdd_gnome_libyui
+      - create_hdd_kde:
+          priority: 45
+      - boot_to_snapshot
+      - yast2_firstboot
+      - yast2_firstboot_custom
+      - yast2_gui
+      - yast2_nfs_v4_server
+      - yast2_nfs_v4_client
+      - yast2_ui_devel
+      - yast2_users
+      - yast2_apparmor:
+          settings:
+            START_AFTER_TEST: 'create_hdd_gnome_apparmor'
+            HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-apparmor@%MACHINE%.qcow2'
+      - extra_tests_gnome
+      - create_hdd_xfce:
+          priority: 46
+      - textmode_extra_tests_development:
+          settings:
+            <<: *textmode_recycled_testsuite
+      - textmode_extra_tests_kernel:
+          settings:
+            <<: *textmode_recycled_testsuite
+      - textmode_extra_tests_networking:
+          settings:
+            <<: *textmode_recycled_testsuite
+      - textmode_extra_tests_utils:
+          settings:
+            <<: *textmode_recycled_testsuite
+      - extra_tests_webserver
+      - extra_tests_himmelblau:
+          testsuite: null
+          settings:
+            MACHINE: uefi
+            EXTRATEST: himmelblau
+            HIMMELBLAU_ALLOWED_USERS: 'bernhard.test'
+            HIMMELBLAU_ALLOWED_DOMAINS: 'azureemea.geekos.io'
+            BOOT_HDD_IMAGE: "1"
+            DESKTOP: "textmode"
+            NOVIDEO: "1"
+            VIDEOMODE: "text"
+            START_AFTER_TEST: "create_hdd_textmode"
+            HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%.qcow2'
+            UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%-uefi-vars.qcow2'
+      - yast_no_self_update
+      - gnome-gdm:
+          machine: 64bit
+      - kde_dual_windows10:
+          machine: uefi_win
+      - kde_dual_windows10:
+          machine: 64bit_win
+      - gnome_dual_windows10:
+          machine: uefi_win
+      - gnome_dual_windows10:
+          machine: 64bit_win
+      - kde-sddm
+      - gnome+import_ssh_keys:
+          machine: 64bit
+          settings:
+            HDD_1: opensuse-leap-updated-%ARCH%-%DESKTOP%.qcow2
+      - gnome+do_not_import_ssh_keys:
+          machine: 64bit
+          settings:
+            HDD_1: opensuse-leap-updated-%ARCH%-%DESKTOP%.qcow2
+      - autoyast_y2_firstboot
+      - autoyast_btrfs_quota:
+          machine: 64bit
+      - autoyast_gnome:
+          machine: 64bit
+      - autoyast_minimal
+      - guided_btrfs:
+          description: |-
+            https://progress.opensuse.org/issues/16570
+            PARTITIONING_WARNINGS=1
+
+            Test installation with btrfs filesystem. Validates no_COW attributes on subvolumes, checks the /home is not on the separate partition.
+          settings:
+            HDDSIZEGB: '40'
+            YAML_SCHEDULE_DEFAULT: schedule/yast/tumbleweed/flows/default.yaml
+            YAML_SCHEDULE_FLOWS: kde,guided
+            YAML_SCHEDULE: schedule/yast/tumbleweed/guided_btrfs.yaml
+          testsuite: null
+      - guided_btrfs_textmode:
+          description: 'Mantainer: jeriveramoya Test selection of file system btrfs for / partition in textmode for openSUSE distributions'
+          settings:
+            DESKTOP: textmode
+            FILESYSTEM: btrfs
+            VIDEOMODE: text
+            YAML_SCHEDULE_DEFAULT: schedule/yast/tumbleweed/flows/default.yaml
+            YAML_SCHEDULE_FLOWS: server,guided
+            YAML_SCHEDULE: schedule/yast/tumbleweed/guided_btrfs.yaml
+          testsuite: null
+      - package-dependency:
+          machine: 64bit
+      - nvme:
+          machine: uefi
+      - gnuhealth
+      - salt-master
+      - salt-minion
+      - autofs_server
+      - autofs_client
+      - rsync-server
+      - rsync-client
+      - kea-server
+      - kea-client
+      - desktopapps-message-gnome
+      - external_iso:
+          machine: 64bit
+      - desktopapps-gnome
+      - yast2_ncurses:
+          settings:
+            YAML_SCHEDULE: schedule/yast/opensuse/yast2_ncurses/yast2_ncurses.yaml
+      - virtualization:
+          settings:
+            YAML_SCHEDULE: schedule/virtualization/virtualization.yaml
+      - toolchain_zypper
+      - crypt_no_lvm:
+          machine: uefi-2G
+      - systemd-networkd
+      - install_offline
+      - system_performance
+      - select_disk:
+          description: 'Maintainer: riafarov, mloviska Test the selection of "first" disk with the guided
+            setup in partitioning. This is also used as a prerequisite for real hardware tests
+            to select the right disk for installation and not a "random" one.'
+          settings:
+            NUMDISKS: '2'
+            YAML_SCHEDULE: schedule/yast/opensuse/select_disk/select_disk.yaml
+          testsuite: null
+      - ext3_textmode:
+          description: 'Mantainer: jeriveramoya Test selection of file system ext3 for / partition in textmode for openSUSE distributions'
+          settings:
+            DESKTOP: textmode
+            FILESYSTEM: ext3
+            INSTALLONLY: '1'
+            VIDEOMODE: text
+            YAML_SCHEDULE: schedule/yast/opensuse/ext3/ext3_textmode.yaml
+          testsuite: null
+      - xfs_textmode:
+          description: 'Mantainer: jeriveramoya Test selection of file system xfs for / partition in textmode for openSUSE distributions'
+          settings:
+            DESKTOP: textmode
+            FILESYSTEM: xfs
+            INSTALLONLY: '1'
+            VIDEOMODE: text
+            YAML_SCHEDULE: schedule/yast/opensuse/xfs/xfs_textmode.yaml
+            YAML_TEST_DATA: test_data/yast/opensuse/xfs/xfs_partition.yaml
+          testsuite: null
+      - security_misc_o3
+      - lvm+RAID1:
+          machine: 64bit-2G
+          settings:
+            QEMURAM: '2048'
+      - lvm-encrypt-separate-boot:
+          machine: 64bit
+          settings:
+            QEMURAM: '5120'
+            YAML_TEST_DATA: test_data/yast/encryption/lvm_encrypt_separate_boot_luks2.yaml
+      - lvm-full-encrypt:
+          machine: 64bit
+          settings:
+            QEMURAM: '5120'
+            YAML_TEST_DATA: test_data/yast/encryption/full_lvm_enc_luks2.yaml
+      - lvm_thin_provisioning:
+          machine: 64bit
+          settings:
+            YAML_SCHEDULE: schedule/yast/opensuse/lvm/lvm_thin_provisioning.yaml
+      - upgrade_Leap_15.0_gnome:
+          machine: 64bit
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - upgrade_Leap_15.0_cryptlvm:
+          machine: uefi
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - upgrade_Leap_15.1_kde:
+          machine: 64bit
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - upgrade_Leap_15.1_gnome:
+          machine: 64bit
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - upgrade_Leap_15.2_gnome:
+          machine: 64bit
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - upgrade_Leap_15.2_with_service_check:
+          machine: 64bit
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - upgrade_Leap_15.2_with_service_check_nested_vm_down:
+          machine: 64bit
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - upgrade_Leap_15.2_kde:
+          machine: 64bit
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - upgrade_Leap_15.2_cryptlvm:
+          machine: uefi
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - upgrade_Leap_15.3_gnome:
+          machine: 64bit
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - upgrade_Leap_15.3_kde:
+          machine: 64bit
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - upgrade_Leap_15.5_gnome:
+          machine: 64bit
+      - upgrade_Leap_15.6_gnome:
+          machine: 64bit
+      - upgrade_Leap_15.5_kde:
+          machine: 64bit
+      - upgrade_Leap_15.6_kde:
+          machine: 64bit
+      - installer_extended
+      - desktopapps-documentation:
+          description: Maintainer Yaun Ren
+          settings:
+            BOOT_HDD_IMAGE: '1'
+            DESKTOP: gnome
+            HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%.qcow2'
+            REGRESSION: documentation
+            START_AFTER_TEST: create_hdd_gnome
+            UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%-uefi-vars.qcow2'
+          testsuite: null
+      - desktopapps-gb18030
+      - oqs_provider
+      - security_crypto_policies:
+          testsuite: crypto_policies
+      - security_pam
+      - security_tpm2
+      - unlock_luks2_volume_with_tpm2:
+          testsuite: null
+          settings:
+            DESKTOP: gnome
+            HDDSIZEGB: '30'
+            ENCRYPT: '1'
+            LUKS2_ENCRYPT: '1'
+            YAML_SCHEDULE: schedule/security/autoyast_btrfs_luks2_tw.yaml
+            QEMURAM: '4096'
+            QEMUTPM: 'instance'
+            QEMUTPM_VER: '2.0'
+            QEMU_DISABLE_SNAPSHOTS: '1'
+      - security_tpm_selftest
+      - system_check
+      - btrfs+warnings:
+          machine: 64bit
+          settings:
+            YAML_SCHEDULE: schedule/yast/opensuse/btrfs/btrfs+warnings.yaml
+      - selinux:
+          description: Maintainer (Lily Zhao) llzhao@suse.com
+          settings:
+            ARCH: x86_64
+            BOOT_HDD_IMAGE: '1'
+            DESKTOP: textmode
+            HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%.qcow2'
+            MACHINE: 64bit
+            SECURITY_TEST: selinux
+            START_AFTER_TEST: create_hdd_textmode
+            UEFI_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%-uefi-vars.qcow2'
+            VIDEOMODE: text
+            YAML_SCHEDULE: schedule/security/selinux.yaml
+          testsuite: null
+      - create_hdd_gnome-wayland:
+          machine: 64bit_virtio
+          priority: 45
+      - sway:
+          testsuite: null
+          settings:
+            BOOT_HDD_IMAGE: "1"
+            VIDEOMODE: text
+            DESKTOP: textmode
+            QEMU_VIDEO_DEVICE: virtio-vga
+            HDD_1: "%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%.qcow2"
+            UEFI_PFLASH_VARS: "%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%-uefi-vars.qcow2"
+            START_AFTER_TEST: create_hdd_textmode
+            YAML_SCHEDULE: schedule/functional/sway.yaml
+      - remote_ssh_controller:
+          machine: 64bit
+          settings:
+            HDD_1: support_server_tumbleweed@64bit.qcow2
+      - remote_ssh_target:
+          machine: 64bit
+      - toolkits
+      - toolkits-kde
+      - openldap_to_389ds
+      - create_hdd_textmode_uefi:
+          machine: uefi
+      - openqa_bootstrap
+      - openqa_bootstrap_nginx:
+          testsuite: openqa_bootstrap
+          settings:
+            OPENQA_WEB_PROXY: 'nginx'
+      - openqa_bootstrap_container
+      - rootonly
+      - qemu
+      - extra_tests_dracut
+      - boot_linuxrc
+      - RAID0_gpt_uefi:
+          machine: uefi
+          priority: 45
+      - RAID1_gpt_uefi:
+          machine: uefi
+          priority: 45
+      - RAID5_gpt_uefi:
+          machine: uefi
+          settings:
+            DESKTOP: kde
+      - RAID10_gpt_uefi:
+          machine: uefi
+          settings:
+            DESKTOP: kde
+      - modify_existing_partition:
+          description: Suite that modifies/resizes a partition on a previsously formatted disk. Depends on create_hdd_gnome.
+          machine: 64bit
+          settings:
+            DESKTOP: textmode
+            HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-gnome@%MACHINE%.qcow2'
+            START_AFTER_TEST: create_hdd_gnome
+            YAML_SCHEDULE: schedule/yast/opensuse/modify_existing_partition.yaml
+          testsuite: null
+      - remote_vnc_controller:
+          machine: 64bit
+          settings:
+            BOOT_HDD_IMAGE: '1'
+            DESKTOP: gnome
+            HDD_1: support_server_tumbleweed@64bit.qcow2
+            INSTALLONLY: '1'
+            NICTYPE: tap
+            OVS_DEBUG: '1'
+            REMOTE_CONTROLLER: vnc
+            SUPPORT_SERVER: '1'
+            SUPPORT_SERVER_ROLES: dhcp,dns
+            WORKER_CLASS: tap
+            QEMURAM: '2048'
+            YAML_SCHEDULE: schedule/yast/opensuse/remote_vnc/remote_vnc_controller.yaml
+          description: Controller performs remote installation via vnc to the target
+          testsuite: null
+      - remote_vnc_target:
+          machine: 64bit
+          settings:
+            DESKTOP: gnome
+            INSTALLONLY: '1'
+            NICTYPE: tap
+            OVS_DEBUG: '1'
+            PARALLEL_WITH: remote_vnc_controller
+            REMOTE_TARGET: vnc
+            USE_SUPPORT_SERVER: '1'
+            WORKER_CLASS: tap
+            QEMURAM: '2048'
+            YAML_SCHEDULE: schedule/yast/opensuse/remote_vnc/remote_vnc_target.yaml
+          description: The target of the vnc remote installation triggered by the controller
+          testsuite: null
+      - firewalld-policy-firewall:
+          machine: 64bit
+          settings:
+            START_AFTER_TEST: 'create_hdd_textmode'
+            HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%.qcow2'
+      - firewalld-policy-server:
+          machine: 64bit
+          settings:
+            START_AFTER_TEST: 'create_hdd_textmode'
+            HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%.qcow2'
+      - firewalld-policy-client:
+          machine: 64bit
+          settings:
+            START_AFTER_TEST: 'create_hdd_textmode'
+            HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%.qcow2'
+      - autoyast_create_hdd_gnome_uefi:
+          testsuite: create_hdd_desktop_ay_uefi
+          machine: uefi
+          settings:
+            DESKTOP: gnome
+            AUTOYAST: 'autoyast_opensuse/create_hdd/create_hdd_gnome_x86_64_uefi.xml'
+      - autoyast_create_hdd_textmode_uefi:
+          testsuite: create_hdd_desktop_ay_uefi
+          machine: uefi
+          settings:
+            DESKTOP: textmode
+            AUTOYAST: 'autoyast_opensuse/create_hdd/create_hdd_textmode_x86_64_uefi.xml'
+      - stack_tests_python
+      #  - virt-guest-installation-kvm:
+      #   machine: 64bit-ipmi
+      # - virt-guest-installation-xen:
+      #   machine: 64bit-ipmi
+    opensuse-Tumbleweed-GNOME-Live-x86_64:
+      - gnome-live:
+          machine: uefi
+          priority: 48
+          settings:
+            QEMURAM: '4096'
+      - gnome-live:
+          machine: 64bit-4G
+          priority: 48
+      - gnome-live:
+          machine: USBboot_64-3G
+          priority: 48
+      - gnome-live:
+          machine: uefi-usb-4G
+          priority: 48
+      - mediacheck:
+          machine: 64bit
+    opensuse-Tumbleweed-JeOS-for-OpenStack-Cloud-x86_64:
+      - jeos-cloud-init:
+          testsuite: null
+          priority: 48
+          machine: uefi_virtio-2G
+          settings:
+            NO_CLOUD: '1'
+            HDD_2: cidata.qcow2
+            CI_VERIFICATION: '1'
+            FIRST_BOOT_CONFIG: 'cloud-init'
+            NUMDISKS: '2'
+            HDDSIZEGB_1: '20'
+            ZYPPER_WHITELISTED_ORPHANS: live-langset-data,jeos-licenses,jeos-firstboot
+            BOOT_HDD_IMAGE: '1'
+            DESKTOP: textmode
+            FILESYSTEM: 'xfs'
+      - jeos-wizard:
+          testsuite: null
+          priority: 48
+          machine: uefi_virtio-2G
+          settings:
+            NO_CLOUD: '1'
+            FIRST_BOOT_CONFIG: 'wizard'
+            HDDSIZEGB_1: '20'
+            ZYPPER_WHITELISTED_ORPHANS: live-langset-data,jeos-licenses,jeos-firstboot
+            BOOT_HDD_IMAGE: '1'
+            DESKTOP: textmode
+            FILESYSTEM: 'xfs'
+    opensuse-Tumbleweed-JeOS-for-kvm-and-xen-sdboot-x86_64:
+      - jeos:
+          machine: uefi_virtio-2G
+          settings:
+            ENCRYPT: '1'
+      - jeos-fde:
+          machine: uefi
+          settings:
+            QEMUCPU: 'host'
+            QEMUTPM: 'instance'
+      - jeos-combustion-fde:
+          machine: uefi
+          settings:
+            QEMUCPU: 'host'
+            QEMUTPM: 'instance'
+            FIRST_BOOT_CONFIG: 'combustion'
+            HDD_2: 'extended_combustion.qcow2'
+            NUMDISKS: '3'
+    opensuse-Tumbleweed-JeOS-for-kvm-and-xen-grub-bls-x86_64:
+      - jeos:
+          machine: uefi_virtio-2G
+          settings:
+            ENCRYPT: '1'
+      - jeos-fde:
+          machine: uefi
+          settings:
+            QEMUCPU: 'host'
+            QEMUTPM: 'instance'
+    opensuse-Tumbleweed-JeOS-for-kvm-and-xen-x86_64:
+      - jeos:
+          machine: 64bit_virtio
+          priority: 48
+          settings:
+            POSTGRES_IP: 'ko.dmz-prg2.suse.org'
+            POSTGRES_PORT: '5444'
+      - jeos-combustion:
+          machine: 64bit_virtio
+          settings:
+            FIRST_BOOT_CONFIG: 'combustion'
+            HDD_2: 'extended_combustion.qcow2'
+            NUMDISKS: '3'
+      - jeos:
+          machine: uefi_virtio-2G
+      - jeos-extra:
+          machine: 64bit_virtio-4G
+      - jeos-apparmor:
+          machine: 64bit_virtio-2G
+      - jeos-selinux:
+          machine: 64bit_virtio-2G
+          settings:
+            YAML_SCHEDULE: schedule/security/selinux_jeos.yaml
+      - jeos-container_host:
+          machine: 64bit_virtio-2G
+      - jeos-fips-container_host:
+          machine: 64bit_virtio-2G
+      - jeos-container_image:
+          machine: 64bit_virtio-2G
+          settings:
+            CONTAINER_IMAGE_TO_TEST: registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed
+      - jeos-containers-k3s-smoketest:
+          machine: 64bit_virtio-2G
+          settings:
+            CONTAINER_RUNTIMES: "k3s"
+            CONTAINER_K3S_SMOKETEST: "1"
+      - jeos-containers-kubevirt-smoketest:
+          machine: uefi
+          settings:
+            CONTAINER_IMAGE_TO_TEST: registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed-kubevirt-minimal
+      - zdup_twjeos2twnext:
+          machine: 64bit_virtio
+      - jeos-filesystem:
+          machine: 64bit_virtio
+      - jeos-fips:
+          machine: 64bit_virtio
+      - jeos-ltp-commands:
+          machine: uefi_virtio-2G
+          settings:
+            <<: *jeos_ltp
+            LTP_TAINT_EXPECTED: '0x13801'
+      - jeos-ltp-containers:
+          settings:
+            <<: *jeos_ltp
+          machine: uefi_virtio-2G
+      - jeos-ltp-cve:
+          settings:
+            <<: *jeos_ltp
+          machine: uefi_virtio-2G
+      - jeos-ltp-dio:
+          settings:
+            <<: *jeos_ltp
+          machine: uefi_virtio-2G
+      - jeos-ltp-ima:
+          settings:
+            <<: *jeos_ltp
+          machine: uefi_virtio-2G
+      - jeos-ltp-syscalls:
+          settings:
+            <<: *jeos_ltp
+            LTP_TAINT_EXPECTED: '0x13801'
+          machine: uefi_virtio-2G
+      - jeos-ltp-syscalls-ipc:
+          settings:
+            <<: *jeos_ltp
+          machine: uefi_virtio-2G
+      - jeos-ssh-enroll-server:
+          machine: 64bit
+          settings:
+            +HDD_1: 'support_server_tumbleweed@64bit.qcow2'
+            SSH_ENROLL_PAIR: '1'
+            YAML_SCHEDULE: schedule/jeos/supportserver.yaml
+      - jeos-ssh-enroll-wizard:
+          machine: 64bit
+          settings:
+            PARALLEL_WITH: jeos-ssh-enroll-server
+            YAML_SCHEDULE: schedule/jeos/ssh-enroll.yaml
+      - jeos-nosb:
+          machine: uefi_virtio-2G
+    opensuse-Tumbleweed-KDE-Live-x86_64:
+      - kde-live:
+          machine: uefi-4G
+          priority: 48
+      - kde-live:
+          machine: uefi-usb-4G
+          priority: 48
+      - kde-live:
+          machine: 64bit-4G
+          priority: 48
+      - kde-live:
+          machine: USBboot_64-4G
+          priority: 48
+      - mediacheck:
+          machine: 64bit
+      - kde-live_installation:
+          machine: uefi-4G
+      - kde-live_installation:
+          machine: 64bit-4G
+      - kde_live_upgrade_leap_15.0:
+          machine: 64bit
+          settings:
+            QEMURAM: "4096"
+            QEMU_VIRTIO_RNG: "0"
+      - kde_live_upgrade_leap_15.2:
+          machine: uefi
+          settings:
+            QEMURAM: "4096"
+      - kde_live_upgrade_leap_15.3:
+          machine: 64bit
+          settings:
+            QEMURAM: "4096"
+            QEMU_VIRTIO_RNG: "0"
+      - kde_live_upgrade_leap_15.5:
+          machine: 64bit
+          settings:
+            QEMURAM: "4096"
+            QEMU_VIRTIO_RNG: "0"
+      - kde_live_upgrade_leap_15.6:
+          machine: 64bit
+          settings:
+            QEMURAM: "4096"
+            QEMU_VIRTIO_RNG: "0"
+    opensuse-Tumbleweed-NET-x86_64:
+      - textmode:
+          machine: 64bit
+          priority: 40
+      - kde:
+          machine: Laptop_64
+          priority: 40
+      - kde:
+          machine: USBboot_64
+          priority: 40
+      - kde:
+          machine: 64bit
+          priority: 40
+      - uefi:
+          machine: 64bit
+          priority: 45
+      - gnome:
+          machine: Laptop_64
+          priority: 45
+      - minimalx:
+          machine: 64bit
+          priority: 45
+      - lxde:
+          machine: 64bit
+          priority: 49
+      - xfce:
+          machine: 64bit
+          priority: 49
+      - RAID0_gpt_uefi:
+          machine: uefi
+          priority: 45
+      - RAID1_gpt_uefi:
+          machine: uefi
+          priority: 45
+      - RAID5_gpt_uefi:
+          machine: uefi
+          settings:
+            DESKTOP: kde
+      - RAID10_gpt_uefi:
+          machine: uefi
+          settings:
+            DESKTOP: kde
+      - cryptlvm:
+          machine: 64bit
+          settings:
+            YAML_TEST_DATA: test_data/yast/encryption/lvm_encrypt_separate_boot_luks2.yaml
+      - install_only:
+          machine: smp_64
+          priority: 40
+      - uefi-os:
+          machine: 64bit
+          priority: 45
+      - upgrade_Leap_15.0_gnome:
+          machine: 64bit
+          settings:
+            QEMU_VIRTIO_RNG: "0"
+      - zdup-Leap-15.6-gnome:
+          machine: 64bit
+      - zdup-Leap-15.6-kde:
+          machine: 64bit
+      - create_hdd_minimalx
+      - create_hdd_tumbleweed:
+          # Workaround for boo#1200753
+          machine: uefi-3G
+      - zdup_tw2twnext_gnome:
+          # Workaround for boo#1200753
+          machine: uefi-3G
+      - zdup_in_x_tw2twnext_gnome:
+          # Workaround for boo#1200753
+          machine: uefi-3G
+      - update_tw2twnext_gnome:
+          # Workaround for boo#1200753
+          machine: uefi-3G
+      - create_hdd_tumbleweed_kde:
+          # Workaround for boo#1200753
+          machine: uefi-3G
+      - zdup_tw2twnext_kde:
+          # Workaround for boo#1200753
+          machine: uefi-3G
+      - zdup_in_x_tw2twnext_kde:
+          # Workaround for boo#1200753
+          machine: uefi-3G
+      - update_tw2twnext_kde:
+          # Workaround for boo#1200753
+          machine: uefi-3G
+      - gnome-gdm:
+          machine: 64bit
+      - kde_dual_windows10:
+          machine: uefi_win
+          settings:
+            BOOTLOADER: grub2
+      - autoyast_gnome:
+          machine: 64bit
+      - lvm-encrypt-separate-boot:
+          machine: 64bit
+          settings:
+            QEMURAM: '5120'
+            YAML_TEST_DATA: test_data/yast/encryption/lvm_encrypt_separate_boot_luks2.yaml
+      - kde+selinux:
+          machine: uefi
+      - gnome+selinux:
+          machine: uefi
+      - textmode+selinux:
+          machine: uefi
+      - kde+apparmor:
+          testsuite: kde
+          machine: uefi
+          settings:
+            SELINUX: '0'
+      - gnome+apparmor:
+          testsuite: gnome
+          machine: uefi
+          settings:
+            SELINUX: '0'
+      - textmode+apparmor:
+          testsuite: textmode
+          machine: uefi
+          settings:
+            SELINUX: '0'
+    opensuse-Tumbleweed-Rescue-CD-x86_64:
+      - rescue:
+          machine: 64bit-2G
+          priority: 49
+      - rescue:
+          machine: uefi-usb
+          priority: 49
+      - mediacheck:
+          machine: 64bit
+    opensuse-Tumbleweed-XFCE-Live-x86_64:
+      - xfce-live:
+          machine: 64bit-3G
+      - xfce-live:
+          machine: uefi-usb-4G
+          priority: 49
+      - mediacheck:
+          machine: 64bit
+    opensuse-Tumbleweed-WSL-x86_64:
+      - wsl2-main: &wsl2_test
+          testsuite: null
+          machine: [win11_uefi]
+          settings: &wsl2_settings
+            YAML_SCHEDULE: 'schedule/wsl/wsl_main.yaml'
+            WSL_INSTALL_FROM: 'build'
+            QEMU_ENABLE_SMBD: '1'
+            WSL2: '1'
+            QEMUCPU: 'host,kvm=off,hypervisor=off,hv_time,hv_relaxed,hv_vapic,hv_spinlocks=0x1fff,hv_frequencies,hv_reenlightenment,hv_vpindex,hv-synic,hv-stimer,hv-stimer-direct'
+            QEMUMACHINE: 'q35'
+            WORKER_CLASS: 'wsl2'
+            WSL_FIRSTBOOT: 'jeos'
+      - wsl2-install-msstore:
+          <<: *wsl2_test
+          description: |
+            Basic WSL test Test scope:
+                1) Prepare WSL and other features in Windows
+                2) Install WSL image from the MS Store via CLI
+          settings: &msstore_settings
+            <<: *wsl2_settings
+            WSL_VERSION: 'openSUSE Tumbleweed'
+            WSL_INSTALL_FROM: 'msstore'
+            WSL_FIRSTBOOT: 'jeos'
+      # Add MSStore Legacy Scenario
+      - wsl2-install-msstore_legacy:
+          <<: *wsl2_test
+          settings:
+            <<: [*msstore_settings, *wsl2_settings]
+            WSL_FIRSTBOOT: 'yast'
+      - wsl2-systemd:
+          <<: *wsl2_test
+          description: 'Enable and test systemd in WSL'
+          settings:
+            <<: *wsl2_settings
+            WSL_SYSTEMD: '1'
+    opensuse-Tumbleweed-offline-installer-x86_64:
+      - gnome:
+          machine: uefi-3G
+          settings:
+            <<: *agama
+      - gnome:
+          machine: uefi-usb-4G
+          settings:
+            <<: *agama
+            BOOTFROM: c
+      - kde:
+          machine: uefi-3G
+          settings:
+            <<: *agama
+      - kde:
+          machine: uefi-usb-4G
+          settings:
+            <<: *agama
+            BOOTFROM: c
+    opensuse-Tumbleweed-agama-installer-x86_64:
+      - create_hdd_agama_gnome:
+          machine: uefi-3G
+      - create_hdd_agama_kde:
+          machine: uefi-3G
+      - create_hdd_agama_xfce:
+          machine: uefi-3G
+      - create_hdd_agama_minimalx:
+          machine: 64bit-3G
+      - create_hdd_agama_textmode:
+          machine: uefi-3G
+      - extra_tests_gnome:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+      - base_os_gnome:
+          machine: uefi-3G
+          testsuite: base_os
+          settings:
+            DESKTOP: 'gnome'
+      - base_os_kde:
+          machine: uefi-3G
+          testsuite: base_os
+          settings:
+            DESKTOP: 'kde'
+      - base_os_xfce:
+          machine: uefi-3G
+          testsuite: base_os
+          settings:
+            DESKTOP: 'xfce'
+      - boot_to_snapshot:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - core_gnome:
+          machine: uefi-3G
+          testsuite: core
+          settings:
+            DESKTOP: 'gnome'
+      - core_kde:
+          machine: uefi-3G
+          testsuite: core
+          settings:
+            DESKTOP: 'kde'
+      - core_xfce:
+          machine: uefi-3G
+          testsuite: core
+          settings:
+            DESKTOP: 'xfce'
+      - desktop_multimedia_gnome:
+          machine: uefi-3G
+          testsuite: desktop_multimedia
+          settings:
+            DESKTOP: 'gnome'
+      - desktop_multimedia_kde:
+          machine: uefi-3G
+          testsuite: desktop_multimedia
+          settings:
+            DESKTOP: 'kde'
+      - desktop_multimedia_xfce:
+          machine: uefi-3G
+          testsuite: desktop_multimedia
+          settings:
+            DESKTOP: 'xfce'
+      - desktop_amusement_gnome:
+          machine: uefi-3G
+          testsuite: desktop_amusement
+          settings:
+            DESKTOP: 'gnome'
+      - desktop_amusement_kde:
+          machine: uefi-3G
+          testsuite: desktop_amusement
+          settings:
+            DESKTOP: 'kde'
+      - desktop_amusement_xfce:
+          machine: uefi-3G
+          testsuite: desktop_amusement
+          settings:
+            DESKTOP: 'xfce'
+      - desktop_extra_consoles_gnome:
+          machine: uefi-3G
+          testsuite: desktop_extra_consoles
+          settings:
+            DESKTOP: 'gnome'
+      - desktop_extra_consoles_kde:
+          machine: uefi-3G
+          testsuite: desktop_extra_consoles
+          settings:
+            DESKTOP: 'kde'
+      - desktop_extra_consoles_xfce:
+          machine: uefi-3G
+          testsuite: desktop_extra_consoles
+          settings:
+            DESKTOP: 'xfce'
+      - desktop_browsers_gnome:
+          machine: uefi-3G
+          testsuite: desktop_browsers
+          settings:
+            DESKTOP: 'gnome'
+      - desktop_browsers_kde:
+          machine: uefi-3G
+          testsuite: desktop_browsers
+          settings:
+            DESKTOP: 'kde'
+      - desktop_browsers_xfce:
+          machine: uefi-3G
+          testsuite: desktop_browsers
+          settings:
+            DESKTOP: 'xfce'
+      - desktop_office_gnome:
+          machine: uefi-3G
+          testsuite: desktop_office
+          settings:
+            DESKTOP: 'gnome'
+      - desktop_office_kde:
+          machine: uefi-3G
+          testsuite: desktop_office
+          settings:
+            DESKTOP: 'kde'
+      - desktop_office_xfce:
+          machine: uefi-3G
+          testsuite: desktop_office
+          settings:
+            DESKTOP: 'xfce'
+      - desktopapps-gnome:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+      - desktopapps-message-gnome:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+      - desktopapps-documentation:
+          testsuite: null
+          description: Maintainer Yaun Ren
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+            DESKTOP: gnome
+            REGRESSION: documentation
+      - desktopapps-gb18030:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+      - extra_tests_dracut:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - extra_tests_himmelblau:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            EXTRATEST: himmelblau
+            HIMMELBLAU_ALLOWED_USERS: 'bernhard.test'
+            HIMMELBLAU_ALLOWED_DOMAINS: 'azureemea.geekos.io'
+            BOOT_HDD_IMAGE: "1"
+            DESKTOP: "textmode"
+            NOVIDEO: "1"
+            VIDEOMODE: "text"
+      - extra_tests_webserver:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - gnuhealth:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+      - openldap_to_389ds:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - openqa_bootstrap:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+      - openqa_bootstrap_nginx:
+          testsuite: openqa_bootstrap
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+            OPENQA_WEB_PROXY: 'nginx'
+      - openqa_bootstrap_container:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+      - oqs_provider:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - qemu:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - RAID0_gpt_uefi:
+          machine: uefi-3G
+          settings:
+            BOOTLOADER: ""
+            DESKTOP: textmode
+            INST_AUTO: agama_auto/opensuse/raid0.jsonnet
+            YAML_SCHEDULE: schedule/yam/agama_raid_unattended.yaml
+      - RAID1_gpt_uefi:
+          machine: uefi-3G
+          settings:
+            BOOTLOADER: ""
+            DESKTOP: textmode
+            INST_AUTO: agama_auto/opensuse/raid1.jsonnet
+            YAML_SCHEDULE: schedule/yam/agama_raid_unattended.yaml
+      - RAID5_gpt_uefi:
+          machine: uefi-3G
+          settings:
+            BOOTLOADER: ""
+            DESKTOP: textmode
+            INST_AUTO: agama_auto/opensuse/raid5.jsonnet
+            YAML_SCHEDULE: schedule/yam/agama_raid_unattended.yaml
+      - RAID6_gpt_uefi:
+          machine: uefi-3G
+          settings:
+            BOOTLOADER: ""
+            DESKTOP: textmode
+            INST_AUTO: agama_auto/opensuse/raid6.jsonnet
+            YAML_SCHEDULE: schedule/yam/agama_raid_unattended.yaml
+      - RAID10_gpt_uefi:
+          machine: uefi-3G
+          settings:
+            BOOTLOADER: ""
+            DESKTOP: textmode
+            INST_AUTO: agama_auto/opensuse/raid10.jsonnet
+            YAML_SCHEDULE: schedule/yam/agama_raid_unattended.yaml
+      - security_crypto_policies:
+          testsuite: crypto_policies
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - security_misc_o3:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - security_pam:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - security_tpm2:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - security_tpm_selftest:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - selinux:
+          description: Maintainer (Lily Zhao) llzhao@suse.com
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            BOOT_HDD_IMAGE: '1'
+            DESKTOP: textmode
+            SECURITY_TEST: selinux
+            VIDEOMODE: text
+            YAML_SCHEDULE: schedule/security/selinux.yaml
+      - stack_tests_python:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+      - storage_fde:
+          description: Test installation of system with LVM with agama
+          machine: uefi-3G
+          testsuite: gnome
+          settings:
+            ENCRYPT: '1'
+            START_AFTER_TEST: ''
+            YAML_SCHEDULE: schedule/opensuse/agama/agama_lvm_encrypt.yaml
+            YAML_TEST_DATA: test_data/yast/encryption/crypt_no_lvm_enc_luks2.yaml
+            DESKTOP: 'textmode'
+      - storage_fde_tpm:
+          description: Test installation of encrypted with agama (old crypt_no_lvm)
+          machine: uefi-4G-TPM
+          testsuite: crypt_no_lvm
+          settings:
+            DESKTOP: textmode
+            ENCRYPT: '0'
+            YAML_SCHEDULE: schedule/opensuse/agama/agama_lvm_encrypt.yaml
+            YAML_TEST_DATA: test_data/yast/encryption/crypt_no_lvm_enc_luks2.yaml
+      - storage_lvm:
+          description: Test installation of system with LVM with agama
+          machine: uefi-3G
+          testsuite: gnome
+          settings:
+            LVM: '1'
+            START_AFTER_TEST: ''
+            YAML_SCHEDULE: schedule/opensuse/agama/agama_lvm_encrypt.yaml
+            DESKTOP: 'textmode'
+      - storage_lvm_fde_password:
+          description: Test installation of system with LVM with agama
+          machine: uefi-3G
+          testsuite: gnome
+          settings:
+            ENCRYPT: '1'
+            LVM: '1'
+            START_AFTER_TEST: ''
+            YAML_SCHEDULE: schedule/opensuse/agama/agama_lvm_encrypt.yaml
+            DESKTOP: 'textmode'
+            YAML_TEST_DATA: test_data/yast/encryption/lvm_encrypt_separate_boot_luks2.yaml
+      - storage_lvm_fde_tpm:
+          description: Test installation of system with LVM with agama (old cryptlvm)
+          machine: uefi-4G-TPM
+          testsuite: cryptlvm
+          settings:
+            DESKTOP: textmode
+            ENCRYPT: '0'
+            YAML_SCHEDULE: schedule/opensuse/agama/agama_lvm_encrypt.yaml
+            YAML_TEST_DATA: test_data/yast/encryption/lvm_encrypt_separate_boot_luks2.yaml
+      - sway:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            BOOT_HDD_IMAGE: "1"
+            VIDEOMODE: text
+            DESKTOP: textmode
+            QEMU_VIDEO_DEVICE: virtio-vga
+            YAML_SCHEDULE: schedule/functional/sway.yaml
+      - system_check:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - systemd_boot:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            BOOT_HDD_IMAGE: "1"
+            DESKTOP: textmode
+            YAML_SCHEDULE: schedule/functional/systemd_boot.yaml
+      - systemd-networkd:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - textmode_extra_tests_development:
+          machine: uefi-3G
+      - textmode_extra_tests_kernel:
+          machine: uefi-3G
+      - textmode_extra_tests_networking:
+          machine: uefi-3G
+      - textmode_extra_tests_utils:
+          machine: uefi-3G
+      - toolkits:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+      - toolkits-kde:
+          machine: uefi-3G
+          settings:
+            <<: *agama_kde_recycled_testsuite
+      - toolchain_zypper:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - firewalld-policy-firewall:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - firewalld-policy-server:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - firewalld-policy-client:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - salt-master:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - salt-minion:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - autofs_server:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - autofs_client:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - rsyslog_ossl_server:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            HOSTNAME: server
+      - rsyslog_ossl_client:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            HOSTNAME: client
+            PARALLEL_WITH: rsyslog_ossl_server
+      - rsync-server:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - rsync-client:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - kea-server:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - kea-client:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      - gnome:
+          machine: uefi-3G
+          settings:
+            <<: *agama
+      - gnome:
+          machine: 64bit-3G
+          settings:
+            <<: *agama
+      - gnome:
+          machine: uefi-usb-4G
+          settings:
+            <<: *agama
+            BOOTFROM: c
+      - kde:
+          machine: uefi-3G
+          settings:
+            <<: *agama
+      - kde:
+          machine: 64bit-3G
+          settings:
+            <<: *agama
+      - kde:
+          machine: uefi-usb-4G
+          settings:
+            <<: *agama
+            BOOTFROM: c
+      - zdup-Leap-15.6-kde:
+          machine: 64bit
+      - zdup-Leap-15.6-gnome:
+          machine: 64bit
+      - zdup-Leap-16.1-gnome:
+          machine: uefi-3G
+      # --- NEW parents (proposal; needs data/agama_auto/opensuse/apparmor*.jsonnet:
+      #     software.patterns: ['apparmor'], bootloader.extraKernelParams: 'security=apparmor')
+      - create_hdd_agama_textmode_apparmor:
+          testsuite: create_hdd_agama_textmode
+          machine: uefi-3G
+          settings:
+            INST_AUTO: agama_auto/opensuse/apparmor.jsonnet
+            PUBLISH_HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-apparmor-agama@%MACHINE%.qcow2'
+            PUBLISH_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-apparmor-agama@%MACHINE%-uefi-vars.qcow2'
+      - create_hdd_agama_gnome_apparmor:
+          testsuite: create_hdd_agama_gnome
+          machine: uefi-3G
+          settings:
+            INST_AUTO: agama_auto/opensuse/gnome_apparmor.jsonnet
+            PUBLISH_HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-apparmor-agama@%MACHINE%.qcow2'
+            PUBLISH_PFLASH_VARS: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%-apparmor-agama@%MACHINE%-uefi-vars.qcow2'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_gnome (*agama_gnome_recycled_testsuite), machine uefi-3G.
+      - gnome-boot-hdd:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+            QEMURAM: '4096'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_gnome (*agama_gnome_recycled_testsuite), machine uefi-3G.
+      - create_hdd_gnome_wicked:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_kde (*agama_kde_recycled_testsuite), machine uefi-3G.
+      - extra_tests_on_kde:
+          machine: uefi-3G
+          settings:
+            <<: *agama_kde_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_xfce (new *agama_xfce_recycled_testsuite), machine uefi-3G.
+      - extra_tests_on_xfce:
+          machine: uefi-3G
+          settings:
+            <<: *agama_xfce_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - extra_tests_systemd-bsc_1241079:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            DESKTOP: textmode
+            QEMURAM: '2048'
+            YAML_SCHEDULE: schedule/qam/common/mau-systemd-bsc_1241079.yaml
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - stack_tests_php:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_multi_runtime_iptables:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'multi_runtime'
+            QEMUCPUS: '2'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_multi_runtime_nftables:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'multi_runtime'
+            FIREWALL_BACKEND: 'nftables'
+            QEMUCPUS: '2'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_docker_apparmor:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings: &docker-apparmor
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'docker'
+            QEMUCPUS: '2'
+            SECURITY_MAC: 'apparmor'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_docker_selinux:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings: &docker-selinux
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'docker'
+            QEMUCPUS: '2'
+            SECURITY_MAC: 'selinux'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_docker_stable_apparmor:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *docker-apparmor]
+            +QEMURAM: '2048'
+            CONTAINERS_DOCKER_FLAVOUR: 'stable'
+            QEMUCPUS: '2'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_docker_stable_selinux:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *docker-selinux]
+            +QEMURAM: '2048'
+            CONTAINERS_DOCKER_FLAVOUR: 'stable'
+            QEMUCPUS: '2'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_containerd_testsuite:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/README.md
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            CONTAINER_RUNTIMES: 'docker'
+            CONTAINER_TESTS: 'containerd'
+            QEMUCPUS: '2'
+            QEMURAM: '4096'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_docker_testsuite:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/README.md
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            CONTAINER_RUNTIMES: 'docker'
+            CONTAINER_TESTS: 'docker_compose,python_docker,docker_buildx,docker_cli,docker_engine'
+            DOCKER_EXPERIMENTAL: '1'
+            QEMUCPUS: '4'
+            QEMURAM: '4096'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_docker_rootless_testsuite:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/README.md
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            CONTAINER_RUNTIMES: 'docker'
+            CONTAINER_TESTS: 'docker_engine'
+            QEMUCPUS: '4'
+            QEMURAM: '4096'
+            RETRY: '1'
+            ROOTLESS: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_podman_e2e:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/README.md
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            CONTAINER_RUNTIMES: 'podman'
+            CONTAINER_TESTS: 'podman_e2e,python_podman'
+            QEMUCPUS: '4'
+            QEMURAM: '4096'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_podman_rootless_e2e:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/README.md
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            CONTAINER_RUNTIMES: 'podman'
+            CONTAINER_TESTS: 'podman_e2e,python_podman'
+            QEMUCPUS: '4'
+            QEMURAM: '4096'
+            RETRY: '1'
+            ROOTLESS: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_podman_e2e_crun:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/README.md
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            CONTAINER_RUNTIMES: 'podman'
+            CONTAINER_TESTS: 'podman_e2e,python_podman'
+            QEMUCPUS: '4'
+            QEMURAM: '4096'
+            OCI_RUNTIME: 'crun'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_podman_rootless_e2e_crun:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/README.md
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            CONTAINER_RUNTIMES: 'podman'
+            CONTAINER_TESTS: 'podman_e2e,python_podman'
+            QEMUCPUS: '4'
+            QEMURAM: '4096'
+            OCI_RUNTIME: 'crun'
+            RETRY: '1'
+            ROOTLESS: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_podman_apparmor:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'podman'
+            K3S_INSTALL_UPSTREAM: '1'
+            QEMUCPUS: '2'
+            SECURITY_MAC: 'apparmor'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_podman_selinux:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'podman'
+            K3S_INSTALL_UPSTREAM: '1'
+            QEMUCPUS: '2'
+            SECURITY_MAC: 'selinux'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_podman_crun:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'podman'
+            K3S_INSTALL_UPSTREAM: '1'
+            OCI_RUNTIME: 'crun'
+            QEMUCPUS: '2'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_podman_tumbleweed:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'podman'
+            CONTAINER_IMAGE_TO_TEST: 'registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed:latest'
+            QEMUCPUS: '2'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_aardvark_testsuite:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/bats
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            BATS_PACKAGE: 'aardvark-dns'
+            CONTAINER_RUNTIMES: 'podman'
+            QEMURAM: '4096'
+            QEMUCPUS: '2'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_buildah_testsuite:
+          testsuite: extra_tests_textmode_containers
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/bats
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            BATS_PACKAGE: 'buildah'
+            CONTAINER_RUNTIMES: 'podman'
+            MAX_JOB_TIME: '10800'
+            QEMUCPU: 'host'
+            QEMUCPUS: '2'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_buildah_testsuite_crun:
+          testsuite: extra_tests_textmode_containers
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/bats
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            BATS_PACKAGE: 'buildah'
+            CONTAINER_RUNTIMES: 'podman'
+            MAX_JOB_TIME: '10800'
+            QEMUCPU: 'host'
+            QEMUCPUS: '2'
+            OCI_RUNTIME: 'crun'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_conmon_testsuite:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/bats
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            BATS_PACKAGE: 'conmon'
+            CONTAINER_RUNTIMES: 'podman'
+            QEMURAM: '4096'
+            QEMUCPUS: '2'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_netavark_testsuite:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/bats
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            BATS_PACKAGE: 'netavark'
+            CONTAINER_RUNTIMES: 'podman'
+            QEMURAM: '4096'
+            QEMUCPUS: '2'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_podman_testsuite:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/bats
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            BATS_PACKAGE: 'podman'
+            CONTAINER_RUNTIMES: 'podman'
+            MAX_JOB_TIME: '10800'
+            QEMUCPUS: '2'
+            QEMURAM: '4096'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_podman_testsuite_crun:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/bats
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            BATS_PACKAGE: 'podman'
+            CONTAINER_RUNTIMES: 'podman'
+            MAX_JOB_TIME: '10800'
+            OCI_RUNTIME: 'crun'
+            QEMUCPUS: '2'
+            QEMURAM: '4096'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_runc_testsuite:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/bats
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            BATS_PACKAGE: 'runc'
+            CONTAINER_RUNTIMES: 'podman'
+            QEMURAM: '4096'
+            QEMUCPUS: '2'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_skopeo_testsuite:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/bats
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            BATS_PACKAGE: 'skopeo'
+            CONTAINER_RUNTIMES: 'podman'
+            QEMURAM: '4096'
+            QEMUCPUS: '2'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_umoci_testsuite:
+          description: |-
+            Maintainer: qe-c@suse.de https://github.com/os-autoinst/os-autoinst-distri-opensuse/tree/master/tests/containers/bats
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '4096'
+            BATS_PACKAGE: 'umoci'
+            CONTAINER_RUNTIMES: 'podman'
+            QEMURAM: '4096'
+            QEMUCPUS: '2'
+            RETRY: '1'
+            _FORCE_STATUS_ON_RETRY: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_containerd:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'containerd_crictl,containerd_nerdctl'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_helm:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'helm'
+            K3S_INSTALL_UPSTREAM: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - container_host_kubectl:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'kubectl'
+            K3S_INSTALL_UPSTREAM: '1'
+            K3S_ENABLE_COREDNS: '1'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - containers_hpc_apptainer:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'apptainer'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - containers_image:
+          testsuite: extra_tests_textmode_containers
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+            CONTAINER_RUNTIMES: 'docker,podman'
+            K3S_INSTALL_UPSTREAM: '1'
+            CONTAINERS_UNTESTED_IMAGES: '1'
+            CONTAINER_IMAGE_TO_TEST: registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed
+            POSTGRES_IP: 'ko.dmz-prg2.suse.org'
+            POSTGRES_PORT: '5444'
+      ### BCI base images
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_init_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: bci-init_latest
+            BCI_TEST_ENVS: all,init
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_minimal_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: bci-minimal_latest
+            BCI_TEST_ENVS: all,minimal
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_micro_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: bci-micro_latest
+            BCI_TEST_ENVS: all,minimal
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_busybox_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: bci-busybox_latest
+            BCI_TEST_ENVS: all,busybox
+      ### lang containers
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_golang_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: golang_stable
+            BCI_TEST_ENVS: all,go
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_rust_oldstable_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: rust_oldstable
+            BCI_TEST_ENVS: all,rust
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_rust_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: rust
+            BCI_TEST_ENVS: all,rust
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_ruby_4.0_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: ruby_4.0
+            BCI_TEST_ENVS: all,ruby
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_gcc_13_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: gcc_13
+            BCI_TEST_ENVS: all,gcc
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_gcc_14_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: gcc_14
+            BCI_TEST_ENVS: all,gcc
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_gcc_15_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: gcc_15
+            BCI_TEST_ENVS: all,gcc
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_python_3.13_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: python_3.13
+            BCI_TEST_ENVS: all,python
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_golang_oldstable_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: golang_oldstable
+            BCI_TEST_ENVS: all,metadata,go
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_nodejs_24_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: nodejs_24
+            BCI_TEST_ENVS: all,node,metadata
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_openjdk_11_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: openjdk_11
+            BCI_TEST_ENVS: all,openjdk,metadata
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_openjdk_21_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: openjdk_21
+            BCI_TEST_ENVS: all,openjdk,metadata
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_openjdk_25_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: openjdk_25
+            BCI_TEST_ENVS: all,openjdk,metadata
+      ### application containers
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_prometheus_3_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: prometheus_3
+            BCI_TEST_ENVS: prometheus,metadata
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_spack_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: spack
+            BCI_TEST_ENVS: all,spack,metadata
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_alertmanager_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: alertmanager_latest
+            BCI_TEST_ENVS: all,metadata
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_mariadb-client_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: mariadb-client_latest
+            BCI_TEST_ENVS: all,mariadb,metadata
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_389-ds_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: 389-ds_latest
+            BCI_TEST_ENVS: all,389ds,metadata
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_blackbox_exporter_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: blackbox_exporter_latest
+            BCI_TEST_ENVS: all,metadata
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_kiwi_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: kiwi_latest
+            BCI_TEST_ENVS: all,kiwi,metadata
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_postgres_14_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: postgres
+            BCI_TEST_ENVS: all,postgres
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_postgres_15_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: postgres_15
+            BCI_TEST_ENVS: all,postgres
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_postgres_16_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: postgres_16
+            BCI_TEST_ENVS: all,postgres
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_postgres_17_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: postgres_17
+            BCI_TEST_ENVS: all,postgres
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_postgres_18_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: postgres_18
+            BCI_TEST_ENVS: all,postgres
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_grafana_11_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: grafana_latest
+            BCI_TEST_ENVS: all,grafana
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_helm_latest_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: helm_latest
+            BCI_TEST_ENVS: all,helm
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_git_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: git_latest
+            BCI_TEST_ENVS: all,git
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_registry_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: registry
+            BCI_TEST_ENVS: all,distribution
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_nginx_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: nginx_latest
+            BCI_TEST_ENVS: all,nginx
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_pcp_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: pcp_6
+            BCI_TEST_ENVS: all,pcp
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_tomcat_9_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: apache-tomcat_9
+            BCI_TEST_ENVS: all,tomcat
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_tomcat_10_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: apache-tomcat_10.1
+            BCI_TEST_ENVS: all,tomcat
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - bci_cosign_podman:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: [*agama_textmode_recycled_testsuite, *bci]
+            +QEMURAM: '4096'
+            BCI_IMAGE_MARKER: cosign
+            BCI_TEST_ENVS: all,cosign
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - extra_tests_filesystem:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - wicked_basic_sut:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - wicked_basic_ref:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - wireguard_server:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - wireguard_client:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - wireguard_client_nm:
+          testsuite: 'wireguard_client'
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            YAML_SCHEDULE: schedule/functional/wireguard_nm.yaml
+            PARALLEL_WITH: 'wireguard_server_nm'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - wireguard_server_nm:
+          testsuite: 'wireguard_server'
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            YAML_SCHEDULE: schedule/functional/wireguard_nm.yaml
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - ping_server:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - ping_client:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - ovs-server:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - ovs-client:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - network_bonding_target:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            NICVLAN: '4000'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - network_bonding_ping:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            NICVLAN: '4000,4000'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_gnome (*agama_gnome_recycled_testsuite), machine uefi-3G.
+      - extra_tests_misc:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+            +QEMUMACHINE: 'q35,accel=kvm,kernel_irqchip=split'
+            QEMU_APPEND: '-device intel-iommu,intremap=on,caching-mode=on'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_gnome (*agama_gnome_recycled_testsuite), machine uefi-3G.
+      - tomcat:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode_apparmor (agama profile selecting AppArmor instead of SELinux).
+      - apparmor:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_apparmor_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - openscap:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_gnome (*agama_gnome_recycled_testsuite), machine uefi-3G.
+      - desktopapps-other:
+          description: 'Maintainer: Yuan Ren (yuanren10). See https://progress.opensuse.org/issues/23906'
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+            DESKTOP: gnome
+            REGRESSION: other
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode_apparmor (agama profile selecting AppArmor instead of SELinux).
+      - security_audit:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_apparmor_recycled_testsuite
+            YAML_SCHEDULE: schedule/security/audit.yaml
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - security_build_nested_hdd:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            DESKTOP: textmode
+            YAML_SCHEDULE: schedule/security/build_nested_hdd.yaml
+            PUBLISH_HDD_1: '%DISTRI%-%VERSION%-%ARCH%-%BUILD%-%DESKTOP%@%MACHINE%_nested_l2.qcow2'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - security_tpm2_uefi:
+          testsuite: security_tpm2
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - secureboot_kernel_lockdown:
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            YAML_SCHEDULE: schedule/security/secureboot_kernel_lockdown.yaml
+            DESKTOP: textmode
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_gnome (*agama_gnome_recycled_testsuite), machine uefi-3G.
+      - desktopapps-remote-desktop-xrdp-client1:
+          description: ''
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+            DESKTOP: gnome
+            NETWORKS: fixed
+            NICTYPE: tap
+            PARALLEL_WITH: desktopapps-remote-desktop-xrdp-server1
+            REGRESSION: remote
+            REMOTE_DESKTOP_TYPE: xrdp_client
+            VIRTIO_CONSOLE: '0'
+            WORKER_CLASS: tap
+      # from opensuse-Tumbleweed-DVD-x86_64: Move as-is (together with its parallel children).
+      - desktopapps-remote-desktop-xrdp-server1:
+          description: ''
+          testsuite: null
+          machine: 64bit_virtio
+          settings:
+            BOOTFROM: c
+            HDD_1: windows-10-x86_64-22H2@64bit_win.qcow2
+            WIN_VERSION: '10'
+            NETWORKS: fixed
+            NICTYPE: tap
+            NLA: '1'
+            QEMUMACHINE: 'q35'
+            REGRESSION: remote
+            REMOTE_DESKTOP_TYPE: win_server
+            WORKER_CLASS: tap,openqaworker20
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_gnome (*agama_gnome_recycled_testsuite), machine uefi-3G.
+      - desktopapps-remote-desktop-xrdp-client2:
+          description: ''
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_recycled_testsuite
+            DESKTOP: gnome
+            NETWORKS: fixed
+            NICTYPE: tap
+            PARALLEL_WITH: desktopapps-remote-desktop-xrdp-server2
+            REGRESSION: remote
+            REMOTE_DESKTOP_TYPE: xrdp_client
+            VIRTIO_CONSOLE: '0'
+            WORKER_CLASS: tap
+      # from opensuse-Tumbleweed-DVD-x86_64: Move as-is (together with its parallel children).
+      - desktopapps-remote-desktop-xrdp-server2:
+          description: ''
+          testsuite: null
+          machine: 64bit_virtio
+          settings:
+            BOOTFROM: c
+            HDD_1: windows-10-x86_64-22H2@64bit_win.qcow2
+            WIN_VERSION: '10'
+            NETWORKS: fixed
+            NICTYPE: tap
+            NLA: '0'
+            QEMUMACHINE: 'q35'
+            REGRESSION: remote
+            REMOTE_DESKTOP_TYPE: win_server
+            WORKER_CLASS: tap,openqaworker20
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_gnome_apparmor (agama profile selecting AppArmor instead of SELinux).
+      - apparmor_profile:
+          machine: uefi-3G
+          settings:
+            <<: *agama_gnome_apparmor_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - create_swtpm_hdd:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - create_swtpm_hdd_uefi:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G; move the whole chain (create_hdd_textmode → create_swtpm_hdd).
+      - security_swtpm:
+          machine: uefi-3G
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G; move the whole chain (create_hdd_textmode_uefi → create_swtpm_hdd_uefi).
+      - security_swtpm_uefi:
+          machine: uefi-3G
+          settings:
+            START_AFTER_TEST: 'create_swtpm_hdd_uefi@uefi-3G'
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - security_389ds_server:
+          description: 'Maintainer: rfan1'
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            WORKER_CLASS: tap
+            DESKTOP: textmode
+            NICTYPE: tap
+            VIDEOMODE: text
+            HOSTNAME: 'server'
+            SSS_USERNAME: 'wilber'
+            YAML_SCHEDULE: schedule/security/389ds_sssd.yaml
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - security_389ds_sssd_client:
+          description: 'Maintainer: rfan1'
+          testsuite: null
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            WORKER_CLASS: tap
+            DESKTOP: textmode
+            NICTYPE: tap
+            PARALLEL_WITH: security_389ds_server
+            VIDEOMODE: text
+            HOSTNAME: 'client'
+            SSS_USERNAME: 'wilber'
+            YAML_SCHEDULE: schedule/security/389ds_sssd.yaml
+      # from opensuse-Tumbleweed-DVD-x86_64: Re-parent to create_hdd_agama_textmode (*agama_textmode_recycled_testsuite), machine uefi-3G.
+      - sys-param-check:
+          machine: uefi-3G
+          settings:
+            <<: *agama_textmode_recycled_testsuite
+            +QEMURAM: '2048'
+      # from opensuse-Tumbleweed-NET-x86_64: Move as-is; only the product trigger changes.
+      - containers_tw_image_on_centos_host:
+          testsuite: null
+          description: 'Runs image container test on Centos using podman'
+          machine: 64bit
+          settings:
+            DESKTOP: textmode
+            EXTRATEST: cont
+            VIDEOMODE: text
+            KEEP_GRUB_TIMEOUT: '1'
+            BOOT_HDD_IMAGE: '1'
+            HDD_1: 'centos-stream9.qcow2'
+            CONTAINERS_UNTESTED_IMAGES: '1'
+            CONTAINER_IMAGE_TO_TEST: 'registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed'
+            CONTAINERS_NO_SUSE_OS: "1"
+            CONTAINER_RUNTIMES: "podman"
+      # from opensuse-Tumbleweed-NET-x86_64: Move as-is; only the product trigger changes.
+      - containers_tw_image_on_ubuntu_host:
+          testsuite: null
+          description: 'Runs image container test on Ubuntu using docker and podman'
+          machine: 64bit
+          settings:
+            DESKTOP: textmode
+            EXTRATEST: cont
+            VIDEOMODE: text
+            KEEP_GRUB_TIMEOUT: '1'
+            BOOT_HDD_IMAGE: '1'
+            HDD_1: 'ubuntu-22.04.qcow2'
+            CONTAINERS_UNTESTED_IMAGES: '1'
+            CONTAINER_IMAGE_TO_TEST: 'registry.opensuse.org/opensuse/factory/totest/containers/opensuse/tumbleweed'
+            CONTAINERS_NO_SUSE_OS: "1"
+            CONTAINER_RUNTIMES: "podman,docker"
+      # from opensuse-Tumbleweed-NET-x86_64: Re-parent to create_hdd_agama_minimalx (new *agama_minimalx_recycled_testsuite (machine 64bit-3G)).
+      - otherDE_enlightenment:
+          machine: 64bit-3G
+          settings:
+            <<: *agama_minimalx_recycled_testsuite
+      # from opensuse-Tumbleweed-NET-x86_64: Re-parent to create_hdd_agama_minimalx (new *agama_minimalx_recycled_testsuite (machine 64bit-3G)).
+      - otherDE_lxqt:
+          machine: 64bit-3G
+          settings:
+            <<: *agama_minimalx_recycled_testsuite
+      # from opensuse-Tumbleweed-NET-x86_64: Re-parent to create_hdd_agama_minimalx (new *agama_minimalx_recycled_testsuite (machine 64bit-3G)).
+      - otherDE_mate:
+          machine: 64bit-3G
+          settings:
+            <<: *agama_minimalx_recycled_testsuite
+      # from opensuse-Tumbleweed-NET-x86_64: Re-parent to create_hdd_agama_minimalx (new *agama_minimalx_recycled_testsuite (machine 64bit-3G)).
+      - otherDE_awesome:
+          machine: 64bit-3G
+          settings:
+            <<: *agama_minimalx_recycled_testsuite
+
+    aeon-*-Installer-x86_64:
+      - aeon_tests:
+          machine: uefi
+          settings:
+            <<: *aeon

@@ -1,0 +1,15 @@
+[2026-10-15T08:17:39.914998Z] [debug] [pid:3855928] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:17:39.916286Z] [debug] [pid:3855928] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:39.917730Z] [debug] [pid:3855928] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:17:39.918571Z] [debug] [pid:3855928] [37mscheduling gcc tests/console/gcc.pm[0m
+[2026-10-15T08:17:39.919542Z] [debug] [pid:3855928] [37mscheduling gdb tests/console/gdb.pm[0m
+[2026-10-15T08:17:39.920476Z] [debug] [pid:3855928] [37mscheduling valkey tests/console/valkey.pm[0m
+[2026-10-15T08:17:39.921385Z] [debug] [pid:3855928] [37mscheduling java tests/console/java.pm[0m
+[2026-10-15T08:17:39.922436Z] [debug] [pid:3855928] [37mscheduling golang tests/console/golang.pm[0m
+[2026-10-15T08:17:39.923110Z] [debug] [pid:3855928] [37mscheduling rust tests/console/rust.pm[0m
+[2026-10-15T08:17:39.923969Z] [debug] [pid:3855928] [37mscheduling ruby tests/console/ruby.pm[0m
+[2026-10-15T08:17:39.924681Z] [debug] [pid:3855928] [37mscheduling git tests/console/git.pm[0m
+[2026-10-15T08:17:39.926443Z] [debug] [pid:3855928] [37mscheduling libgit2 tests/console/libgit2.pm[0m
+[2026-10-15T08:17:39.927173Z] [debug] [pid:3855928] [37mscheduling sqlite3 tests/console/sqlite3.pm[0m
+[2026-10-15T08:17:39.928266Z] [debug] [pid:3855928] [37mscheduling apache2_php_fpm tests/console/apache2_php_fpm.pm[0m
+[2026-10-15T08:17:39.929674Z] [debug] [pid:3855928] [37mscheduling nginx tests/console/nginx.pm[0m

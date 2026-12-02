@@ -1,0 +1,36 @@
+[2026-10-15T08:08:07.441763Z] [debug] [pid:3830177] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:08:07.455955Z] [debug] [pid:3830177] [37mscheduling locks_init tests/wicked/locks_init.pm[0m
+[2026-10-15T08:08:07.461920Z] [debug] [pid:3830177] [37mscheduling before_test tests/wicked/before_test.pm[0m
+[2026-10-15T08:08:07.462737Z] [debug] [pid:3830177] [37mscheduling t01_basic tests/wicked/ref_template.pm[0m
+[2026-10-15T08:08:07.462960Z] [debug] [pid:3830177] [37mscheduling t02_static_addresses_legacy tests/wicked/ref_template.pm[0m
+[2026-10-15T08:08:07.463147Z] [debug] [pid:3830177] [37mscheduling t03_static_addresses_xml tests/wicked/ref_template.pm[0m
+[2026-10-15T08:08:07.463326Z] [debug] [pid:3830177] [37mscheduling t04_dynamic_addresses_legacy tests/wicked/ref_template.pm[0m
+[2026-10-15T08:08:07.463518Z] [debug] [pid:3830177] [37mscheduling t05_dynamic_addresses_xml tests/wicked/ref_template.pm[0m
+[2026-10-15T08:08:07.463698Z] [debug] [pid:3830177] [37mscheduling t06_static_routes_legacy tests/wicked/ref_template.pm[0m
+[2026-10-15T08:08:07.463873Z] [debug] [pid:3830177] [37mscheduling t07_static_routes_xml tests/wicked/ref_template.pm[0m
+[2026-10-15T08:08:07.464677Z] [debug] [pid:3830177] [37mscheduling t08_setup_second_card tests/wicked/basic/ref/t08_setup_second_card.pm[0m
+[2026-10-15T08:08:07.464891Z] [debug] [pid:3830177] [37mscheduling t09_hotplug tests/wicked/ref_template.pm[0m
+[2026-10-15T08:08:07.465077Z] [debug] [pid:3830177] [37mscheduling t10_peerip_and_static_route tests/wicked/ref_template.pm[0m
+[2026-10-15T08:08:07.466046Z] [debug] [pid:3830177] [37mscheduling t11_DAD_auto4_detect tests/wicked/basic/ref/t11_DAD_auto4_detect.pm[0m
+[2026-10-15T08:08:07.467028Z] [debug] [pid:3830177] [37mscheduling t12_DAD_dhcp4_detect tests/wicked/basic/ref/t12_DAD_dhcp4_detect.pm[0m
+[2026-10-15T08:08:07.467839Z] [debug] [pid:3830177] [37mscheduling t13_DAD_static_addresses tests/wicked/basic/ref/t13_DAD_static_addresses.pm[0m
+[2026-10-15T08:08:07.468056Z] [debug] [pid:3830177] [37mscheduling t14_ifcfg_test_1_1 tests/wicked/ref_template.pm[0m
+[2026-10-15T08:08:07.468244Z] [debug] [pid:3830177] [37mscheduling t14_ifcfg_test_1_2 tests/wicked/ref_template.pm[0m
+[2026-10-15T08:08:11.295885Z] [debug] [pid:3831819] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:08:32.012166Z] [debug] [pid:3831819] [1;34m||| starting locks_init tests/wicked/locks_init.pm[0m
+[2026-10-15T08:08:36.670324Z] [debug] [pid:3831819] [1;34m||| starting before_test tests/wicked/before_test.pm[0m
+[2026-10-15T08:11:38.703871Z] [debug] [pid:3831819] [1;34m||| starting t01_basic tests/wicked/ref_template.pm[0m
+[2026-10-15T08:12:42.579067Z] [debug] [pid:3831819] [1;34m||| starting t02_static_addresses_legacy tests/wicked/ref_template.pm[0m
+[2026-10-15T08:12:59.103556Z] [debug] [pid:3831819] [1;34m||| starting t03_static_addresses_xml tests/wicked/ref_template.pm[0m
+[2026-10-15T08:13:22.367536Z] [debug] [pid:3831819] [1;34m||| starting t04_dynamic_addresses_legacy tests/wicked/ref_template.pm[0m
+[2026-10-15T08:13:55.122960Z] [debug] [pid:3831819] [1;34m||| starting t05_dynamic_addresses_xml tests/wicked/ref_template.pm[0m
+[2026-10-15T08:15:02.015746Z] [debug] [pid:3831819] [1;34m||| starting t06_static_routes_legacy tests/wicked/ref_template.pm[0m
+[2026-10-15T08:15:28.986726Z] [debug] [pid:3831819] [1;34m||| starting t07_static_routes_xml tests/wicked/ref_template.pm[0m
+[2026-10-15T08:15:46.504260Z] [debug] [pid:3831819] [1;34m||| starting t08_setup_second_card tests/wicked/basic/ref/t08_setup_second_card.pm[0m
+[2026-10-15T08:16:50.422784Z] [debug] [pid:3831819] [1;34m||| starting t09_hotplug tests/wicked/ref_template.pm[0m
+[2026-10-15T08:17:31.007978Z] [debug] [pid:3831819] [1;34m||| starting t10_peerip_and_static_route tests/wicked/ref_template.pm[0m
+[2026-10-15T08:17:53.172543Z] [debug] [pid:3831819] [1;34m||| starting t11_DAD_auto4_detect tests/wicked/basic/ref/t11_DAD_auto4_detect.pm[0m
+[2026-10-15T08:19:04.566395Z] [debug] [pid:3831819] [1;34m||| starting t12_DAD_dhcp4_detect tests/wicked/basic/ref/t12_DAD_dhcp4_detect.pm[0m
+[2026-10-15T08:20:13.117665Z] [debug] [pid:3831819] [1;34m||| starting t13_DAD_static_addresses tests/wicked/basic/ref/t13_DAD_static_addresses.pm[0m
+[2026-10-15T08:20:58.942802Z] [debug] [pid:3831819] [1;34m||| starting t14_ifcfg_test_1_1 tests/wicked/ref_template.pm[0m
+[2026-10-15T08:21:15.190229Z] [debug] [pid:3831819] [1;34m||| starting t14_ifcfg_test_1_2 tests/wicked/ref_template.pm[0m

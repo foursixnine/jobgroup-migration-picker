@@ -1,0 +1,14 @@
+[2026-10-15T07:31:13.158095Z] [debug] [pid:3833571] [37mscheduling prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:31:13.173947Z] [debug] [pid:3833571] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:31:13.177203Z] [debug] [pid:3833571] [37mscheduling installation tests/autoyast/installation.pm[0m
+[2026-10-15T07:31:13.177794Z] [debug] [pid:3833571] [37mscheduling boot_encrypt tests/installation/boot_encrypt.pm[0m
+[2026-10-15T07:31:13.178900Z] [debug] [pid:3833571] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:31:13.179528Z] [debug] [pid:3833571] [37mscheduling console tests/autoyast/console.pm[0m
+[2026-10-15T07:31:13.185403Z] [debug] [pid:3833571] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:31:13.186180Z] [debug] [pid:3833571] [37mscheduling zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:31:13.186801Z] [debug] [pid:3833571] [37mscheduling zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:31:13.187747Z] [debug] [pid:3833571] [37mscheduling tpm2_env_setup tests/security/tpm2/tpm2_env_setup.pm[0m
+[2026-10-15T07:31:13.188601Z] [debug] [pid:3833571] [37mscheduling unlock_luks2_vol_tpm2 tests/security/luks2/unlock_luks2_vol_tpm2.pm[0m
+[2026-10-15T07:31:19.051411Z] [debug] [pid:3837274] [1;34m||| starting prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:31:19.112411Z] [debug] [pid:3837274] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:35:02.892290Z] [debug] [pid:3837274] [1;34m||| starting installation tests/autoyast/installation.pm[0m

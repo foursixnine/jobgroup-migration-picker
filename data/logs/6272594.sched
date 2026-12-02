@@ -1,0 +1,34 @@
+[2026-10-15T08:44:47.971877Z] [debug] [pid:1927959] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:44:47.978914Z] [debug] [pid:1927959] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:44:47.979718Z] [debug] [pid:1927959] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:44:47.980617Z] [debug] [pid:1927959] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:44:47.981370Z] [debug] [pid:1927959] [37mscheduling setup_libyui_running_system tests/console/setup_libyui_running_system.pm[0m
+[2026-10-15T08:44:47.982379Z] [debug] [pid:1927959] [37mscheduling yast2_ntpclient tests/console/yast2_ntpclient.pm[0m
+[2026-10-15T08:44:47.983343Z] [debug] [pid:1927959] [37mscheduling yast2_tftp tests/console/yast2_tftp.pm[0m
+[2026-10-15T08:44:47.985226Z] [debug] [pid:1927959] [37mscheduling yast2_proxy tests/console/yast2_proxy.pm[0m
+[2026-10-15T08:44:47.986731Z] [debug] [pid:1927959] [37mscheduling yast2_vnc tests/console/yast2_vnc.pm[0m
+[2026-10-15T08:44:47.988224Z] [debug] [pid:1927959] [37mscheduling yast2_ftp tests/console/yast2_ftp.pm[0m
+[2026-10-15T08:44:47.990697Z] [debug] [pid:1927959] [37mscheduling yast2_lan tests/console/yast2_lan.pm[0m
+[2026-10-15T08:44:47.991851Z] [debug] [pid:1927959] [37mscheduling yast2_lan_device_settings tests/console/yast2_lan_device_settings.pm[0m
+[2026-10-15T08:44:47.993713Z] [debug] [pid:1927959] [37mscheduling dhcp_no tests/console/yast2_lan_hostname/dhcp_no.pm[0m
+[2026-10-15T08:44:47.994363Z] [debug] [pid:1927959] [37mscheduling dhcp_yes tests/console/yast2_lan_hostname/dhcp_yes.pm[0m
+[2026-10-15T08:44:47.995035Z] [debug] [pid:1927959] [37mscheduling dhcp_yes_eth tests/console/yast2_lan_hostname/dhcp_yes_eth.pm[0m
+[2026-10-15T08:44:47.997488Z] [debug] [pid:1927959] [37mscheduling yast2_nfs_client tests/console/yast2_nfs_client.pm[0m
+[2026-10-15T08:44:47.999090Z] [debug] [pid:1927959] [37mscheduling yast2_snapper_ncurses tests/console/yast2_snapper_ncurses.pm[0m
+[2026-10-15T08:44:54.079281Z] [debug] [pid:1928068] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:45:24.879837Z] [debug] [pid:1928068] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:45:26.520362Z] [debug] [pid:1928068] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:46:10.040529Z] [debug] [pid:1928068] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:47:05.140324Z] [debug] [pid:1928068] [1;34m||| starting setup_libyui_running_system tests/console/setup_libyui_running_system.pm[0m
+[2026-10-15T08:47:08.104258Z] [debug] [pid:1928068] [1;34m||| starting yast2_ntpclient tests/console/yast2_ntpclient.pm[0m
+[2026-10-15T08:48:26.258098Z] [debug] [pid:1928068] [1;34m||| starting yast2_tftp tests/console/yast2_tftp.pm[0m
+[2026-10-15T08:49:34.428614Z] [debug] [pid:1928068] [1;34m||| starting yast2_proxy tests/console/yast2_proxy.pm[0m
+[2026-10-15T09:00:01.844332Z] [debug] [pid:1928068] [1;34m||| starting yast2_vnc tests/console/yast2_vnc.pm[0m
+[2026-10-15T09:01:01.750806Z] [debug] [pid:1928068] [1;34m||| starting yast2_ftp tests/console/yast2_ftp.pm[0m
+[2026-10-15T09:11:26.775048Z] [debug] [pid:1928068] [1;34m||| starting yast2_lan tests/console/yast2_lan.pm[0m
+[2026-10-15T09:12:20.995445Z] [debug] [pid:1928068] [1;34m||| starting yast2_lan_device_settings tests/console/yast2_lan_device_settings.pm[0m
+[2026-10-15T09:13:07.395278Z] [debug] [pid:1928068] [1;34m||| starting dhcp_no tests/console/yast2_lan_hostname/dhcp_no.pm[0m
+[2026-10-15T09:13:29.724314Z] [debug] [pid:1928068] [1;34m||| starting dhcp_yes tests/console/yast2_lan_hostname/dhcp_yes.pm[0m
+[2026-10-15T09:13:59.072792Z] [debug] [pid:1928068] [1;34m||| starting dhcp_yes_eth tests/console/yast2_lan_hostname/dhcp_yes_eth.pm[0m
+[2026-10-15T09:14:02.276698Z] [debug] [pid:1928068] [1;34m||| starting yast2_nfs_client tests/console/yast2_nfs_client.pm[0m
+[2026-10-15T09:15:17.254602Z] [debug] [pid:1928068] [1;34m||| starting yast2_snapper_ncurses tests/console/yast2_snapper_ncurses.pm[0m

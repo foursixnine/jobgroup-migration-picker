@@ -1,0 +1,8 @@
+[2026-10-15T07:51:32.949552Z] [debug] [pid:1800864] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:51:32.950827Z] [debug] [pid:1800864] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:51:32.952746Z] [debug] [pid:1800864] [37mscheduling firewalld_policy_objects tests/network/firewalld_policy_objects.pm[0m
+[2026-10-15T07:51:32.953566Z] [debug] [pid:1800864] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m
+[2026-10-15T07:51:38.834676Z] [debug] [pid:1802499] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:51:38.838446Z] [debug] [pid:1802499] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:51:56.965684Z] [debug] [pid:1802499] [1;34m||| starting firewalld_policy_objects tests/network/firewalld_policy_objects.pm[0m
+[2026-10-15T07:54:44.855465Z] [debug] [pid:1802499] [1;34m||| starting shutdown tests/shutdown/shutdown.pm[0m

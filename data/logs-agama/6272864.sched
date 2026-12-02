@@ -1,0 +1,9 @@
+[2026-10-15T08:17:07.162161Z] [debug] [pid:3254417] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:17:07.163374Z] [debug] [pid:3254417] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:07.165398Z] [debug] [pid:3254417] [37mscheduling polkit_rules tests/security/oqa_agnostic/polkit_rules.pm[0m
+[2026-10-15T08:17:07.167329Z] [debug] [pid:3254417] [37mscheduling libserf tests/security/libserf/libserf.pm[0m
+[2026-10-15T08:17:07.168351Z] [debug] [pid:3254417] [37mscheduling ecryptfs tests/security/ecryptfs/ecryptfs.pm[0m
+[2026-10-15T08:17:07.169051Z] [debug] [pid:3254417] [37mscheduling version_check tests/security/smartcard/version_check.pm[0m
+[2026-10-15T08:17:07.170303Z] [debug] [pid:3254417] [37mscheduling usbguard tests/security/usbguard/usbguard.pm[0m
+[2026-10-15T08:17:07.171075Z] [debug] [pid:3254417] [37mscheduling CONFIG_FORTIFY_SOURCE tests/security/check_kernel_config/CONFIG_FORTIFY_SOURCE.pm[0m
+[2026-10-15T08:17:07.171830Z] [debug] [pid:3254417] [37mscheduling dm_crypt tests/security/check_kernel_config/dm_crypt.pm[0m

@@ -1,0 +1,14 @@
+[2026-10-15T08:28:43.162059Z] [debug] [pid:3272195] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:28:43.163229Z] [debug] [pid:3272195] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:28:43.164510Z] [debug] [pid:3272195] [37mscheduling info tests/qemu/info.pm[0m
+[2026-10-15T08:28:43.165624Z] [debug] [pid:3272195] [37mscheduling qemu tests/qemu/qemu.pm[0m
+[2026-10-15T08:28:43.166550Z] [debug] [pid:3272195] [37mscheduling kvm tests/qemu/kvm.pm[0m
+[2026-10-15T08:28:43.167332Z] [debug] [pid:3272195] [37mscheduling user tests/qemu/user.pm[0m
+[2026-10-15T08:28:43.168599Z] [debug] [pid:3272195] [37mscheduling zypper_log_packages tests/console/zypper_log_packages.pm[0m
+[2026-10-15T08:28:49.017242Z] [debug] [pid:3272297] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:28:49.076144Z] [debug] [pid:3272297] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:29:07.244584Z] [debug] [pid:3272297] [1;34m||| starting info tests/qemu/info.pm[0m
+[2026-10-15T08:29:08.006127Z] [debug] [pid:3272297] [1;34m||| starting qemu tests/qemu/qemu.pm[0m
+[2026-10-15T08:30:47.558393Z] [debug] [pid:3272297] [1;34m||| starting kvm tests/qemu/kvm.pm[0m
+[2026-10-15T08:31:17.047151Z] [debug] [pid:3272297] [1;34m||| starting user tests/qemu/user.pm[0m
+[2026-10-15T08:31:46.004481Z] [debug] [pid:3272297] [1;34m||| starting zypper_log_packages tests/console/zypper_log_packages.pm[0m

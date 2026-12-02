@@ -1,0 +1,34 @@
+[2026-10-15T08:30:45.437497Z] [debug] [pid:3276045] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:30:45.438690Z] [debug] [pid:3276045] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:30:45.440014Z] [debug] [pid:3276045] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:30:45.440807Z] [debug] [pid:3276045] [37mscheduling curl_https tests/console/curl_https.pm[0m
+[2026-10-15T08:30:45.441959Z] [debug] [pid:3276045] [37mscheduling http_srv tests/console/http_srv.pm[0m
+[2026-10-15T08:30:45.442686Z] [debug] [pid:3276045] [37mscheduling dns_srv tests/console/dns_srv.pm[0m
+[2026-10-15T08:30:45.443832Z] [debug] [pid:3276045] [37mscheduling apache tests/console/apache.pm[0m
+[2026-10-15T08:30:45.445587Z] [debug] [pid:3276045] [37mscheduling apache_ssl tests/console/apache_ssl.pm[0m
+[2026-10-15T08:30:45.446266Z] [debug] [pid:3276045] [37mscheduling postgresql_server tests/console/postgresql_server.pm[0m
+[2026-10-15T08:30:45.447300Z] [debug] [pid:3276045] [37mscheduling mariadb_srv tests/console/mariadb_srv.pm[0m
+[2026-10-15T08:30:45.447972Z] [debug] [pid:3276045] [37mscheduling sqlite3 tests/console/sqlite3.pm[0m
+[2026-10-15T08:30:45.448689Z] [debug] [pid:3276045] [37mscheduling flask tests/console/flask.pm[0m
+[2026-10-15T08:30:45.449429Z] [debug] [pid:3276045] [37mscheduling django tests/console/django.pm[0m
+[2026-10-15T08:30:45.450019Z] [debug] [pid:3276045] [37mscheduling rails tests/console/rails.pm[0m
+[2026-10-15T08:30:45.451308Z] [debug] [pid:3276045] [37mscheduling nginx tests/console/nginx.pm[0m
+[2026-10-15T08:30:45.452372Z] [debug] [pid:3276045] [37mscheduling nginx_php_fpm tests/console/nginx_php_fpm.pm[0m
+[2026-10-15T08:30:45.453279Z] [debug] [pid:3276045] [37mscheduling zypper_log_packages tests/console/zypper_log_packages.pm[0m
+[2026-10-15T08:30:51.281801Z] [debug] [pid:3276279] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:30:51.355435Z] [debug] [pid:3276279] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:31:12.773353Z] [debug] [pid:3276279] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:31:58.233926Z] [debug] [pid:3276279] [1;34m||| starting curl_https tests/console/curl_https.pm[0m
+[2026-10-15T08:32:14.253814Z] [debug] [pid:3276279] [1;34m||| starting http_srv tests/console/http_srv.pm[0m
+[2026-10-15T08:32:23.472368Z] [debug] [pid:3276279] [1;34m||| starting dns_srv tests/console/dns_srv.pm[0m
+[2026-10-15T08:32:28.693857Z] [debug] [pid:3276279] [1;34m||| starting apache tests/console/apache.pm[0m
+[2026-10-15T08:32:37.785184Z] [debug] [pid:3276279] [1;34m||| starting apache_ssl tests/console/apache_ssl.pm[0m
+[2026-10-15T08:32:48.780481Z] [debug] [pid:3276279] [1;34m||| starting postgresql_server tests/console/postgresql_server.pm[0m
+[2026-10-15T08:33:01.048096Z] [debug] [pid:3276279] [1;34m||| starting mariadb_srv tests/console/mariadb_srv.pm[0m
+[2026-10-15T08:33:17.889125Z] [debug] [pid:3276279] [1;34m||| starting sqlite3 tests/console/sqlite3.pm[0m
+[2026-10-15T08:33:21.757519Z] [debug] [pid:3276279] [1;34m||| starting flask tests/console/flask.pm[0m
+[2026-10-15T08:33:48.734441Z] [debug] [pid:3276279] [1;34m||| starting django tests/console/django.pm[0m
+[2026-10-15T08:34:08.858877Z] [debug] [pid:3276279] [1;34m||| starting rails tests/console/rails.pm[0m
+[2026-10-15T08:37:56.690295Z] [debug] [pid:3276279] [1;34m||| starting nginx tests/console/nginx.pm[0m
+[2026-10-15T08:38:13.514565Z] [debug] [pid:3276279] [1;34m||| starting nginx_php_fpm tests/console/nginx_php_fpm.pm[0m
+[2026-10-15T08:38:30.458562Z] [debug] [pid:3276279] [1;34m||| starting zypper_log_packages tests/console/zypper_log_packages.pm[0m

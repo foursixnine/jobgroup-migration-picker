@@ -1,0 +1,20 @@
+[2026-10-15T08:08:18.741332Z] [debug] [pid:1843790] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:08:18.748436Z] [debug] [pid:1843790] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:08:18.749229Z] [debug] [pid:1843790] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:08:18.750085Z] [debug] [pid:1843790] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:08:18.751170Z] [debug] [pid:1843790] [37mscheduling chrome tests/x11/chrome.pm[0m
+[2026-10-15T08:08:18.752320Z] [debug] [pid:1843790] [37mscheduling multi_users_dm tests/x11/multi_users_dm.pm[0m
+[2026-10-15T08:08:18.752985Z] [debug] [pid:1843790] [37mscheduling wine tests/x11/wine.pm[0m
+[2026-10-15T08:08:18.753707Z] [debug] [pid:1843790] [37mscheduling gnucash tests/x11/gnucash.pm[0m
+[2026-10-15T08:08:18.779296Z] [debug] [pid:1843790] [37mscheduling doom tests/x11/doom.py[0m
+[2026-10-15T08:08:18.780321Z] [debug] [pid:1843790] [37mscheduling libqt5_qtbase tests/x11/libqt5_qtbase.pm[0m
+[2026-10-15T08:08:24.607448Z] [debug] [pid:1844217] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:09:04.304320Z] [debug] [pid:1844217] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:09:06.050956Z] [debug] [pid:1844217] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T08:09:49.343249Z] [debug] [pid:1844217] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:10:46.357105Z] [debug] [pid:1844217] [1;34m||| starting chrome tests/x11/chrome.pm[0m
+[2026-10-15T08:13:47.172890Z] [debug] [pid:1844217] [1;34m||| starting multi_users_dm tests/x11/multi_users_dm.pm[0m
+[2026-10-15T08:17:32.421430Z] [debug] [pid:1844217] [1;34m||| starting wine tests/x11/wine.pm[0m
+[2026-10-15T08:21:04.159212Z] [debug] [pid:1844217] [1;34m||| starting gnucash tests/x11/gnucash.pm[0m
+[2026-10-15T08:23:20.726441Z] [debug] [pid:1844217] [1;34m||| starting doom tests/x11/doom.py[0m
+[2026-10-15T08:24:58.181621Z] [debug] [pid:1844217] [1;34m||| starting libqt5_qtbase tests/x11/libqt5_qtbase.pm[0m

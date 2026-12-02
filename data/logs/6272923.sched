@@ -1,0 +1,22 @@
+[2026-10-15T08:09:19.445235Z] [debug] [pid:3890286] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:09:19.451900Z] [debug] [pid:3890286] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:09:19.452981Z] [debug] [pid:3890286] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:09:19.454024Z] [debug] [pid:3890286] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T08:09:19.455091Z] [debug] [pid:3890286] [37mscheduling install_otherDE_pattern tests/console/install_otherDE_pattern.pm[0m
+[2026-10-15T08:09:19.456238Z] [debug] [pid:3890286] [37mscheduling consoletest_finish tests/console/consoletest_finish.pm[0m
+[2026-10-15T08:09:19.457038Z] [debug] [pid:3890286] [37mscheduling mate_reconfigure_openqa tests/x11/mate_reconfigure_openqa.pm[0m
+[2026-10-15T08:09:19.457741Z] [debug] [pid:3890286] [37mscheduling reboot_icewm tests/x11/reboot_icewm.pm[0m
+[2026-10-15T08:09:19.458710Z] [debug] [pid:3890286] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T08:09:19.459301Z] [debug] [pid:3890286] [37mscheduling mate_terminal tests/x11/mate_terminal.pm[0m
+[2026-10-15T08:09:19.460152Z] [debug] [pid:3890286] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m
+[2026-10-15T08:09:23.047387Z] [debug] [pid:3890349] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:10:40.734001Z] [debug] [pid:3890349] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:10:41.958203Z] [debug] [pid:3890349] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:11:37.035926Z] [debug] [pid:3890349] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T08:11:37.190172Z] [debug] [pid:3890349] [1;34m||| starting install_otherDE_pattern tests/console/install_otherDE_pattern.pm[0m
+[2026-10-15T08:14:44.289855Z] [debug] [pid:3890349] [1;34m||| starting consoletest_finish tests/console/consoletest_finish.pm[0m
+[2026-10-15T08:16:05.126249Z] [debug] [pid:3890349] [1;34m||| starting mate_reconfigure_openqa tests/x11/mate_reconfigure_openqa.pm[0m
+[2026-10-15T08:16:05.180657Z] [debug] [pid:3890349] [1;34m||| starting reboot_icewm tests/x11/reboot_icewm.pm[0m
+[2026-10-15T08:17:19.230872Z] [debug] [pid:3890349] [1;34m||| starting opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T08:17:26.456645Z] [debug] [pid:3890349] [1;34m||| starting mate_terminal tests/x11/mate_terminal.pm[0m
+[2026-10-15T08:17:45.487569Z] [debug] [pid:3890349] [1;34m||| starting shutdown tests/shutdown/shutdown.pm[0m

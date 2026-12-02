@@ -1,0 +1,4 @@
+[2026-10-15T08:12:49.710385Z] [debug] [pid:3236486] [37mscheduling boot_linuxrc tests/boot/boot_linuxrc.pm[0m
+[2026-10-15T08:12:49.711180Z] [debug] [pid:3236486] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T08:12:55.805062Z] [debug] [pid:3236570] [1;34m||| starting boot_linuxrc tests/boot/boot_linuxrc.pm[0m
+[2026-10-15T08:14:38.902566Z] [debug] [pid:3236570] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m

@@ -1,0 +1,8 @@
+[2026-10-15T08:30:33.115171Z] [debug] [pid:3275221] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:30:33.115807Z] [debug] [pid:3275221] [37mscheduling gnuhealth_install tests/gnuhealth/gnuhealth_install.pm[0m
+[2026-10-15T08:30:33.116583Z] [debug] [pid:3275221] [37mscheduling gnuhealth_setup tests/gnuhealth/gnuhealth_setup.pm[0m
+[2026-10-15T08:30:33.117196Z] [debug] [pid:3275221] [37mscheduling gnuhealth_client_install tests/gnuhealth/gnuhealth_client_install.pm[0m
+[2026-10-15T08:30:33.117861Z] [debug] [pid:3275221] [37mscheduling gnuhealth_client_preconfigure tests/gnuhealth/gnuhealth_client_preconfigure.pm[0m
+[2026-10-15T08:30:33.118593Z] [debug] [pid:3275221] [37mscheduling gnuhealth_client_first_time tests/gnuhealth/gnuhealth_client_first_time.pm[0m
+[2026-10-15T08:30:33.119176Z] [debug] [pid:3275221] [37mscheduling mygnuhealth tests/gnuhealth/mygnuhealth.pm[0m
+[2026-10-15T08:30:33.120755Z] [debug] [pid:3275221] [37mscheduling zypper_log_packages tests/console/zypper_log_packages.pm[0m

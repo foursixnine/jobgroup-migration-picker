@@ -1,0 +1,38 @@
+[2026-10-15T07:32:08.346937Z] [debug] [pid:3161978] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:32:08.349016Z] [debug] [pid:3161978] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:32:08.350970Z] [debug] [pid:3161978] [37mscheduling nested_vm tests/console/nested_vm.pm[0m
+[2026-10-15T07:32:08.359813Z] [debug] [pid:3161978] [37mscheduling bootloader tests/installation/bootloader.pm[0m
+[2026-10-15T07:32:08.364321Z] [debug] [pid:3161978] [37mscheduling welcome tests/installation/welcome.pm[0m
+[2026-10-15T07:32:08.365492Z] [debug] [pid:3161978] [37mscheduling upgrade_select tests/installation/upgrade_select.pm[0m
+[2026-10-15T07:32:08.366647Z] [debug] [pid:3161978] [37mscheduling online_repos tests/installation/online_repos.pm[0m
+[2026-10-15T07:32:08.367495Z] [debug] [pid:3161978] [37mscheduling resolve_dependency_issues tests/installation/resolve_dependency_issues.pm[0m
+[2026-10-15T07:32:08.369299Z] [debug] [pid:3161978] [37mscheduling installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:32:08.370552Z] [debug] [pid:3161978] [37mscheduling disable_grub_timeout tests/installation/disable_grub_timeout.pm[0m
+[2026-10-15T07:32:08.371934Z] [debug] [pid:3161978] [37mscheduling start_install tests/installation/start_install.pm[0m
+[2026-10-15T07:32:08.374053Z] [debug] [pid:3161978] [37mscheduling await_install tests/installation/await_install.pm[0m
+[2026-10-15T07:32:08.375470Z] [debug] [pid:3161978] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:32:08.376784Z] [debug] [pid:3161978] [37mscheduling reboot_after_installation tests/installation/reboot_after_installation.pm[0m
+[2026-10-15T07:32:08.378391Z] [debug] [pid:3161978] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:32:08.379303Z] [debug] [pid:3161978] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:32:08.380386Z] [debug] [pid:3161978] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:32:08.387539Z] [debug] [pid:3161978] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:32:08.387753Z] [debug] [pid:3161978] [37mscheduling nested_vm#1 tests/console/nested_vm.pm[0m
+[2026-10-15T07:32:11.867963Z] [debug] [pid:3166303] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:32:42.431352Z] [debug] [pid:3166303] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:33:25.673421Z] [debug] [pid:3166303] [1;34m||| starting nested_vm tests/console/nested_vm.pm[0m
+[2026-10-15T07:36:11.112642Z] [debug] [pid:3166303] [1;34m||| starting bootloader tests/installation/bootloader.pm[0m
+[2026-10-15T07:38:25.049952Z] [debug] [pid:3166303] [1;34m||| starting welcome tests/installation/welcome.pm[0m
+[2026-10-15T07:39:40.803758Z] [debug] [pid:3166303] [1;34m||| starting upgrade_select tests/installation/upgrade_select.pm[0m
+[2026-10-15T07:40:01.354501Z] [debug] [pid:3166303] [1;34m||| starting online_repos tests/installation/online_repos.pm[0m
+[2026-10-15T07:40:05.565748Z] [debug] [pid:3166303] [1;34m||| starting resolve_dependency_issues tests/installation/resolve_dependency_issues.pm[0m
+[2026-10-15T07:40:14.980368Z] [debug] [pid:3166303] [1;34m||| starting installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:40:15.973147Z] [debug] [pid:3166303] [1;34m||| starting disable_grub_timeout tests/installation/disable_grub_timeout.pm[0m
+[2026-10-15T07:41:09.015527Z] [debug] [pid:3166303] [1;34m||| starting start_install tests/installation/start_install.pm[0m
+[2026-10-15T07:41:22.717571Z] [debug] [pid:3166303] [1;34m||| starting await_install tests/installation/await_install.pm[0m
+[2026-10-15T07:53:14.522624Z] [debug] [pid:3166303] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:54:18.550525Z] [debug] [pid:3166303] [1;34m||| starting reboot_after_installation tests/installation/reboot_after_installation.pm[0m
+[2026-10-15T07:54:20.159258Z] [debug] [pid:3166303] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:54:32.207622Z] [debug] [pid:3166303] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:55:18.882397Z] [debug] [pid:3166303] [1;34m||| starting opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:55:24.979175Z] [debug] [pid:3166303] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:55:35.249457Z] [debug] [pid:3166303] [1;34m||| starting nested_vm#1 tests/console/nested_vm.pm[0m

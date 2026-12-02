@@ -1,0 +1,18 @@
+[2026-10-15T07:31:23.143235Z] [debug] [pid:1769581] [37mscheduling prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:31:23.162341Z] [debug] [pid:1769581] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:31:23.165953Z] [debug] [pid:1769581] [37mscheduling installation tests/autoyast/installation.pm[0m
+[2026-10-15T07:31:23.166786Z] [debug] [pid:1769581] [37mscheduling console tests/autoyast/console.pm[0m
+[2026-10-15T07:31:23.167481Z] [debug] [pid:1769581] [37mscheduling login tests/autoyast/login.pm[0m
+[2026-10-15T07:31:23.168252Z] [debug] [pid:1769581] [37mscheduling verify_btrfs_quota tests/autoyast/verify_btrfs_quota.pm[0m
+[2026-10-15T07:31:23.169007Z] [debug] [pid:1769581] [37mscheduling repos tests/autoyast/repos.pm[0m
+[2026-10-15T07:31:23.169703Z] [debug] [pid:1769581] [37mscheduling clone tests/autoyast/clone.pm[0m
+[2026-10-15T07:31:23.170486Z] [debug] [pid:1769581] [37mscheduling verify_cloned_profile tests/autoyast/verify_cloned_profile.pm[0m
+[2026-10-15T07:31:28.819893Z] [debug] [pid:1769994] [1;34m||| starting prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:31:28.894338Z] [debug] [pid:1769994] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:34:42.494737Z] [debug] [pid:1769994] [1;34m||| starting installation tests/autoyast/installation.pm[0m
+[2026-10-15T07:39:24.833883Z] [debug] [pid:1769994] [1;34m||| starting console tests/autoyast/console.pm[0m
+[2026-10-15T07:39:59.965279Z] [debug] [pid:1769994] [1;34m||| starting login tests/autoyast/login.pm[0m
+[2026-10-15T07:40:03.654350Z] [debug] [pid:1769994] [1;34m||| starting verify_btrfs_quota tests/autoyast/verify_btrfs_quota.pm[0m
+[2026-10-15T07:40:18.554720Z] [debug] [pid:1769994] [1;34m||| starting repos tests/autoyast/repos.pm[0m
+[2026-10-15T07:40:41.701471Z] [debug] [pid:1769994] [1;34m||| starting clone tests/autoyast/clone.pm[0m
+[2026-10-15T07:41:49.681664Z] [debug] [pid:1769994] [1;34m||| starting verify_cloned_profile tests/autoyast/verify_cloned_profile.pm[0m

@@ -1,0 +1,10 @@
+[2026-10-15T08:21:22.985477Z] [debug] [pid:3869415] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:21:22.986686Z] [debug] [pid:3869415] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:21:22.988069Z] [debug] [pid:3869415] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:21:22.989212Z] [debug] [pid:3869415] [37mscheduling swtpm_env_setup tests/security/swtpm/swtpm_env_setup.pm[0m
+[2026-10-15T08:21:22.991244Z] [debug] [pid:3869415] [37mscheduling swtpm_verify tests/security/swtpm/swtpm_verify.pm[0m
+[2026-10-15T08:21:28.832241Z] [debug] [pid:3869523] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:21:28.891202Z] [debug] [pid:3869523] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:21:48.425297Z] [debug] [pid:3869523] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:22:44.313854Z] [debug] [pid:3869523] [1;34m||| starting swtpm_env_setup tests/security/swtpm/swtpm_env_setup.pm[0m
+[2026-10-15T08:24:23.823987Z] [debug] [pid:3869523] [1;34m||| starting swtpm_verify tests/security/swtpm/swtpm_verify.pm[0m

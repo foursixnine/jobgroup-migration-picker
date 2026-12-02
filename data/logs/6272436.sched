@@ -1,0 +1,36 @@
+[2026-10-15T08:09:57.748362Z] [debug] [pid:1847896] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:09:57.749896Z] [debug] [pid:1847896] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:09:57.750759Z] [debug] [pid:1847896] [37mscheduling zypper_up tests/update/zypper_up.pm[0m
+[2026-10-15T08:09:57.752010Z] [debug] [pid:1847896] [37mscheduling ncurses tests/console/ncurses.pm[0m
+[2026-10-15T08:09:57.752669Z] [debug] [pid:1847896] [37mscheduling vim tests/console/vim.pm[0m
+[2026-10-15T08:09:57.753290Z] [debug] [pid:1847896] [37mscheduling iotop tests/console/iotop.pm[0m
+[2026-10-15T08:09:57.754268Z] [debug] [pid:1847896] [37mscheduling gd tests/console/gd.pm[0m
+[2026-10-15T08:09:57.755155Z] [debug] [pid:1847896] [37mscheduling journalctlLevels tests/console/journalctlLevels.pm[0m
+[2026-10-15T08:09:57.756016Z] [debug] [pid:1847896] [37mscheduling perf tests/console/perf.pm[0m
+[2026-10-15T08:09:57.756706Z] [debug] [pid:1847896] [37mscheduling ndctl tests/console/ndctl.pm[0m
+[2026-10-15T08:09:57.757391Z] [debug] [pid:1847896] [37mscheduling libaom tests/console/libaom.pm[0m
+[2026-10-15T08:09:57.758103Z] [debug] [pid:1847896] [37mscheduling supportutils tests/console/supportutils.pm[0m
+[2026-10-15T08:09:57.759056Z] [debug] [pid:1847896] [37mscheduling rabbitmq tests/console/rabbitmq.pm[0m
+[2026-10-15T08:09:57.760478Z] [debug] [pid:1847896] [37mscheduling redis tests/console/redis.pm[0m
+[2026-10-15T08:09:57.761410Z] [debug] [pid:1847896] [37mscheduling ghostscript tests/x11/ghostscript.pm[0m
+[2026-10-15T08:09:57.762490Z] [debug] [pid:1847896] [37mscheduling dpdk tests/console/dpdk.pm[0m
+[2026-10-15T08:09:57.763334Z] [debug] [pid:1847896] [37mscheduling cpio tests/console/cpio.pm[0m
+[2026-10-15T08:09:57.764255Z] [debug] [pid:1847896] [37mscheduling zypper_log_packages tests/console/zypper_log_packages.pm[0m
+[2026-10-15T08:10:03.731784Z] [debug] [pid:1848253] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:10:03.796616Z] [debug] [pid:1848253] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:10:39.922981Z] [debug] [pid:1848253] [1;34m||| starting zypper_up tests/update/zypper_up.pm[0m
+[2026-10-15T08:10:45.998190Z] [debug] [pid:1848253] [1;34m||| starting ncurses tests/console/ncurses.pm[0m
+[2026-10-15T08:11:52.355600Z] [debug] [pid:1848253] [1;34m||| starting vim tests/console/vim.pm[0m
+[2026-10-15T08:12:12.924183Z] [debug] [pid:1848253] [1;34m||| starting iotop tests/console/iotop.pm[0m
+[2026-10-15T08:12:23.747297Z] [debug] [pid:1848253] [1;34m||| starting gd tests/console/gd.pm[0m
+[2026-10-15T08:12:27.049715Z] [debug] [pid:1848253] [1;34m||| starting journalctlLevels tests/console/journalctlLevels.pm[0m
+[2026-10-15T08:12:34.256786Z] [debug] [pid:1848253] [1;34m||| starting perf tests/console/perf.pm[0m
+[2026-10-15T08:13:27.389055Z] [debug] [pid:1848253] [1;34m||| starting ndctl tests/console/ndctl.pm[0m
+[2026-10-15T08:13:27.412131Z] [debug] [pid:1848253] [1;34m||| starting libaom tests/console/libaom.pm[0m
+[2026-10-15T08:30:21.443451Z] [debug] [pid:1848253] [1;34m||| starting supportutils tests/console/supportutils.pm[0m
+[2026-10-15T08:31:45.066886Z] [debug] [pid:1848253] [1;34m||| starting rabbitmq tests/console/rabbitmq.pm[0m
+[2026-10-15T08:32:44.977813Z] [debug] [pid:1848253] [1;34m||| starting redis tests/console/redis.pm[0m
+[2026-10-15T08:32:57.260287Z] [debug] [pid:1848253] [1;34m||| starting ghostscript tests/x11/ghostscript.pm[0m
+[2026-10-15T08:34:18.176750Z] [debug] [pid:1848253] [1;34m||| starting dpdk tests/console/dpdk.pm[0m
+[2026-10-15T08:35:11.700747Z] [debug] [pid:1848253] [1;34m||| starting cpio tests/console/cpio.pm[0m
+[2026-10-15T08:35:12.096330Z] [debug] [pid:1848253] [1;34m||| starting zypper_log_packages tests/console/zypper_log_packages.pm[0m

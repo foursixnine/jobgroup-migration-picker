@@ -1,0 +1,20 @@
+[2026-10-15T08:07:31.383770Z] [debug] [pid:2613375] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:07:31.384384Z] [debug] [pid:2613375] [37mscheduling window_system tests/x11/window_system.pm[0m
+[2026-10-15T08:07:31.385637Z] [debug] [pid:2613375] [37mscheduling gnome_default_applications tests/x11/gnomecase/gnome_default_applications.pm[0m
+[2026-10-15T08:07:31.386758Z] [debug] [pid:2613375] [37mscheduling application_starts_on_login tests/x11/gnomecase/application_starts_on_login.pm[0m
+[2026-10-15T08:07:31.387326Z] [debug] [pid:2613375] [37mscheduling nautilus_cut_file tests/x11/gnomecase/nautilus_cut_file.pm[0m
+[2026-10-15T08:07:31.387919Z] [debug] [pid:2613375] [37mscheduling nautilus_permission tests/x11/gnomecase/nautilus_permission.pm[0m
+[2026-10-15T08:07:31.388504Z] [debug] [pid:2613375] [37mscheduling nautilus_open_ftp tests/x11/gnomecase/nautilus_open_ftp.pm[0m
+[2026-10-15T08:07:31.389098Z] [debug] [pid:2613375] [37mscheduling login_test tests/x11/gnomecase/login_test.pm[0m
+[2026-10-15T08:07:31.389797Z] [debug] [pid:2613375] [37mscheduling gnome_window_switcher tests/x11/gnomecase/gnome_window_switcher.pm[0m
+[2026-10-15T08:07:31.392213Z] [debug] [pid:2613375] [37mscheduling change_password tests/x11/gnomecase/change_password.pm[0m
+[2026-10-15T08:07:34.859356Z] [debug] [pid:2613648] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:08:08.960017Z] [debug] [pid:2613648] [1;34m||| starting window_system tests/x11/window_system.pm[0m
+[2026-10-15T08:08:19.792992Z] [debug] [pid:2613648] [1;34m||| starting gnome_default_applications tests/x11/gnomecase/gnome_default_applications.pm[0m
+[2026-10-15T08:09:16.204485Z] [debug] [pid:2613648] [1;34m||| starting application_starts_on_login tests/x11/gnomecase/application_starts_on_login.pm[0m
+[2026-10-15T08:13:10.001869Z] [debug] [pid:2613648] [1;34m||| starting nautilus_cut_file tests/x11/gnomecase/nautilus_cut_file.pm[0m
+[2026-10-15T08:13:50.587001Z] [debug] [pid:2613648] [1;34m||| starting nautilus_permission tests/x11/gnomecase/nautilus_permission.pm[0m
+[2026-10-15T08:14:52.958016Z] [debug] [pid:2613648] [1;34m||| starting nautilus_open_ftp tests/x11/gnomecase/nautilus_open_ftp.pm[0m
+[2026-10-15T08:15:16.530985Z] [debug] [pid:2613648] [1;34m||| starting login_test tests/x11/gnomecase/login_test.pm[0m
+[2026-10-15T08:17:55.566103Z] [debug] [pid:2613648] [1;34m||| starting gnome_window_switcher tests/x11/gnomecase/gnome_window_switcher.pm[0m
+[2026-10-15T08:20:08.491338Z] [debug] [pid:2613648] [1;34m||| starting change_password tests/x11/gnomecase/change_password.pm[0m

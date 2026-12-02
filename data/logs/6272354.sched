@@ -1,0 +1,26 @@
+[2026-10-15T07:34:46.163918Z] [debug] [pid:3173260] [37mscheduling prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:34:46.182454Z] [debug] [pid:3173260] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:34:46.185831Z] [debug] [pid:3173260] [37mscheduling installation tests/autoyast/installation.pm[0m
+[2026-10-15T07:34:46.186939Z] [debug] [pid:3173260] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:34:46.193402Z] [debug] [pid:3173260] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:34:46.194224Z] [debug] [pid:3173260] [37mscheduling zypper_clear_repos tests/update/zypper_clear_repos.pm[0m
+[2026-10-15T07:34:46.195033Z] [debug] [pid:3173260] [37mscheduling zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:34:46.195643Z] [debug] [pid:3173260] [37mscheduling zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:34:46.196406Z] [debug] [pid:3173260] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T07:34:46.197225Z] [debug] [pid:3173260] [37mscheduling force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:34:46.197955Z] [debug] [pid:3173260] [37mscheduling grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T07:34:46.199076Z] [debug] [pid:3173260] [37mscheduling cleanup_before_shutdown tests/shutdown/cleanup_before_shutdown.pm[0m
+[2026-10-15T07:34:46.199853Z] [debug] [pid:3173260] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m
+[2026-10-15T07:34:49.843990Z] [debug] [pid:3173937] [1;34m||| starting prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:34:49.904978Z] [debug] [pid:3173937] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:38:28.170372Z] [debug] [pid:3173937] [1;34m||| starting installation tests/autoyast/installation.pm[0m
+[2026-10-15T07:44:04.332193Z] [debug] [pid:3173937] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:44:08.864207Z] [debug] [pid:3173937] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:44:13.594494Z] [debug] [pid:3173937] [1;34m||| starting zypper_clear_repos tests/update/zypper_clear_repos.pm[0m
+[2026-10-15T07:44:14.010949Z] [debug] [pid:3173937] [1;34m||| starting zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:44:14.418738Z] [debug] [pid:3173937] [1;34m||| starting zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:44:20.765826Z] [debug] [pid:3173937] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T07:44:20.949229Z] [debug] [pid:3173937] [1;34m||| starting force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:47:19.913509Z] [debug] [pid:3173937] [1;34m||| starting grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T07:47:21.882135Z] [debug] [pid:3173937] [1;34m||| starting cleanup_before_shutdown tests/shutdown/cleanup_before_shutdown.pm[0m
+[2026-10-15T07:48:30.674965Z] [debug] [pid:3173937] [1;34m||| starting shutdown tests/shutdown/shutdown.pm[0m

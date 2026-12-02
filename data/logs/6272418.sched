@@ -1,0 +1,10 @@
+[2026-10-15T08:09:57.795865Z] [debug] [pid:1847895] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:09:57.796673Z] [debug] [pid:1847895] [37mscheduling window_system tests/x11/window_system.pm[0m
+[2026-10-15T08:09:57.797962Z] [debug] [pid:1847895] [37mscheduling prep_pidgin tests/x11/pidgin/prep_pidgin.pm[0m
+[2026-10-15T08:09:57.799033Z] [debug] [pid:1847895] [37mscheduling pidgin_IRC tests/x11/pidgin/pidgin_IRC.pm[0m
+[2026-10-15T08:09:57.799858Z] [debug] [pid:1847895] [37mscheduling clean_pidgin tests/x11/pidgin/clean_pidgin.pm[0m
+[2026-10-15T08:10:03.758019Z] [debug] [pid:1848451] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:10:41.884229Z] [debug] [pid:1848451] [1;34m||| starting window_system tests/x11/window_system.pm[0m
+[2026-10-15T08:10:52.971892Z] [debug] [pid:1848451] [1;34m||| starting prep_pidgin tests/x11/pidgin/prep_pidgin.pm[0m
+[2026-10-15T08:13:29.916315Z] [debug] [pid:1848451] [1;34m||| starting pidgin_IRC tests/x11/pidgin/pidgin_IRC.pm[0m
+[2026-10-15T08:15:40.098038Z] [debug] [pid:1848451] [1;34m||| starting clean_pidgin tests/x11/pidgin/clean_pidgin.pm[0m

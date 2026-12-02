@@ -1,0 +1,4 @@
+[2026-10-15T07:30:56.947072Z] [debug] [pid:2558563] [37mscheduling rescuesystem tests/installation/rescuesystem.pm[0m
+[2026-10-15T07:30:56.947671Z] [debug] [pid:2558563] [37mscheduling rescuesystem_validate_131 tests/installation/rescuesystem_validate_131.pm[0m
+[2026-10-15T07:31:02.873872Z] [debug] [pid:2559850] [1;34m||| starting rescuesystem tests/installation/rescuesystem.pm[0m
+[2026-10-15T07:32:18.247173Z] [debug] [pid:2559850] [1;34m||| starting rescuesystem_validate_131 tests/installation/rescuesystem_validate_131.pm[0m

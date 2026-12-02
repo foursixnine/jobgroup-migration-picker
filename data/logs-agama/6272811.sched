@@ -1,0 +1,17 @@
+[2026-10-15T07:51:47.334072Z] [debug] [pid:3801435] [37mscheduling boot_agama tests/yam/agama/boot_agama.pm[0m
+[2026-10-15T07:51:47.334905Z] [debug] [pid:3801435] [37mscheduling agama_auto tests/yam/agama/agama_auto.pm[0m
+[2026-10-15T07:51:47.336303Z] [debug] [pid:3801435] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:51:47.337451Z] [debug] [pid:3801435] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:51:47.338911Z] [debug] [pid:3801435] [37mscheduling force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:51:47.344484Z] [debug] [pid:3801435] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:51:47.345263Z] [debug] [pid:3801435] [37mscheduling zypper_clear_repos tests/update/zypper_clear_repos.pm[0m
+[2026-10-15T07:51:47.346019Z] [debug] [pid:3801435] [37mscheduling zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:51:47.346623Z] [debug] [pid:3801435] [37mscheduling zypper_lr tests/console/zypper_lr.pm[0m
+[2026-10-15T07:51:47.347325Z] [debug] [pid:3801435] [37mscheduling zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:51:47.348277Z] [debug] [pid:3801435] [37mscheduling opensuse_repos tests/console/opensuse_repos.pm[0m
+[2026-10-15T07:51:47.349055Z] [debug] [pid:3801435] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T07:51:47.349735Z] [debug] [pid:3801435] [37mscheduling textinfo tests/console/textinfo.pm[0m
+[2026-10-15T07:51:47.350903Z] [debug] [pid:3801435] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:51:47.351527Z] [debug] [pid:3801435] [37mscheduling check_selinux_fails tests/console/check_selinux_fails.pm[0m
+[2026-10-15T07:51:47.352700Z] [debug] [pid:3801435] [37mscheduling cleanup_before_shutdown tests/shutdown/cleanup_before_shutdown.pm[0m
+[2026-10-15T07:51:47.353481Z] [debug] [pid:3801435] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m

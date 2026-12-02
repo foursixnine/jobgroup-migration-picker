@@ -1,0 +1,134 @@
+[2026-10-15T07:58:47.696383Z] [debug] [pid:1821861] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:58:47.697706Z] [debug] [pid:1821861] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:58:47.699095Z] [debug] [pid:1821861] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T07:58:47.700038Z] [debug] [pid:1821861] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:58:47.701160Z] [debug] [pid:1821861] [37mscheduling check_os_release tests/console/check_os_release.pm[0m
+[2026-10-15T07:58:47.702345Z] [debug] [pid:1821861] [37mscheduling year_2038_detection tests/console/year_2038_detection.pm[0m
+[2026-10-15T07:58:47.703020Z] [debug] [pid:1821861] [37mscheduling man_pages tests/console/man_pages.pm[0m
+[2026-10-15T07:58:47.703968Z] [debug] [pid:1821861] [37mscheduling orphaned_packages_check tests/console/orphaned_packages_check.pm[0m
+[2026-10-15T07:58:47.705022Z] [debug] [pid:1821861] [37mscheduling zypper_info tests/console/zypper_info.pm[0m
+[2026-10-15T07:58:47.706028Z] [debug] [pid:1821861] [37mscheduling snapper_zypp tests/console/snapper_zypp.pm[0m
+[2026-10-15T07:58:47.707062Z] [debug] [pid:1821861] [37mscheduling zypper_extend tests/console/zypper_extend.pm[0m
+[2026-10-15T07:58:47.709408Z] [debug] [pid:1821861] [37mscheduling ds389_advanced_functional tests/console/ds389_advanced_functional.pm[0m
+[2026-10-15T07:58:47.710470Z] [debug] [pid:1821861] [37mscheduling pam tests/console/pam.pm[0m
+[2026-10-15T07:58:47.711369Z] [debug] [pid:1821861] [37mscheduling shar tests/console/shar.pm[0m
+[2026-10-15T07:58:47.712114Z] [debug] [pid:1821861] [37mscheduling update_alternatives tests/console/update_alternatives.pm[0m
+[2026-10-15T07:58:47.713119Z] [debug] [pid:1821861] [37mscheduling rpm tests/console/rpm.pm[0m
+[2026-10-15T07:58:47.714143Z] [debug] [pid:1821861] [37mscheduling pkcon tests/console/pkcon.pm[0m
+[2026-10-15T07:58:47.715079Z] [debug] [pid:1821861] [37mscheduling command_not_found tests/console/command_not_found.pm[0m
+[2026-10-15T07:58:47.715931Z] [debug] [pid:1821861] [37mscheduling openssl_alpn tests/console/openssl_alpn.pm[0m
+[2026-10-15T07:58:47.716808Z] [debug] [pid:1821861] [37mscheduling cron tests/console/cron.pm[0m
+[2026-10-15T07:58:47.717745Z] [debug] [pid:1821861] [37mscheduling syslog tests/console/syslog.pm[0m
+[2026-10-15T07:58:47.719357Z] [debug] [pid:1821861] [37mscheduling cups tests/console/cups.pm[0m
+[2026-10-15T07:58:47.720409Z] [debug] [pid:1821861] [37mscheduling tuned tests/console/tuned.pm[0m
+[2026-10-15T07:58:47.721262Z] [debug] [pid:1821861] [37mscheduling fwupd tests/console/fwupd.pm[0m
+[2026-10-15T07:58:47.721952Z] [debug] [pid:1821861] [37mscheduling ca_certificates_mozilla tests/console/ca_certificates_mozilla.pm[0m
+[2026-10-15T07:58:47.723638Z] [debug] [pid:1821861] [37mscheduling unzip_agnostic tests/console/oqa_agnostic/unzip_agnostic.pm[0m
+[2026-10-15T07:58:47.725238Z] [debug] [pid:1821861] [37mscheduling gpg tests/console/gpg.pm[0m
+[2026-10-15T07:58:47.726194Z] [debug] [pid:1821861] [37mscheduling rsync tests/console/rsync.pm[0m
+[2026-10-15T07:58:47.727096Z] [debug] [pid:1821861] [37mscheduling shells tests/console/shells.pm[0m
+[2026-10-15T07:58:47.727815Z] [debug] [pid:1821861] [37mscheduling sudo_agnostic tests/console/oqa_agnostic/sudo_agnostic.pm[0m
+[2026-10-15T07:58:47.728655Z] [debug] [pid:1821861] [37mscheduling dstat tests/console/dstat.pm[0m
+[2026-10-15T07:58:47.729487Z] [debug] [pid:1821861] [37mscheduling pciutils tests/console/pciutils.pm[0m
+[2026-10-15T07:58:47.730239Z] [debug] [pid:1821861] [37mscheduling mdadm tests/console/mdadm.pm[0m
+[2026-10-15T07:58:47.731423Z] [debug] [pid:1821861] [37mscheduling systemd_nspawn tests/console/systemd_nspawn.pm[0m
+[2026-10-15T07:58:47.732437Z] [debug] [pid:1821861] [37mscheduling quota tests/console/quota.pm[0m
+[2026-10-15T07:58:47.733140Z] [debug] [pid:1821861] [37mscheduling vhostmd tests/console/vhostmd.pm[0m
+[2026-10-15T07:58:47.734377Z] [debug] [pid:1821861] [37mscheduling rpcbind tests/console/rpcbind.pm[0m
+[2026-10-15T07:58:47.735390Z] [debug] [pid:1821861] [37mscheduling timezone tests/console/timezone.pm[0m
+[2026-10-15T07:58:47.736409Z] [debug] [pid:1821861] [37mscheduling procps tests/console/procps.pm[0m
+[2026-10-15T07:58:47.737242Z] [debug] [pid:1821861] [37mscheduling lshw tests/console/lshw.pm[0m
+[2026-10-15T07:58:47.738004Z] [debug] [pid:1821861] [37mscheduling suse_module_tools tests/console/suse_module_tools.pm[0m
+[2026-10-15T07:58:47.738677Z] [debug] [pid:1821861] [37mscheduling aaa_base tests/console/aaa_base.pm[0m
+[2026-10-15T07:58:47.739402Z] [debug] [pid:1821861] [37mscheduling osinfo_db tests/console/osinfo_db.pm[0m
+[2026-10-15T07:58:47.740154Z] [debug] [pid:1821861] [37mscheduling aplay tests/console/aplay.pm[0m
+[2026-10-15T07:58:47.741079Z] [debug] [pid:1821861] [37mscheduling soundtouch tests/console/soundtouch.pm[0m
+[2026-10-15T07:58:47.742024Z] [debug] [pid:1821861] [37mscheduling wavpack tests/console/wavpack.pm[0m
+[2026-10-15T07:58:47.742885Z] [debug] [pid:1821861] [37mscheduling libvorbis tests/console/libvorbis.pm[0m
+[2026-10-15T07:58:47.743976Z] [debug] [pid:1821861] [37mscheduling libgpiod tests/console/libgpiod.pm[0m
+[2026-10-15T07:58:47.744942Z] [debug] [pid:1821861] [37mscheduling libgcrypt tests/console/libgcrypt.pm[0m
+[2026-10-15T07:58:47.745920Z] [debug] [pid:1821861] [37mscheduling libxslt tests/console/libxslt.pm[0m
+[2026-10-15T07:58:47.746767Z] [debug] [pid:1821861] [37mscheduling gd tests/console/gd.pm[0m
+[2026-10-15T07:58:47.747609Z] [debug] [pid:1821861] [37mscheduling gdal tests/appgeo/gdal.pm[0m
+[2026-10-15T07:58:47.748346Z] [debug] [pid:1821861] [37mscheduling openqa_review tests/console/openqa_review.pm[0m
+[2026-10-15T07:58:47.749158Z] [debug] [pid:1821861] [37mscheduling zbar tests/console/zbar.pm[0m
+[2026-10-15T07:58:47.749963Z] [debug] [pid:1821861] [37mscheduling a2ps tests/console/a2ps.pm[0m
+[2026-10-15T07:58:47.750742Z] [debug] [pid:1821861] [37mscheduling znc tests/console/znc.pm[0m
+[2026-10-15T07:58:47.751415Z] [debug] [pid:1821861] [37mscheduling weechat tests/console/weechat.pm[0m
+[2026-10-15T07:58:47.752104Z] [debug] [pid:1821861] [37mscheduling nano tests/console/nano.pm[0m
+[2026-10-15T07:58:47.753016Z] [debug] [pid:1821861] [37mscheduling steamcmd tests/console/steamcmd.pm[0m
+[2026-10-15T07:58:47.754007Z] [debug] [pid:1821861] [37mscheduling libqca2 tests/console/libqca2.pm[0m
+[2026-10-15T07:58:47.756417Z] [debug] [pid:1821861] [37mscheduling vmstat tests/console/vmstat.pm[0m
+[2026-10-15T07:58:47.757365Z] [debug] [pid:1821861] [37mscheduling libjpeg_turbo tests/console/libjpeg_turbo.pm[0m
+[2026-10-15T07:58:47.758376Z] [debug] [pid:1821861] [37mscheduling systemd_rpm_macros tests/console/systemd_rpm_macros.pm[0m
+[2026-10-15T07:58:47.763485Z] [debug] [pid:1821861] [37mscheduling journalctl tests/console/journalctl.pm[0m
+[2026-10-15T07:58:47.764663Z] [debug] [pid:1821861] [37mscheduling tar tests/console/tar.pm[0m
+[2026-10-15T07:58:47.765601Z] [debug] [pid:1821861] [37mscheduling sevenzip tests/console/sevenzip.pm[0m
+[2026-10-15T07:58:47.766652Z] [debug] [pid:1821861] [37mscheduling opencode tests/console/opencode.pm[0m
+[2026-10-15T07:58:51.680687Z] [debug] [pid:1825376] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:58:51.739621Z] [debug] [pid:1825376] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:59:09.953713Z] [debug] [pid:1825376] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T07:59:31.771681Z] [debug] [pid:1825376] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:00:09.347269Z] [debug] [pid:1825376] [1;34m||| starting check_os_release tests/console/check_os_release.pm[0m
+[2026-10-15T08:00:09.387805Z] [debug] [pid:1825376] [1;34m||| starting year_2038_detection tests/console/year_2038_detection.pm[0m
+[2026-10-15T08:01:31.674609Z] [debug] [pid:1825376] [1;34m||| starting man_pages tests/console/man_pages.pm[0m
+[2026-10-15T08:01:37.658892Z] [debug] [pid:1825376] [1;34m||| starting orphaned_packages_check tests/console/orphaned_packages_check.pm[0m
+[2026-10-15T08:01:38.527341Z] [debug] [pid:1825376] [1;34m||| starting zypper_info tests/console/zypper_info.pm[0m
+[2026-10-15T08:01:41.973182Z] [debug] [pid:1825376] [1;34m||| starting snapper_zypp tests/console/snapper_zypp.pm[0m
+[2026-10-15T08:01:48.226297Z] [debug] [pid:1825376] [1;34m||| starting zypper_extend tests/console/zypper_extend.pm[0m
+[2026-10-15T08:02:30.985303Z] [debug] [pid:1825376] [1;34m||| starting ds389_advanced_functional tests/console/ds389_advanced_functional.pm[0m
+[2026-10-15T08:09:05.290215Z] [debug] [pid:1825376] [1;34m||| starting pam tests/console/pam.pm[0m
+[2026-10-15T08:09:53.491168Z] [debug] [pid:1825376] [1;34m||| starting shar tests/console/shar.pm[0m
+[2026-10-15T08:11:03.303649Z] [debug] [pid:1825376] [1;34m||| starting update_alternatives tests/console/update_alternatives.pm[0m
+[2026-10-15T08:11:03.363080Z] [debug] [pid:1825376] [1;34m||| starting rpm tests/console/rpm.pm[0m
+[2026-10-15T08:11:10.666249Z] [debug] [pid:1825376] [1;34m||| starting pkcon tests/console/pkcon.pm[0m
+[2026-10-15T08:11:17.033213Z] [debug] [pid:1825376] [1;34m||| starting command_not_found tests/console/command_not_found.pm[0m
+[2026-10-15T08:11:35.239256Z] [debug] [pid:1825376] [1;34m||| starting openssl_alpn tests/console/openssl_alpn.pm[0m
+[2026-10-15T08:12:17.635319Z] [debug] [pid:1825376] [1;34m||| starting cron tests/console/cron.pm[0m
+[2026-10-15T08:12:22.685220Z] [debug] [pid:1825376] [1;34m||| starting syslog tests/console/syslog.pm[0m
+[2026-10-15T08:12:27.953269Z] [debug] [pid:1825376] [1;34m||| starting cups tests/console/cups.pm[0m
+[2026-10-15T08:12:39.852226Z] [debug] [pid:1825376] [1;34m||| starting tuned tests/console/tuned.pm[0m
+[2026-10-15T08:12:42.882312Z] [debug] [pid:1825376] [1;34m||| starting fwupd tests/console/fwupd.pm[0m
+[2026-10-15T08:12:45.454018Z] [debug] [pid:1825376] [1;34m||| starting ca_certificates_mozilla tests/console/ca_certificates_mozilla.pm[0m
+[2026-10-15T08:12:45.583018Z] [debug] [pid:1825376] [1;34m||| starting unzip_agnostic tests/console/oqa_agnostic/unzip_agnostic.pm[0m
+[2026-10-15T08:12:50.449463Z] [debug] [pid:1825376] [1;34m||| starting gpg tests/console/gpg.pm[0m
+[2026-10-15T08:18:30.149909Z] [debug] [pid:1825376] [1;34m||| starting rsync tests/console/rsync.pm[0m
+[2026-10-15T08:18:31.161630Z] [debug] [pid:1825376] [1;34m||| starting shells tests/console/shells.pm[0m
+[2026-10-15T08:19:56.870349Z] [debug] [pid:1825376] [1;34m||| starting sudo_agnostic tests/console/oqa_agnostic/sudo_agnostic.pm[0m
+[2026-10-15T08:20:04.168776Z] [debug] [pid:1825376] [1;34m||| starting dstat tests/console/dstat.pm[0m
+[2026-10-15T08:20:52.563648Z] [debug] [pid:1825376] [1;34m||| starting pciutils tests/console/pciutils.pm[0m
+[2026-10-15T08:21:18.273981Z] [debug] [pid:1825376] [1;34m||| starting mdadm tests/console/mdadm.pm[0m
+[2026-10-15T08:22:02.223545Z] [debug] [pid:1825376] [1;34m||| starting systemd_nspawn tests/console/systemd_nspawn.pm[0m
+[2026-10-15T08:22:49.108455Z] [debug] [pid:1825376] [1;34m||| starting quota tests/console/quota.pm[0m
+[2026-10-15T08:25:05.730443Z] [debug] [pid:1825376] [1;34m||| starting vhostmd tests/console/vhostmd.pm[0m
+[2026-10-15T08:26:21.876423Z] [debug] [pid:1825376] [1;34m||| starting rpcbind tests/console/rpcbind.pm[0m
+[2026-10-15T08:26:33.500836Z] [debug] [pid:1825376] [1;34m||| starting timezone tests/console/timezone.pm[0m
+[2026-10-15T08:26:34.127197Z] [debug] [pid:1825376] [1;34m||| starting procps tests/console/procps.pm[0m
+[2026-10-15T08:26:34.508129Z] [debug] [pid:1825376] [1;34m||| starting lshw tests/console/lshw.pm[0m
+[2026-10-15T08:26:45.027434Z] [debug] [pid:1825376] [1;34m||| starting suse_module_tools tests/console/suse_module_tools.pm[0m
+[2026-10-15T08:26:45.093334Z] [debug] [pid:1825376] [1;34m||| starting aaa_base tests/console/aaa_base.pm[0m
+[2026-10-15T08:26:45.964031Z] [debug] [pid:1825376] [1;34m||| starting osinfo_db tests/console/osinfo_db.pm[0m
+[2026-10-15T08:26:52.162983Z] [debug] [pid:1825376] [1;34m||| starting aplay tests/console/aplay.pm[0m
+[2026-10-15T08:27:41.566914Z] [debug] [pid:1825376] [1;34m||| starting soundtouch tests/console/soundtouch.pm[0m
+[2026-10-15T08:28:36.449941Z] [debug] [pid:1825376] [1;34m||| starting wavpack tests/console/wavpack.pm[0m
+[2026-10-15T08:28:41.758855Z] [debug] [pid:1825376] [1;34m||| starting libvorbis tests/console/libvorbis.pm[0m
+[2026-10-15T08:28:46.032432Z] [debug] [pid:1825376] [1;34m||| starting libgpiod tests/console/libgpiod.pm[0m
+[2026-10-15T08:28:48.731952Z] [debug] [pid:1825376] [1;34m||| starting libgcrypt tests/console/libgcrypt.pm[0m
+[2026-10-15T08:29:45.464865Z] [debug] [pid:1825376] [1;34m||| starting libxslt tests/console/libxslt.pm[0m
+[2026-10-15T08:29:48.847493Z] [debug] [pid:1825376] [1;34m||| starting gd tests/console/gd.pm[0m
+[2026-10-15T08:29:52.879612Z] [debug] [pid:1825376] [1;34m||| starting gdal tests/appgeo/gdal.pm[0m
+[2026-10-15T08:30:38.822793Z] [debug] [pid:1825376] [1;34m||| starting openqa_review tests/console/openqa_review.pm[0m
+[2026-10-15T08:30:46.284512Z] [debug] [pid:1825376] [1;34m||| starting zbar tests/console/zbar.pm[0m
+[2026-10-15T08:31:23.784361Z] [debug] [pid:1825376] [1;34m||| starting a2ps tests/console/a2ps.pm[0m
+[2026-10-15T08:31:27.997179Z] [debug] [pid:1825376] [1;34m||| starting znc tests/console/znc.pm[0m
+[2026-10-15T08:32:35.435024Z] [debug] [pid:1825376] [1;34m||| starting weechat tests/console/weechat.pm[0m
+[2026-10-15T08:33:33.196519Z] [debug] [pid:1825376] [1;34m||| starting nano tests/console/nano.pm[0m
+[2026-10-15T08:34:06.591932Z] [debug] [pid:1825376] [1;34m||| starting steamcmd tests/console/steamcmd.pm[0m
+[2026-10-15T08:35:08.372562Z] [debug] [pid:1825376] [1;34m||| starting libqca2 tests/console/libqca2.pm[0m
+[2026-10-15T08:35:21.851280Z] [debug] [pid:1825376] [1;34m||| starting vmstat tests/console/vmstat.pm[0m
+[2026-10-15T08:36:15.496356Z] [debug] [pid:1825376] [1;34m||| starting libjpeg_turbo tests/console/libjpeg_turbo.pm[0m
+[2026-10-15T08:41:30.984004Z] [debug] [pid:1825376] [1;34m||| starting systemd_rpm_macros tests/console/systemd_rpm_macros.pm[0m
+[2026-10-15T08:41:32.321864Z] [debug] [pid:1825376] [1;34m||| starting journalctl tests/console/journalctl.pm[0m
+[2026-10-15T08:42:14.171860Z] [debug] [pid:1825376] [1;34m||| starting tar tests/console/tar.pm[0m
+[2026-10-15T08:42:16.985921Z] [debug] [pid:1825376] [1;34m||| starting sevenzip tests/console/sevenzip.pm[0m
+[2026-10-15T08:42:19.904145Z] [debug] [pid:1825376] [1;34m||| starting opencode tests/console/opencode.pm[0m

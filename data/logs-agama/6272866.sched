@@ -1,0 +1,15 @@
+[2026-10-15T08:17:43.534329Z] [debug] [pid:3856122] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:17:43.535790Z] [debug] [pid:3856122] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:43.537442Z] [debug] [pid:3856122] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:17:43.538806Z] [debug] [pid:3856122] [37mscheduling tpm2_env_setup tests/security/tpm2/tpm2_env_setup.pm[0m
+[2026-10-15T08:17:43.539806Z] [debug] [pid:3856122] [37mscheduling tpm2_engine_info tests/security/tpm2/tpm2_engine/tpm2_engine_info.pm[0m
+[2026-10-15T08:17:43.540516Z] [debug] [pid:3856122] [37mscheduling tpm2_engine_random_data tests/security/tpm2/tpm2_engine/tpm2_engine_random_data.pm[0m
+[2026-10-15T08:17:43.541343Z] [debug] [pid:3856122] [37mscheduling tpm2_engine_rsa_operation tests/security/tpm2/tpm2_engine/tpm2_engine_rsa_operation.pm[0m
+[2026-10-15T08:17:43.542095Z] [debug] [pid:3856122] [37mscheduling tpm2_engine_ecdsa_operation tests/security/tpm2/tpm2_engine/tpm2_engine_ecdsa_operation.pm[0m
+[2026-10-15T08:17:43.542803Z] [debug] [pid:3856122] [37mscheduling tpm2_engine_self_sign tests/security/tpm2/tpm2_engine/tpm2_engine_self_sign.pm[0m
+[2026-10-15T08:17:43.543629Z] [debug] [pid:3856122] [37mscheduling tpm2_tools_self_contain_tool tests/security/tpm2/tpm2_tools/tpm2_tools_self_contain_tool.pm[0m
+[2026-10-15T08:17:43.544464Z] [debug] [pid:3856122] [37mscheduling tpm2_tools_encrypt tests/security/tpm2/tpm2_tools/tpm2_tools_encrypt.pm[0m
+[2026-10-15T08:17:43.545588Z] [debug] [pid:3856122] [37mscheduling tpm2_tools_sign_verify tests/security/tpm2/tpm2_tools/tpm2_tools_sign_verify.pm[0m
+[2026-10-15T08:17:43.546647Z] [debug] [pid:3856122] [37mscheduling tpm2_tools_auth tests/security/tpm2/tpm2_tools/tpm2_tools_auth.pm[0m
+[2026-10-15T08:17:43.547469Z] [debug] [pid:3856122] [37mscheduling tpm2_measured_boot tests/security/tpm2/tpm2_measured_boot.pm[0m
+[2026-10-15T08:17:43.548363Z] [debug] [pid:3856122] [37mscheduling rust_keylime tests/security/tpm2/keylime/rust_keylime.pm[0m

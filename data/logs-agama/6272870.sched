@@ -1,0 +1,2 @@
+[2026-10-15T08:17:27.898426Z] [debug] [pid:3906915] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:27.899633Z] [debug] [pid:3906915] [37mscheduling nproc_limits tests/security/nproc_limits.pm[0m

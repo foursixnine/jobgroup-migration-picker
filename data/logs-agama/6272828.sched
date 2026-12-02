@@ -1,0 +1,5 @@
+[2026-10-15T08:30:48.746216Z] [debug] [pid:3276197] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:30:48.747057Z] [debug] [pid:3276197] [37mscheduling window_system tests/x11/window_system.pm[0m
+[2026-10-15T08:30:48.748389Z] [debug] [pid:3276197] [37mscheduling prep_pidgin tests/x11/pidgin/prep_pidgin.pm[0m
+[2026-10-15T08:30:48.749376Z] [debug] [pid:3276197] [37mscheduling pidgin_IRC tests/x11/pidgin/pidgin_IRC.pm[0m
+[2026-10-15T08:30:48.750284Z] [debug] [pid:3276197] [37mscheduling clean_pidgin tests/x11/pidgin/clean_pidgin.pm[0m

@@ -1,0 +1,67 @@
+[2026-10-15T07:58:45.392535Z] [debug] [pid:1821164] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:58:45.393703Z] [debug] [pid:1821164] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:58:45.395045Z] [debug] [pid:1821164] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T07:58:45.395904Z] [debug] [pid:1821164] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:58:45.396823Z] [debug] [pid:1821164] [37mscheduling chrony tests/console/chrony.pm[0m
+[2026-10-15T07:58:45.397622Z] [debug] [pid:1821164] [37mscheduling dnsmasq tests/console/dnsmasq.pm[0m
+[2026-10-15T07:58:45.398723Z] [debug] [pid:1821164] [37mscheduling ping tests/console/ping.pm[0m
+[2026-10-15T07:58:45.399652Z] [debug] [pid:1821164] [37mscheduling arping tests/console/arping.pm[0m
+[2026-10-15T07:58:45.400333Z] [debug] [pid:1821164] [37mscheduling traceroute tests/console/traceroute.pm[0m
+[2026-10-15T07:58:45.401045Z] [debug] [pid:1821164] [37mscheduling tracepath tests/console/tracepath.pm[0m
+[2026-10-15T07:58:45.401898Z] [debug] [pid:1821164] [37mscheduling tcpdump tests/console/tcpdump.pm[0m
+[2026-10-15T07:58:45.402471Z] [debug] [pid:1821164] [37mscheduling curl_ipv6 tests/console/curl_ipv6.pm[0m
+[2026-10-15T07:58:45.403069Z] [debug] [pid:1821164] [37mscheduling wget_ipv6 tests/console/wget_ipv6.pm[0m
+[2026-10-15T07:58:45.403718Z] [debug] [pid:1821164] [37mscheduling dig tests/console/dig.pm[0m
+[2026-10-15T07:58:45.404537Z] [debug] [pid:1821164] [37mscheduling wireshark_cli tests/console/wireshark_cli.pm[0m
+[2026-10-15T07:58:45.405372Z] [debug] [pid:1821164] [37mscheduling openvswitch tests/console/openvswitch.pm[0m
+[2026-10-15T07:58:45.406254Z] [debug] [pid:1821164] [37mscheduling ovn tests/console/ovn.pm[0m
+[2026-10-15T07:58:45.408988Z] [debug] [pid:1821164] [37mscheduling sshd tests/console/sshd.pm[0m
+[2026-10-15T07:58:45.409910Z] [debug] [pid:1821164] [37mscheduling mta tests/console/mta.pm[0m
+[2026-10-15T07:58:45.412323Z] [debug] [pid:1821164] [37mscheduling yast2_lan_device_settings tests/console/yast2_lan_device_settings.pm[0m
+[2026-10-15T07:58:45.413322Z] [debug] [pid:1821164] [37mscheduling check_default_network_manager tests/console/check_default_network_manager.pm[0m
+[2026-10-15T07:58:45.414365Z] [debug] [pid:1821164] [37mscheduling evolution_prepare_servers tests/x11/evolution/evolution_prepare_servers.pm[0m
+[2026-10-15T07:58:45.415294Z] [debug] [pid:1821164] [37mscheduling mutt tests/console/mutt.pm[0m
+[2026-10-15T07:58:45.416467Z] [debug] [pid:1821164] [37mscheduling rpcbind tests/console/rpcbind.pm[0m
+[2026-10-15T07:58:45.418327Z] [debug] [pid:1821164] [37mscheduling firewalld tests/console/firewalld.pm[0m
+[2026-10-15T07:58:45.419146Z] [debug] [pid:1821164] [37mscheduling nftables tests/console/nftables.pm[0m
+[2026-10-15T07:58:45.420136Z] [debug] [pid:1821164] [37mscheduling wpa_supplicant tests/console/wpa_supplicant.pm[0m
+[2026-10-15T07:58:45.421131Z] [debug] [pid:1821164] [37mscheduling systemd_resolved tests/console/systemd_resolved.pm[0m
+[2026-10-15T07:58:45.421855Z] [debug] [pid:1821164] [37mscheduling vsftpd tests/console/vsftpd.pm[0m
+[2026-10-15T07:58:45.424276Z] [debug] [pid:1821164] [37mscheduling velociraptor_client_event_collect tests/console/velociraptor_client_event_collect.pm[0m
+[2026-10-15T07:58:45.425968Z] [debug] [pid:1821164] [37mscheduling sssd_389ds_functional tests/console/sssd_389ds_functional.pm[0m
+[2026-10-15T07:58:45.427952Z] [debug] [pid:1821164] [37mscheduling salt_agnostic tests/console/oqa_agnostic/salt_agnostic.pm[0m
+[2026-10-15T07:58:45.429134Z] [debug] [pid:1821164] [37mscheduling ansible_agnostic tests/console/oqa_agnostic/ansible_agnostic.pm[0m
+[2026-10-15T07:58:51.711969Z] [debug] [pid:1825791] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:58:51.776419Z] [debug] [pid:1825791] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:59:12.165445Z] [debug] [pid:1825791] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T07:59:56.102779Z] [debug] [pid:1825791] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:00:51.611123Z] [debug] [pid:1825791] [1;34m||| starting chrony tests/console/chrony.pm[0m
+[2026-10-15T08:00:51.934461Z] [debug] [pid:1825791] [1;34m||| starting dnsmasq tests/console/dnsmasq.pm[0m
+[2026-10-15T08:00:57.228514Z] [debug] [pid:1825791] [1;34m||| starting ping tests/console/ping.pm[0m
+[2026-10-15T08:01:00.493224Z] [debug] [pid:1825791] <<< testapi::record_info(title="procps", output="Name        : procps\nVersion     : 4.0.7\nRelease     : 2.1\nArchitecture: x86_64\nInstall Date: Thu 15 Oct 2026 03:42:06 AM EDT\nGroup       : System/Monitoring\nSize        : 933331\nLicense     : GPL-2.0-or-later AND LGPL-2.1-or-later\nSignature   : RSA/SHA512, Sat 29 Aug 2026 11:47:06 AM EDT, Key ID 35a2f86e29b700a4\nSource RPM  : procps-4.0.7-2.1.src.rpm\nBuild Date  : Fri 28 Aug 2026 05:28:50 AM EDT\nBuild Host  : reproducible\nPackager    : https://bugs.opensuse.org\nVendor      : openSUSE\nURL         : https://sf.net/projects/procps-ng/\nSummary     : The ps utilities for /proc\nDescription :\nThe procps package contains a set of system utilities that provide\nsystem information. Procps includes ps, free, skill, snice, tload, top,\nuptime, vmstat, w, and watch. The ps command displays a snapshot of\nrunning processes. The top command provides a repetitive update of the\nstatuses of running processes. The free command displays the amounts of\nfree and used memory on your system. The skill command sends a\nterminate command (or another specified signal) to a specified set of\nprocesses. The snice command is used to change the scheduling priority\nof specified processes. The tload command prints a graph of the current\nsystem load average to a specified tty. The uptime command displays the\ncurrent time, how long the system has been running, how many users are\nlogged on, and system load averages for the past one, five, and fifteen\nminutes. The w command displays a list of the users who are currently\nlogged on and what they are running. The watch program watches a\nrunning program. The vmstat command displays virtual memory statistics\nabout processes, memory, paging, block I/O, traps, and CPU activity.\nDistribution: openSUSE Tumbleweed", result="ok")
+[2026-10-15T08:01:15.103086Z] [debug] [pid:1825791] [1;34m||| starting arping tests/console/arping.pm[0m
+[2026-10-15T08:01:24.265264Z] [debug] [pid:1825791] [1;34m||| starting traceroute tests/console/traceroute.pm[0m
+[2026-10-15T08:01:24.537965Z] [debug] [pid:1825791] [1;34m||| starting tracepath tests/console/tracepath.pm[0m
+[2026-10-15T08:01:24.618194Z] [debug] [pid:1825791] [1;34m||| starting tcpdump tests/console/tcpdump.pm[0m
+[2026-10-15T08:01:32.477454Z] [debug] [pid:1825791] [1;34m||| starting curl_ipv6 tests/console/curl_ipv6.pm[0m
+[2026-10-15T08:01:44.716784Z] [debug] [pid:1825791] [1;34m||| starting wget_ipv6 tests/console/wget_ipv6.pm[0m
+[2026-10-15T08:01:59.221784Z] [debug] [pid:1825791] [1;34m||| starting dig tests/console/dig.pm[0m
+[2026-10-15T08:01:59.454971Z] [debug] [pid:1825791] [1;34m||| starting wireshark_cli tests/console/wireshark_cli.pm[0m
+[2026-10-15T08:02:39.428776Z] [debug] [pid:1825791] [1;34m||| starting openvswitch tests/console/openvswitch.pm[0m
+[2026-10-15T08:03:10.603469Z] [debug] [pid:1825791] [1;34m||| starting ovn tests/console/ovn.pm[0m
+[2026-10-15T08:03:19.355223Z] [debug] [pid:1825791] [1;34m||| starting sshd tests/console/sshd.pm[0m
+[2026-10-15T08:04:06.444296Z] [debug] [pid:1825791] [1;34m||| starting mta tests/console/mta.pm[0m
+[2026-10-15T08:04:13.714739Z] [debug] [pid:1825791] [1;34m||| starting yast2_lan_device_settings tests/console/yast2_lan_device_settings.pm[0m
+[2026-10-15T08:04:49.655763Z] [debug] [pid:1825791] [1;34m||| starting check_default_network_manager tests/console/check_default_network_manager.pm[0m
+[2026-10-15T08:04:53.562214Z] [debug] [pid:1825791] [1;34m||| starting evolution_prepare_servers tests/x11/evolution/evolution_prepare_servers.pm[0m
+[2026-10-15T08:05:14.627377Z] [debug] [pid:1825791] [1;34m||| starting mutt tests/console/mutt.pm[0m
+[2026-10-15T08:05:58.387373Z] [debug] [pid:1825791] [1;34m||| starting rpcbind tests/console/rpcbind.pm[0m
+[2026-10-15T08:06:12.019577Z] [debug] [pid:1825791] [1;34m||| starting firewalld tests/console/firewalld.pm[0m
+[2026-10-15T08:06:54.876269Z] [debug] [pid:1825791] [1;34m||| starting nftables tests/console/nftables.pm[0m
+[2026-10-15T08:07:02.084301Z] [debug] [pid:1825791] [1;34m||| starting wpa_supplicant tests/console/wpa_supplicant.pm[0m
+[2026-10-15T08:08:31.844155Z] [debug] [pid:1825791] [1;34m||| starting systemd_resolved tests/console/systemd_resolved.pm[0m
+[2026-10-15T08:08:41.644260Z] [debug] [pid:1825791] [1;34m||| starting vsftpd tests/console/vsftpd.pm[0m
+[2026-10-15T08:10:51.971107Z] [debug] [pid:1825791] [1;34m||| starting velociraptor_client_event_collect tests/console/velociraptor_client_event_collect.pm[0m
+[2026-10-15T08:14:40.081900Z] [debug] [pid:1825791] [1;34m||| starting sssd_389ds_functional tests/console/sssd_389ds_functional.pm[0m
+[2026-10-15T08:18:44.260676Z] [debug] [pid:1825791] [1;34m||| starting salt_agnostic tests/console/oqa_agnostic/salt_agnostic.pm[0m
+[2026-10-15T08:20:17.341565Z] [debug] [pid:1825791] [1;34m||| starting ansible_agnostic tests/console/oqa_agnostic/ansible_agnostic.pm[0m

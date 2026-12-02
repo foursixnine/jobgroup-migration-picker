@@ -1,0 +1,46 @@
+[2026-10-15T07:32:31.368961Z] [debug] [pid:3777987] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:32:31.369793Z] [debug] [pid:3777987] [37mscheduling setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:32:31.370393Z] [debug] [pid:3777987] [37mscheduling accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:32:31.370837Z] [debug] [pid:3777987] [37mscheduling disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:32:31.371504Z] [debug] [pid:3777987] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:32:31.372093Z] [debug] [pid:3777987] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:32:31.372534Z] [debug] [pid:3777987] [37mscheduling select_role_generic_desktop tests/installation/system_role/select_role_generic_desktop.pm[0m
+[2026-10-15T07:32:31.372996Z] [debug] [pid:3777987] [37mscheduling accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:32:31.373432Z] [debug] [pid:3777987] [37mscheduling accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:32:31.374041Z] [debug] [pid:3777987] [37mscheduling disable_autologin tests/installation/authentication/disable_autologin.pm[0m
+[2026-10-15T07:32:31.374663Z] [debug] [pid:3777987] [37mscheduling default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:32:31.376037Z] [debug] [pid:3777987] [37mscheduling installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:32:31.376548Z] [debug] [pid:3777987] [37mscheduling disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:32:31.376981Z] [debug] [pid:3777987] [37mscheduling launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:32:31.377417Z] [debug] [pid:3777987] [37mscheduling confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:32:31.378047Z] [debug] [pid:3777987] [37mscheduling perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:32:31.379130Z] [debug] [pid:3777987] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:32:31.379585Z] [debug] [pid:3777987] [37mscheduling confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:32:31.380833Z] [debug] [pid:3777987] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:32:31.381894Z] [debug] [pid:3777987] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:32:31.383218Z] [debug] [pid:3777987] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T07:32:31.385478Z] [debug] [pid:3777987] [37mscheduling validate_partition_table_via_blkid tests/console/validate_partition_table_via_blkid.pm[0m
+[2026-10-15T07:32:31.386181Z] [debug] [pid:3777987] [37mscheduling validate_blockdevices tests/console/validate_blockdevices.pm[0m
+[2026-10-15T07:32:37.107432Z] [debug] [pid:3778051] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:35:51.559645Z] [debug] [pid:3778051] [1;34m||| starting setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:37:18.149833Z] [debug] [pid:3778051] [1;34m||| starting accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:37:21.215174Z] [debug] [pid:3778051] [1;34m||| starting disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:37:40.471767Z] [debug] [pid:3778051] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:37:43.603363Z] [debug] [pid:3778051] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:38:25.871199Z] [debug] [pid:3778051] [1;34m||| starting select_role_generic_desktop tests/installation/system_role/select_role_generic_desktop.pm[0m
+[2026-10-15T07:38:31.964981Z] [debug] [pid:3778051] [1;34m||| starting accept_proposed_layout tests/installation/partitioning/accept_proposed_layout.pm[0m
+[2026-10-15T07:38:39.063234Z] [debug] [pid:3778051] [1;34m||| starting accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:39:00.179147Z] [debug] [pid:3778051] [1;34m||| starting disable_autologin tests/installation/authentication/disable_autologin.pm[0m
+[2026-10-15T07:39:16.423177Z] [debug] [pid:3778051] [1;34m||| starting default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:39:29.800841Z] [debug] [pid:3778051] [1;34m||| starting installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:39:31.969842Z] [debug] [pid:3778051] [1;34m||| starting disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:39:47.110362Z] [debug] [pid:3778051] [1;34m||| starting launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:39:49.188552Z] [debug] [pid:3778051] [1;34m||| starting confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:39:52.255329Z] [debug] [pid:3778051] [1;34m||| starting perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:43:59.503872Z] [debug] [pid:3778051] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:44:37.934071Z] [debug] [pid:3778051] [1;34m||| starting confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:44:41.004503Z] [debug] [pid:3778051] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:44:51.204016Z] [debug] [pid:3778051] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:46:10.562790Z] [debug] [pid:3778051] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T07:46:15.245743Z] [debug] [pid:3778051] [1;34m||| starting validate_partition_table_via_blkid tests/console/validate_partition_table_via_blkid.pm[0m
+[2026-10-15T07:46:15.273743Z] [debug] [pid:3778051] [1;34m||| starting validate_blockdevices tests/console/validate_blockdevices.pm[0m

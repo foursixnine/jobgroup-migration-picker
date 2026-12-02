@@ -1,0 +1,6 @@
+[2026-10-15T07:31:12.497495Z] [debug] [pid:3833450] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:31:12.498197Z] [debug] [pid:3833450] [37mscheduling remote_target tests/remote/remote_target.pm[0m
+[2026-10-15T07:31:12.499386Z] [debug] [pid:3833450] [37mscheduling validate_vnc_from_target tests/console/validate_vnc_from_target.pm[0m
+[2026-10-15T07:31:18.222533Z] [debug] [pid:3834422] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:33:50.047739Z] [debug] [pid:3834422] [1;34m||| starting remote_target tests/remote/remote_target.pm[0m
+[2026-10-15T07:43:40.352237Z] [debug] [pid:3834422] [1;34m||| starting validate_vnc_from_target tests/console/validate_vnc_from_target.pm[0m

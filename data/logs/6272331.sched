@@ -1,0 +1,58 @@
+[2026-10-15T07:31:09.383500Z] [debug] [pid:3767675] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:31:09.384502Z] [debug] [pid:3767675] [37mscheduling setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:31:09.385224Z] [debug] [pid:3767675] [37mscheduling accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:31:09.385750Z] [debug] [pid:3767675] [37mscheduling disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:31:09.386598Z] [debug] [pid:3767675] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:31:09.387336Z] [debug] [pid:3767675] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:31:09.388080Z] [debug] [pid:3767675] [37mscheduling validate_no_system_role_selected tests/installation/system_role/validate_no_system_role_selected.pm[0m
+[2026-10-15T07:31:09.388615Z] [debug] [pid:3767675] [37mscheduling select_role_desktop_with_GNOME tests/installation/system_role/select_role_desktop_with_GNOME.pm[0m
+[2026-10-15T07:31:09.389437Z] [debug] [pid:3767675] [37mscheduling new_partitioning_gpt tests/installation/partitioning/new_partitioning_gpt.pm[0m
+[2026-10-15T07:31:09.389902Z] [debug] [pid:3767675] [37mscheduling accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:31:09.390556Z] [debug] [pid:3767675] [37mscheduling default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:31:09.391941Z] [debug] [pid:3767675] [37mscheduling installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:31:09.392457Z] [debug] [pid:3767675] [37mscheduling disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:31:09.392886Z] [debug] [pid:3767675] [37mscheduling launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:31:09.393312Z] [debug] [pid:3767675] [37mscheduling confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:31:09.393958Z] [debug] [pid:3767675] [37mscheduling perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:31:09.395059Z] [debug] [pid:3767675] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:31:09.395510Z] [debug] [pid:3767675] [37mscheduling confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:31:09.396781Z] [debug] [pid:3767675] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:31:09.397848Z] [debug] [pid:3767675] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:31:09.398724Z] [debug] [pid:3767675] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:31:09.404735Z] [debug] [pid:3767675] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:31:09.405538Z] [debug] [pid:3767675] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T07:31:09.406361Z] [debug] [pid:3767675] [37mscheduling force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:31:09.407132Z] [debug] [pid:3767675] [37mscheduling zypper_clear_repos tests/update/zypper_clear_repos.pm[0m
+[2026-10-15T07:31:09.407898Z] [debug] [pid:3767675] [37mscheduling zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:31:09.408523Z] [debug] [pid:3767675] [37mscheduling zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:31:09.409237Z] [debug] [pid:3767675] [37mscheduling grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T07:31:09.410147Z] [debug] [pid:3767675] [37mscheduling lvm_thin_check tests/console/lvm_thin_check.pm[0m
+[2026-10-15T07:31:12.862689Z] [debug] [pid:3768388] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:34:08.628891Z] [debug] [pid:3768388] [1;34m||| starting setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:35:15.396624Z] [debug] [pid:3768388] [1;34m||| starting accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:35:19.290806Z] [debug] [pid:3768388] [1;34m||| starting disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:35:26.408408Z] [debug] [pid:3768388] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:35:29.550834Z] [debug] [pid:3768388] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:36:11.667701Z] [debug] [pid:3768388] [1;34m||| starting validate_no_system_role_selected tests/installation/system_role/validate_no_system_role_selected.pm[0m
+[2026-10-15T07:36:13.730887Z] [debug] [pid:3768388] [1;34m||| starting select_role_desktop_with_GNOME tests/installation/system_role/select_role_desktop_with_GNOME.pm[0m
+[2026-10-15T07:36:19.795187Z] [debug] [pid:3768388] [1;34m||| starting new_partitioning_gpt tests/installation/partitioning/new_partitioning_gpt.pm[0m
+[2026-10-15T07:38:50.393211Z] [debug] [pid:3768388] [1;34m||| starting accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:38:59.476214Z] [debug] [pid:3768388] [1;34m||| starting default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:39:14.709346Z] [debug] [pid:3768388] [1;34m||| starting installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:39:30.768996Z] [debug] [pid:3768388] [1;34m||| starting disable_boot_menu_timeout tests/installation/bootloader_settings/disable_boot_menu_timeout.pm[0m
+[2026-10-15T07:39:42.864156Z] [debug] [pid:3768388] [1;34m||| starting launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:39:44.919009Z] [debug] [pid:3768388] [1;34m||| starting confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:39:47.990007Z] [debug] [pid:3768388] [1;34m||| starting perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:45:00.179768Z] [debug] [pid:3768388] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:45:38.914616Z] [debug] [pid:3768388] [1;34m||| starting confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:45:41.976097Z] [debug] [pid:3768388] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:45:50.618375Z] [debug] [pid:3768388] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:46:43.587662Z] [debug] [pid:3768388] [1;34m||| starting opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:46:49.590953Z] [debug] [pid:3768388] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:47:22.049393Z] [debug] [pid:3768388] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T07:47:22.138728Z] [debug] [pid:3768388] [1;34m||| starting force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:50:47.651018Z] [debug] [pid:3768388] [1;34m||| starting zypper_clear_repos tests/update/zypper_clear_repos.pm[0m
+[2026-10-15T07:50:48.274206Z] [debug] [pid:3768388] [1;34m||| starting zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:50:49.115238Z] [debug] [pid:3768388] [1;34m||| starting zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:50:59.994193Z] [debug] [pid:3768388] [1;34m||| starting grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T07:51:04.740438Z] [debug] [pid:3768388] [1;34m||| starting lvm_thin_check tests/console/lvm_thin_check.pm[0m

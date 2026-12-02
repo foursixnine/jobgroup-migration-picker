@@ -1,0 +1,24 @@
+[2026-10-15T07:52:32.382896Z] [debug] [pid:2592614] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:52:32.384266Z] [debug] [pid:2592614] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:52:32.385536Z] [debug] [pid:2592614] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:52:32.389728Z] [debug] [pid:2592614] [37mscheduling aa_status tests/security/apparmor/aa_status.pm[0m
+[2026-10-15T07:52:32.390693Z] [debug] [pid:2592614] [37mscheduling aa_enforce tests/security/apparmor/aa_enforce.pm[0m
+[2026-10-15T07:52:32.391410Z] [debug] [pid:2592614] [37mscheduling aa_complain tests/security/apparmor/aa_complain.pm[0m
+[2026-10-15T07:52:32.392279Z] [debug] [pid:2592614] [37mscheduling aa_genprof tests/security/apparmor/aa_genprof.pm[0m
+[2026-10-15T07:52:32.393117Z] [debug] [pid:2592614] [37mscheduling aa_autodep tests/security/apparmor/aa_autodep.pm[0m
+[2026-10-15T07:52:32.394356Z] [debug] [pid:2592614] [37mscheduling aa_logprof tests/security/apparmor/aa_logprof.pm[0m
+[2026-10-15T07:52:32.395191Z] [debug] [pid:2592614] [37mscheduling aa_easyprof tests/security/apparmor/aa_easyprof.pm[0m
+[2026-10-15T07:52:32.396240Z] [debug] [pid:2592614] [37mscheduling aa_notify tests/security/apparmor/aa_notify.pm[0m
+[2026-10-15T07:52:32.396889Z] [debug] [pid:2592614] [37mscheduling aa_disable tests/security/apparmor/aa_disable.pm[0m
+[2026-10-15T07:52:38.385215Z] [debug] [pid:2592751] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:52:38.440108Z] [debug] [pid:2592751] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:52:53.965454Z] [debug] [pid:2592751] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:53:44.018816Z] [debug] [pid:2592751] [1;34m||| starting aa_status tests/security/apparmor/aa_status.pm[0m
+[2026-10-15T07:53:45.456067Z] [debug] [pid:2592751] [1;34m||| starting aa_enforce tests/security/apparmor/aa_enforce.pm[0m
+[2026-10-15T07:53:51.201783Z] [debug] [pid:2592751] [1;34m||| starting aa_complain tests/security/apparmor/aa_complain.pm[0m
+[2026-10-15T07:53:57.663672Z] [debug] [pid:2592751] [1;34m||| starting aa_genprof tests/security/apparmor/aa_genprof.pm[0m
+[2026-10-15T07:54:41.687981Z] [debug] [pid:2592751] [1;34m||| starting aa_autodep tests/security/apparmor/aa_autodep.pm[0m
+[2026-10-15T07:55:06.993672Z] [debug] [pid:2592751] [1;34m||| starting aa_logprof tests/security/apparmor/aa_logprof.pm[0m
+[2026-10-15T07:55:54.902765Z] [debug] [pid:2592751] [1;34m||| starting aa_easyprof tests/security/apparmor/aa_easyprof.pm[0m
+[2026-10-15T07:56:11.587604Z] [debug] [pid:2592751] [1;34m||| starting aa_notify tests/security/apparmor/aa_notify.pm[0m
+[2026-10-15T07:57:00.642581Z] [debug] [pid:2592751] [1;34m||| starting aa_disable tests/security/apparmor/aa_disable.pm[0m

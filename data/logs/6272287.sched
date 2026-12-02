@@ -1,0 +1,48 @@
+[2026-10-15T07:32:11.091547Z] [debug] [pid:1779026] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:32:11.092194Z] [debug] [pid:1779026] [37mscheduling ssh_key_check tests/x11/ssh_key_check.pm[0m
+[2026-10-15T07:32:11.093316Z] [debug] [pid:1779026] [37mscheduling reboot_and_install tests/x11/reboot_and_install.pm[0m
+[2026-10-15T07:32:11.096992Z] [debug] [pid:1779026] [37mscheduling welcome tests/installation/welcome.pm[0m
+[2026-10-15T07:32:11.097968Z] [debug] [pid:1779026] [37mscheduling online_repos tests/installation/online_repos.pm[0m
+[2026-10-15T07:32:11.098676Z] [debug] [pid:1779026] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:32:11.099334Z] [debug] [pid:1779026] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:32:11.100271Z] [debug] [pid:1779026] [37mscheduling system_role tests/installation/system_role.pm[0m
+[2026-10-15T07:32:11.103259Z] [debug] [pid:1779026] [37mscheduling partitioning tests/installation/partitioning.pm[0m
+[2026-10-15T07:32:11.103898Z] [debug] [pid:1779026] [37mscheduling partitioning_finish tests/installation/partitioning_finish.pm[0m
+[2026-10-15T07:32:11.104583Z] [debug] [pid:1779026] [37mscheduling installer_timezone tests/installation/installer_timezone.pm[0m
+[2026-10-15T07:32:11.105725Z] [debug] [pid:1779026] [37mscheduling user_settings tests/installation/user_settings.pm[0m
+[2026-10-15T07:32:11.106429Z] [debug] [pid:1779026] [37mscheduling resolve_dependency_issues tests/installation/resolve_dependency_issues.pm[0m
+[2026-10-15T07:32:11.107852Z] [debug] [pid:1779026] [37mscheduling installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:32:11.108889Z] [debug] [pid:1779026] [37mscheduling disable_grub_timeout tests/installation/disable_grub_timeout.pm[0m
+[2026-10-15T07:32:11.109513Z] [debug] [pid:1779026] [37mscheduling ssh_key_setup tests/installation/ssh_key_setup.pm[0m
+[2026-10-15T07:32:11.110573Z] [debug] [pid:1779026] [37mscheduling start_install tests/installation/start_install.pm[0m
+[2026-10-15T07:32:11.112189Z] [debug] [pid:1779026] [37mscheduling await_install tests/installation/await_install.pm[0m
+[2026-10-15T07:32:11.113301Z] [debug] [pid:1779026] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:32:11.114296Z] [debug] [pid:1779026] [37mscheduling reboot_after_installation tests/installation/reboot_after_installation.pm[0m
+[2026-10-15T07:32:11.115690Z] [debug] [pid:1779026] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:32:11.116419Z] [debug] [pid:1779026] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:32:11.117304Z] [debug] [pid:1779026] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:32:11.117996Z] [debug] [pid:1779026] [37mscheduling ssh_key_verify tests/x11/ssh_key_verify.pm[0m
+[2026-10-15T07:32:16.982038Z] [debug] [pid:1779167] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:32:58.600217Z] [debug] [pid:1779167] [1;34m||| starting ssh_key_check tests/x11/ssh_key_check.pm[0m
+[2026-10-15T07:34:18.051767Z] [debug] [pid:1779167] [1;34m||| starting reboot_and_install tests/x11/reboot_and_install.pm[0m
+[2026-10-15T07:36:57.932360Z] [debug] [pid:1779167] [1;34m||| starting welcome tests/installation/welcome.pm[0m
+[2026-10-15T07:38:19.155384Z] [debug] [pid:1779167] [1;34m||| starting online_repos tests/installation/online_repos.pm[0m
+[2026-10-15T07:38:30.085361Z] [debug] [pid:1779167] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:38:32.220081Z] [debug] [pid:1779167] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:39:14.853416Z] [debug] [pid:1779167] [1;34m||| starting system_role tests/installation/system_role.pm[0m
+[2026-10-15T07:39:21.453438Z] [debug] [pid:1779167] [1;34m||| starting partitioning tests/installation/partitioning.pm[0m
+[2026-10-15T07:39:25.612196Z] [debug] [pid:1779167] [1;34m||| starting partitioning_finish tests/installation/partitioning_finish.pm[0m
+[2026-10-15T07:39:47.791702Z] [debug] [pid:1779167] [1;34m||| starting installer_timezone tests/installation/installer_timezone.pm[0m
+[2026-10-15T07:39:49.050532Z] [debug] [pid:1779167] [1;34m||| starting user_settings tests/installation/user_settings.pm[0m
+[2026-10-15T07:39:59.845330Z] [debug] [pid:1779167] [1;34m||| starting resolve_dependency_issues tests/installation/resolve_dependency_issues.pm[0m
+[2026-10-15T07:40:05.640935Z] [debug] [pid:1779167] [1;34m||| starting installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:40:21.623329Z] [debug] [pid:1779167] [1;34m||| starting disable_grub_timeout tests/installation/disable_grub_timeout.pm[0m
+[2026-10-15T07:40:54.198116Z] [debug] [pid:1779167] [1;34m||| starting ssh_key_setup tests/installation/ssh_key_setup.pm[0m
+[2026-10-15T07:41:55.497105Z] [debug] [pid:1779167] [1;34m||| starting start_install tests/installation/start_install.pm[0m
+[2026-10-15T07:42:27.009932Z] [debug] [pid:1779167] [1;34m||| starting await_install tests/installation/await_install.pm[0m
+[2026-10-15T07:47:05.418712Z] [debug] [pid:1779167] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:47:43.467642Z] [debug] [pid:1779167] [1;34m||| starting reboot_after_installation tests/installation/reboot_after_installation.pm[0m
+[2026-10-15T07:47:44.915680Z] [debug] [pid:1779167] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:47:56.962999Z] [debug] [pid:1779167] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:48:47.193410Z] [debug] [pid:1779167] [1;34m||| starting opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:48:55.449198Z] [debug] [pid:1779167] [1;34m||| starting ssh_key_verify tests/x11/ssh_key_verify.pm[0m

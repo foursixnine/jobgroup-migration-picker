@@ -1,0 +1,144 @@
+[2026-10-15T07:29:26.401264Z] [debug] [pid:1767087] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:29:26.406341Z] [debug] [pid:1767087] [37mscheduling patch_and_reboot_system tests/migration/patch_and_reboot_system.pm[0m
+[2026-10-15T07:29:26.407356Z] [debug] [pid:1767087] [37mscheduling reboot_to_upgrade tests/migration/reboot_to_upgrade.pm[0m
+[2026-10-15T07:29:26.408540Z] [debug] [pid:1767087] [37mscheduling setup_zdup tests/installation/setup_zdup.pm[0m
+[2026-10-15T07:29:26.428974Z] [debug] [pid:1767087] [37mscheduling install_service tests/installation/install_service.pm[0m
+[2026-10-15T07:29:26.430358Z] [debug] [pid:1767087] [37mscheduling zdup tests/installation/zdup.pm[0m
+[2026-10-15T07:29:26.431117Z] [debug] [pid:1767087] [37mscheduling post_zdup tests/installation/post_zdup.pm[0m
+[2026-10-15T07:29:26.431288Z] [debug] [pid:1767087] [37mscheduling boot_to_desktop#1 tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:29:26.432145Z] [debug] [pid:1767087] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:29:26.432848Z] [debug] [pid:1767087] [37mscheduling check_upgraded_service tests/console/check_upgraded_service.pm[0m
+[2026-10-15T07:29:26.435210Z] [debug] [pid:1767087] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:29:26.436087Z] [debug] [pid:1767087] [37mscheduling prepare_system_for_update_tests tests/update/prepare_system_for_update_tests.pm[0m
+[2026-10-15T07:29:26.437446Z] [debug] [pid:1767087] [37mscheduling updates_packagekit_gpk tests/update/updates_packagekit_gpk.pm[0m
+[2026-10-15T07:29:26.438073Z] [debug] [pid:1767087] [37mscheduling check_system_is_updated tests/update/check_system_is_updated.pm[0m
+[2026-10-15T07:29:26.438776Z] [debug] [pid:1767087] [37mscheduling check_network tests/console/check_network.pm[0m
+[2026-10-15T07:29:26.439541Z] [debug] [pid:1767087] [37mscheduling system_state tests/console/system_state.pm[0m
+[2026-10-15T07:29:26.440271Z] [debug] [pid:1767087] [37mscheduling prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T07:29:26.441083Z] [debug] [pid:1767087] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:29:26.442217Z] [debug] [pid:1767087] [37mscheduling keymap_or_locale tests/locale/keymap_or_locale.pm[0m
+[2026-10-15T07:29:26.443039Z] [debug] [pid:1767087] [37mscheduling force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:29:26.443625Z] [debug] [pid:1767087] [37mscheduling textinfo tests/console/textinfo.pm[0m
+[2026-10-15T07:29:26.444362Z] [debug] [pid:1767087] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T07:29:26.445252Z] [debug] [pid:1767087] [37mscheduling opensuse_repos tests/console/opensuse_repos.pm[0m
+[2026-10-15T07:29:26.445842Z] [debug] [pid:1767087] [37mscheduling zypper_lr tests/console/zypper_lr.pm[0m
+[2026-10-15T07:29:26.446604Z] [debug] [pid:1767087] [37mscheduling zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:29:26.447216Z] [debug] [pid:1767087] [37mscheduling zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:29:26.448106Z] [debug] [pid:1767087] [37mscheduling zypper_in tests/console/zypper_in.pm[0m
+[2026-10-15T07:29:26.448911Z] [debug] [pid:1767087] [37mscheduling zypper_log tests/console/zypper_log.pm[0m
+[2026-10-15T07:29:26.449516Z] [debug] [pid:1767087] [37mscheduling systemd_wo_udev tests/console/systemd_wo_udev.pm[0m
+[2026-10-15T07:29:26.451782Z] [debug] [pid:1767087] [37mscheduling yast2_lan tests/console/yast2_lan.pm[0m
+[2026-10-15T07:29:26.452588Z] [debug] [pid:1767087] [37mscheduling curl_https tests/console/curl_https.pm[0m
+[2026-10-15T07:29:26.454264Z] [debug] [pid:1767087] [37mscheduling salt_agnostic tests/console/oqa_agnostic/salt_agnostic.pm[0m
+[2026-10-15T07:29:26.455010Z] [debug] [pid:1767087] [37mscheduling glibc_sanity tests/console/glibc_sanity.pm[0m
+[2026-10-15T07:29:26.455721Z] [debug] [pid:1767087] [37mscheduling glibc_tunables tests/console/glibc_tunables.pm[0m
+[2026-10-15T07:29:26.457021Z] [debug] [pid:1767087] [37mscheduling yast2_i tests/console/yast2_i.pm[0m
+[2026-10-15T07:29:26.457881Z] [debug] [pid:1767087] [37mscheduling yast2_bootloader tests/console/yast2_bootloader.pm[0m
+[2026-10-15T07:29:26.458529Z] [debug] [pid:1767087] [37mscheduling vim tests/console/vim.pm[0m
+[2026-10-15T07:29:26.459317Z] [debug] [pid:1767087] [37mscheduling firewall_enabled tests/console/firewall_enabled.pm[0m
+[2026-10-15T07:29:26.461103Z] [debug] [pid:1767087] [37mscheduling sshd tests/console/sshd.pm[0m
+[2026-10-15T07:29:26.461696Z] [debug] [pid:1767087] [37mscheduling ssh_cleanup tests/console/ssh_cleanup.pm[0m
+[2026-10-15T07:29:26.462409Z] [debug] [pid:1767087] [37mscheduling sshfs tests/console/sshfs.pm[0m
+[2026-10-15T07:29:26.462971Z] [debug] [pid:1767087] [37mscheduling mtab tests/console/mtab.pm[0m
+[2026-10-15T07:29:26.464285Z] [debug] [pid:1767087] [37mscheduling nginx tests/console/nginx.pm[0m
+[2026-10-15T07:29:26.465173Z] [debug] [pid:1767087] [37mscheduling orphaned_packages_check tests/console/orphaned_packages_check.pm[0m
+[2026-10-15T07:29:26.466123Z] [debug] [pid:1767087] [37mscheduling consoletest_finish tests/console/consoletest_finish.pm[0m
+[2026-10-15T07:29:26.466709Z] [debug] [pid:1767087] [37mscheduling user_gui_login tests/x11/user_gui_login.pm[0m
+[2026-10-15T07:29:26.467280Z] [debug] [pid:1767087] [37mscheduling desktop_runner tests/x11/desktop_runner.pm[0m
+[2026-10-15T07:29:26.467845Z] [debug] [pid:1767087] [37mscheduling xterm tests/x11/xterm.pm[0m
+[2026-10-15T07:29:26.468452Z] [debug] [pid:1767087] [37mscheduling keymap_or_locale_x11 tests/locale/keymap_or_locale_x11.pm[0m
+[2026-10-15T07:29:26.469073Z] [debug] [pid:1767087] [37mscheduling ssh_default_term tests/x11/ssh_default_term.pm[0m
+[2026-10-15T07:29:26.469720Z] [debug] [pid:1767087] [37mscheduling gnome_control_center tests/x11/gnome_control_center.pm[0m
+[2026-10-15T07:29:26.470268Z] [debug] [pid:1767087] [37mscheduling gnome_tweak_tool tests/x11/gnome_tweak_tool.pm[0m
+[2026-10-15T07:29:26.470845Z] [debug] [pid:1767087] [37mscheduling gnome_console tests/x11/gnome_console.pm[0m
+[2026-10-15T07:29:26.471400Z] [debug] [pid:1767087] [37mscheduling gedit tests/x11/gedit.pm[0m
+[2026-10-15T07:29:26.472141Z] [debug] [pid:1767087] [37mscheduling firefox tests/x11/firefox.pm[0m
+[2026-10-15T07:29:26.472821Z] [debug] [pid:1767087] [37mscheduling firefox_audio tests/x11/firefox_audio.pm[0m
+[2026-10-15T07:29:26.473679Z] [debug] [pid:1767087] [37mscheduling chromium tests/x11/chromium.pm[0m
+[2026-10-15T07:29:26.474437Z] [debug] [pid:1767087] [37mscheduling graphicsMagick tests/x11/graphicsMagick.pm[0m
+[2026-10-15T07:29:26.475068Z] [debug] [pid:1767087] [37mscheduling ooffice tests/x11/ooffice.pm[0m
+[2026-10-15T07:29:26.475702Z] [debug] [pid:1767087] [37mscheduling oomath tests/x11/oomath.pm[0m
+[2026-10-15T07:29:26.476266Z] [debug] [pid:1767087] [37mscheduling oocalc tests/x11/oocalc.pm[0m
+[2026-10-15T07:29:26.476853Z] [debug] [pid:1767087] [37mscheduling glxgears tests/x11/glxgears.pm[0m
+[2026-10-15T07:29:26.477390Z] [debug] [pid:1767087] [37mscheduling nautilus tests/x11/nautilus.pm[0m
+[2026-10-15T07:29:26.478052Z] [debug] [pid:1767087] [37mscheduling gnome_music tests/x11/gnome_music.pm[0m
+[2026-10-15T07:29:26.478739Z] [debug] [pid:1767087] [37mscheduling evolution tests/x11/evolution.pm[0m
+[2026-10-15T07:29:26.479416Z] [debug] [pid:1767087] [37mscheduling desktop_mainmenu tests/x11/desktop_mainmenu.pm[0m
+[2026-10-15T07:29:26.480013Z] [debug] [pid:1767087] [37mscheduling inkscape tests/x11/inkscape.pm[0m
+[2026-10-15T07:29:26.480562Z] [debug] [pid:1767087] [37mscheduling gimp tests/x11/gimp.pm[0m
+[2026-10-15T07:29:26.481187Z] [debug] [pid:1767087] [37mscheduling vlc tests/x11/vlc.pm[0m
+[2026-10-15T07:29:26.481833Z] [debug] [pid:1767087] [37mscheduling reboot_gnome tests/x11/reboot_gnome.pm[0m
+[2026-10-15T07:29:26.482719Z] [debug] [pid:1767087] [37mscheduling zypper_log_packages tests/console/zypper_log_packages.pm[0m
+[2026-10-15T07:29:26.483477Z] [debug] [pid:1767087] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m
+[2026-10-15T07:29:32.065962Z] [debug] [pid:1767168] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:30:08.618160Z] [debug] [pid:1767168] [1;34m||| starting patch_and_reboot_system tests/migration/patch_and_reboot_system.pm[0m
+[2026-10-15T07:31:34.492272Z] [debug] [pid:1767168] [1;34m||| starting reboot_to_upgrade tests/migration/reboot_to_upgrade.pm[0m
+[2026-10-15T07:32:51.385363Z] [debug] [pid:1767168] [1;34m||| starting setup_zdup tests/installation/setup_zdup.pm[0m
+[2026-10-15T07:35:08.557986Z] [debug] [pid:1767168] [1;34m||| starting install_service tests/installation/install_service.pm[0m
+[2026-10-15T07:35:08.613461Z] [debug] [pid:1767168] [1;34m||| starting zdup tests/installation/zdup.pm[0m
+[2026-10-15T07:55:51.225883Z] [debug] [pid:1767168] [1;34m||| starting post_zdup tests/installation/post_zdup.pm[0m
+[2026-10-15T07:56:04.708231Z] [debug] [pid:1767168] [1;34m||| starting boot_to_desktop#1 tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T07:56:57.503261Z] [debug] [pid:1767168] [1;34m||| starting opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:57:06.480097Z] [debug] [pid:1767168] [1;34m||| starting check_upgraded_service tests/console/check_upgraded_service.pm[0m
+[2026-10-15T07:57:07.315045Z] [debug] [pid:1767168] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:57:08.324643Z] [debug] [pid:1767168] [1;34m||| starting prepare_system_for_update_tests tests/update/prepare_system_for_update_tests.pm[0m
+[2026-10-15T07:57:09.382162Z] [debug] [pid:1767168] [1;34m||| starting updates_packagekit_gpk tests/update/updates_packagekit_gpk.pm[0m
+[2026-10-15T07:58:25.211236Z] [debug] [pid:1767168] [1;34m||| starting check_system_is_updated tests/update/check_system_is_updated.pm[0m
+[2026-10-15T07:58:25.773056Z] [debug] [pid:1767168] [1;34m||| starting check_network tests/console/check_network.pm[0m
+[2026-10-15T07:58:25.795434Z] [debug] [pid:1767168] [1;34m||| starting system_state tests/console/system_state.pm[0m
+[2026-10-15T07:58:25.919847Z] [debug] [pid:1767168] [1;34m||| starting prepare_test_data tests/console/prepare_test_data.pm[0m
+[2026-10-15T07:59:09.143827Z] [debug] [pid:1767168] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T07:59:59.398990Z] [debug] [pid:1767168] [1;34m||| starting keymap_or_locale tests/locale/keymap_or_locale.pm[0m
+[2026-10-15T08:00:49.761148Z] [debug] [pid:1767168] [1;34m||| starting force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T08:02:49.433214Z] [debug] [pid:1767168] [1;34m||| starting textinfo tests/console/textinfo.pm[0m
+[2026-10-15T08:02:58.100091Z] [debug] [pid:1767168] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T08:03:01.104227Z] [debug] [pid:1767168] [1;34m||| starting opensuse_repos tests/console/opensuse_repos.pm[0m
+[2026-10-15T08:03:27.824340Z] [debug] [pid:1767168] [1;34m||| starting zypper_lr tests/console/zypper_lr.pm[0m
+[2026-10-15T08:03:28.716400Z] [debug] [pid:1767168] [1;34m||| starting zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T08:03:31.014338Z] [debug] [pid:1767168] [1;34m||| starting zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T08:03:44.467194Z] [debug] [pid:1767168] [1;34m||| starting zypper_in tests/console/zypper_in.pm[0m
+[2026-10-15T08:04:05.336101Z] [debug] [pid:1767168] [1;34m||| starting zypper_log tests/console/zypper_log.pm[0m
+[2026-10-15T08:04:05.516198Z] [debug] [pid:1767168] [1;34m||| starting systemd_wo_udev tests/console/systemd_wo_udev.pm[0m
+[2026-10-15T08:04:06.193933Z] [debug] [pid:1767168] [1;34m||| starting yast2_lan tests/console/yast2_lan.pm[0m
+[2026-10-15T08:04:48.382475Z] [debug] [pid:1767168] [1;34m||| starting curl_https tests/console/curl_https.pm[0m
+[2026-10-15T08:05:04.360461Z] [debug] [pid:1767168] [1;34m||| starting salt_agnostic tests/console/oqa_agnostic/salt_agnostic.pm[0m
+[2026-10-15T08:06:35.497519Z] [debug] [pid:1767168] [1;34m||| starting glibc_sanity tests/console/glibc_sanity.pm[0m
+[2026-10-15T08:06:39.712719Z] [debug] [pid:1767168] [1;34m||| starting glibc_tunables tests/console/glibc_tunables.pm[0m
+[2026-10-15T08:06:39.722295Z] [debug] [pid:1767168] [1;34m||| starting yast2_i tests/console/yast2_i.pm[0m
+[2026-10-15T08:08:13.458969Z] [debug] [pid:1767168] [1;34m||| starting yast2_bootloader tests/console/yast2_bootloader.pm[0m
+[2026-10-15T08:08:38.625749Z] [debug] [pid:1767168] [1;34m||| starting vim tests/console/vim.pm[0m
+[2026-10-15T08:08:50.713188Z] [debug] [pid:1767168] [1;34m||| starting firewall_enabled tests/console/firewall_enabled.pm[0m
+[2026-10-15T08:08:51.022810Z] [debug] [pid:1767168] [1;34m||| starting sshd tests/console/sshd.pm[0m
+[2026-10-15T08:09:38.657995Z] [debug] [pid:1767168] [1;34m||| starting ssh_cleanup tests/console/ssh_cleanup.pm[0m
+[2026-10-15T08:09:42.265043Z] [debug] [pid:1767168] [1;34m||| starting sshfs tests/console/sshfs.pm[0m
+[2026-10-15T08:09:55.393971Z] [debug] [pid:1767168] [1;34m||| starting mtab tests/console/mtab.pm[0m
+[2026-10-15T08:09:55.608327Z] [debug] [pid:1767168] [1;34m||| starting nginx tests/console/nginx.pm[0m
+[2026-10-15T08:10:11.610414Z] [debug] [pid:1767168] [1;34m||| starting orphaned_packages_check tests/console/orphaned_packages_check.pm[0m
+[2026-10-15T08:10:12.714152Z] [debug] [pid:1767168] [1;34m||| starting consoletest_finish tests/console/consoletest_finish.pm[0m
+[2026-10-15T08:10:49.785234Z] [debug] [pid:1767168] [1;34m||| starting user_gui_login tests/x11/user_gui_login.pm[0m
+[2026-10-15T08:11:48.853152Z] [debug] [pid:1767168] [1;34m||| starting desktop_runner tests/x11/desktop_runner.pm[0m
+[2026-10-15T08:11:57.568240Z] [debug] [pid:1767168] [1;34m||| starting xterm tests/x11/xterm.pm[0m
+[2026-10-15T08:14:02.824173Z] [debug] [pid:1767168] [1;34m||| starting keymap_or_locale_x11 tests/locale/keymap_or_locale_x11.pm[0m
+[2026-10-15T08:15:28.510254Z] [debug] [pid:1767168] [1;34m||| starting ssh_default_term tests/x11/ssh_default_term.pm[0m
+[2026-10-15T08:17:15.147271Z] [debug] [pid:1767168] [1;34m||| starting gnome_control_center tests/x11/gnome_control_center.pm[0m
+[2026-10-15T08:17:44.436684Z] [debug] [pid:1767168] [1;34m||| starting gnome_tweak_tool tests/x11/gnome_tweak_tool.pm[0m
+[2026-10-15T08:18:00.328412Z] [debug] [pid:1767168] [1;34m||| starting gnome_console tests/x11/gnome_console.pm[0m
+[2026-10-15T08:18:28.517964Z] [debug] [pid:1767168] [1;34m||| starting gedit tests/x11/gedit.pm[0m
+[2026-10-15T08:20:19.031308Z] [debug] [pid:1767168] [1;34m||| starting firefox tests/x11/firefox.pm[0m
+[2026-10-15T08:22:34.590422Z] [debug] [pid:1767168] [1;34m||| starting firefox_audio tests/x11/firefox_audio.pm[0m
+[2026-10-15T08:23:04.326991Z] [debug] [pid:1767168] [1;34m||| starting chromium tests/x11/chromium.pm[0m
+[2026-10-15T08:25:35.767380Z] [debug] [pid:1767168] [1;34m||| starting graphicsMagick tests/x11/graphicsMagick.pm[0m
+[2026-10-15T08:27:06.252164Z] [debug] [pid:1767168] [1;34m||| starting ooffice tests/x11/ooffice.pm[0m
+[2026-10-15T08:27:51.825787Z] [debug] [pid:1767168] [1;34m||| starting oomath tests/x11/oomath.pm[0m
+[2026-10-15T08:28:21.773656Z] [debug] [pid:1767168] [1;34m||| starting oocalc tests/x11/oocalc.pm[0m
+[2026-10-15T08:28:52.905378Z] [debug] [pid:1767168] [1;34m||| starting glxgears tests/x11/glxgears.pm[0m
+[2026-10-15T08:30:23.526915Z] [debug] [pid:1767168] [1;34m||| starting nautilus tests/x11/nautilus.pm[0m
+[2026-10-15T08:30:36.001881Z] [debug] [pid:1767168] [1;34m||| starting gnome_music tests/x11/gnome_music.pm[0m
+[2026-10-15T08:31:58.462866Z] [debug] [pid:1767168] [1;34m||| starting evolution tests/x11/evolution.pm[0m
+[2026-10-15T08:32:12.928814Z] [debug] [pid:1767168] [1;34m||| starting desktop_mainmenu tests/x11/desktop_mainmenu.pm[0m
+[2026-10-15T08:32:25.634017Z] [debug] [pid:1767168] [1;34m||| starting inkscape tests/x11/inkscape.pm[0m
+[2026-10-15T08:34:21.403270Z] [debug] [pid:1767168] [1;34m||| starting gimp tests/x11/gimp.pm[0m
+[2026-10-15T08:36:12.063828Z] [debug] [pid:1767168] [1;34m||| starting vlc tests/x11/vlc.pm[0m
+[2026-10-15T08:38:37.527964Z] [debug] [pid:1767168] [1;34m||| starting reboot_gnome tests/x11/reboot_gnome.pm[0m
+[2026-10-15T08:39:36.929289Z] [debug] [pid:1767168] [1;34m||| starting zypper_log_packages tests/console/zypper_log_packages.pm[0m
+[2026-10-15T08:39:40.662056Z] [debug] [pid:1767168] [1;34m||| starting shutdown tests/shutdown/shutdown.pm[0m

@@ -1,0 +1,28 @@
+[2026-10-15T07:31:26.924329Z] [debug] [pid:1769959] [37mscheduling prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:31:26.941439Z] [debug] [pid:1769959] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:31:26.944919Z] [debug] [pid:1769959] [37mscheduling installation tests/autoyast/installation.pm[0m
+[2026-10-15T07:31:26.946045Z] [debug] [pid:1769959] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:31:26.946973Z] [debug] [pid:1769959] [37mscheduling opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:31:26.953149Z] [debug] [pid:1769959] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:31:26.953971Z] [debug] [pid:1769959] [37mscheduling zypper_clear_repos tests/update/zypper_clear_repos.pm[0m
+[2026-10-15T07:31:26.954728Z] [debug] [pid:1769959] [37mscheduling zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:31:26.955347Z] [debug] [pid:1769959] [37mscheduling zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:31:26.956115Z] [debug] [pid:1769959] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T07:31:26.956933Z] [debug] [pid:1769959] [37mscheduling force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:31:26.957662Z] [debug] [pid:1769959] [37mscheduling grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T07:31:26.958786Z] [debug] [pid:1769959] [37mscheduling cleanup_before_shutdown tests/shutdown/cleanup_before_shutdown.pm[0m
+[2026-10-15T07:31:26.959563Z] [debug] [pid:1769959] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m
+[2026-10-15T07:31:30.710784Z] [debug] [pid:1773136] [1;34m||| starting prepare_profile tests/autoyast/prepare_profile.pm[0m
+[2026-10-15T07:31:30.783123Z] [debug] [pid:1773136] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:35:07.545938Z] [debug] [pid:1773136] [1;34m||| starting installation tests/autoyast/installation.pm[0m
+[2026-10-15T07:44:28.699948Z] [debug] [pid:1773136] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:44:38.769191Z] [debug] [pid:1773136] [1;34m||| starting opensuse_welcome tests/installation/opensuse_welcome.pm[0m
+[2026-10-15T07:44:45.634211Z] [debug] [pid:1773136] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:44:52.676951Z] [debug] [pid:1773136] [1;34m||| starting zypper_clear_repos tests/update/zypper_clear_repos.pm[0m
+[2026-10-15T07:44:53.646100Z] [debug] [pid:1773136] [1;34m||| starting zypper_ar tests/console/zypper_ar.pm[0m
+[2026-10-15T07:44:54.647972Z] [debug] [pid:1773136] [1;34m||| starting zypper_ref tests/console/zypper_ref.pm[0m
+[2026-10-15T07:45:04.151568Z] [debug] [pid:1773136] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T07:45:04.444136Z] [debug] [pid:1773136] [1;34m||| starting force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:49:05.475192Z] [debug] [pid:1773136] [1;34m||| starting grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T07:49:09.111673Z] [debug] [pid:1773136] [1;34m||| starting cleanup_before_shutdown tests/shutdown/cleanup_before_shutdown.pm[0m
+[2026-10-15T07:50:31.242129Z] [debug] [pid:1773136] [1;34m||| starting shutdown tests/shutdown/shutdown.pm[0m

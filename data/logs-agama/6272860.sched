@@ -1,0 +1,2 @@
+[2026-10-15T08:17:43.405788Z] [debug] [pid:3856097] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:43.406839Z] [debug] [pid:3856097] [37mscheduling himmelblau tests/publiccloud/himmelblau.pm[0m

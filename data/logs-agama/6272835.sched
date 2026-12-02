@@ -1,0 +1,15 @@
+[2026-10-15T08:30:48.683030Z] [debug] [pid:3276194] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:30:48.684361Z] [debug] [pid:3276194] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:30:48.684978Z] [debug] [pid:3276194] [37mscheduling user_gui_login tests/x11/user_gui_login.pm[0m
+[2026-10-15T08:30:48.685534Z] [debug] [pid:3276194] [37mscheduling desktop_runner tests/x11/desktop_runner.pm[0m
+[2026-10-15T08:30:48.686228Z] [debug] [pid:3276194] [37mscheduling desktop_mainmenu tests/x11/desktop_mainmenu.pm[0m
+[2026-10-15T08:30:48.687468Z] [debug] [pid:3276194] [37mscheduling keymap_or_locale_x11 tests/locale/keymap_or_locale_x11.pm[0m
+[2026-10-15T08:30:48.688066Z] [debug] [pid:3276194] [37mscheduling gnome_console tests/x11/gnome_console.pm[0m
+[2026-10-15T08:30:48.688720Z] [debug] [pid:3276194] [37mscheduling gnome_control_center tests/x11/gnome_control_center.pm[0m
+[2026-10-15T08:30:48.689282Z] [debug] [pid:3276194] [37mscheduling gnome_tweak_tool tests/x11/gnome_tweak_tool.pm[0m
+[2026-10-15T08:30:48.689436Z] [debug] [pid:3276194] [37mscheduling gnome_console#1 tests/x11/gnome_console.pm[0m
+[2026-10-15T08:30:48.689990Z] [debug] [pid:3276194] [37mscheduling gedit tests/x11/gedit.pm[0m
+[2026-10-15T08:30:48.690536Z] [debug] [pid:3276194] [37mscheduling nautilus tests/x11/nautilus.pm[0m
+[2026-10-15T08:30:48.691211Z] [debug] [pid:3276194] [37mscheduling gnome_music tests/x11/gnome_music.pm[0m
+[2026-10-15T08:30:48.691891Z] [debug] [pid:3276194] [37mscheduling evolution tests/x11/evolution.pm[0m
+[2026-10-15T08:30:48.692554Z] [debug] [pid:3276194] [37mscheduling reboot_gnome tests/x11/reboot_gnome.pm[0m

@@ -1,0 +1,10 @@
+[2026-10-15T08:17:28.109003Z] [debug] [pid:3906919] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:17:28.110186Z] [debug] [pid:3906919] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:17:28.111540Z] [debug] [pid:3906919] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:17:28.112202Z] [debug] [pid:3906919] [37mscheduling pam_basic_function tests/security/pam/pam_basic_function.pm[0m
+[2026-10-15T08:17:28.113143Z] [debug] [pid:3906919] [37mscheduling pam_login tests/security/pam/pam_login.pm[0m
+[2026-10-15T08:17:28.114093Z] [debug] [pid:3906919] [37mscheduling pam_su tests/security/pam/pam_su.pm[0m
+[2026-10-15T08:17:28.114905Z] [debug] [pid:3906919] [37mscheduling pam_config tests/security/pam/pam_config.pm[0m
+[2026-10-15T08:17:28.115856Z] [debug] [pid:3906919] [37mscheduling pam_mount tests/security/pam/pam_mount.pm[0m
+[2026-10-15T08:17:28.116641Z] [debug] [pid:3906919] [37mscheduling pam_faillock tests/security/pam/pam_faillock.pm[0m
+[2026-10-15T08:17:28.117297Z] [debug] [pid:3906919] [37mscheduling pam_u2f tests/security/pam/pam_u2f.pm[0m

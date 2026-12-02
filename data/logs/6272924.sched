@@ -1,0 +1,22 @@
+[2026-10-15T08:12:53.481291Z] [debug] [pid:3236561] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:12:53.488188Z] [debug] [pid:3236561] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:12:53.489060Z] [debug] [pid:3236561] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:12:53.489818Z] [debug] [pid:3236561] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T08:12:53.490590Z] [debug] [pid:3236561] [37mscheduling install_otherDE_pattern tests/console/install_otherDE_pattern.pm[0m
+[2026-10-15T08:12:53.491583Z] [debug] [pid:3236561] [37mscheduling consoletest_finish tests/console/consoletest_finish.pm[0m
+[2026-10-15T08:12:53.492327Z] [debug] [pid:3236561] [37mscheduling enlightenment_reconfigure_openqa tests/x11/enlightenment_reconfigure_openqa.pm[0m
+[2026-10-15T08:12:53.493035Z] [debug] [pid:3236561] [37mscheduling reboot_icewm tests/x11/reboot_icewm.pm[0m
+[2026-10-15T08:12:53.493952Z] [debug] [pid:3236561] [37mscheduling enlightenment_first_start tests/x11/enlightenment_first_start.pm[0m
+[2026-10-15T08:12:53.494610Z] [debug] [pid:3236561] [37mscheduling terminology tests/x11/terminology.pm[0m
+[2026-10-15T08:12:53.495650Z] [debug] [pid:3236561] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m
+[2026-10-15T08:12:57.063002Z] [debug] [pid:3237188] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:14:14.764995Z] [debug] [pid:3237188] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:14:16.080640Z] [debug] [pid:3237188] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:15:11.302314Z] [debug] [pid:3237188] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T08:15:11.445143Z] [debug] [pid:3237188] [1;34m||| starting install_otherDE_pattern tests/console/install_otherDE_pattern.pm[0m
+[2026-10-15T08:16:58.924884Z] [debug] [pid:3237188] [1;34m||| starting consoletest_finish tests/console/consoletest_finish.pm[0m
+[2026-10-15T08:18:26.455430Z] [debug] [pid:3237188] [1;34m||| starting enlightenment_reconfigure_openqa tests/x11/enlightenment_reconfigure_openqa.pm[0m
+[2026-10-15T08:18:26.517529Z] [debug] [pid:3237188] [1;34m||| starting reboot_icewm tests/x11/reboot_icewm.pm[0m
+[2026-10-15T08:19:35.290856Z] [debug] [pid:3237188] [1;34m||| starting enlightenment_first_start tests/x11/enlightenment_first_start.pm[0m
+[2026-10-15T08:20:20.403819Z] [debug] [pid:3237188] [1;34m||| starting terminology tests/x11/terminology.pm[0m
+[2026-10-15T08:20:38.684248Z] [debug] [pid:3237188] [1;34m||| starting shutdown tests/shutdown/shutdown.pm[0m

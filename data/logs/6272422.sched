@@ -1,0 +1,22 @@
+[2026-10-15T08:09:01.161424Z] [debug] [pid:3887599] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:09:01.162102Z] [debug] [pid:3887599] [37mscheduling window_system tests/x11/window_system.pm[0m
+[2026-10-15T08:09:01.163719Z] [debug] [pid:3887599] [37mscheduling consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:09:01.164479Z] [debug] [pid:3887599] [37mscheduling brasero_launch tests/x11/brasero/brasero_launch.pm[0m
+[2026-10-15T08:09:01.165179Z] [debug] [pid:3887599] [37mscheduling totem_launch tests/x11/totem/totem_launch.pm[0m
+[2026-10-15T08:09:01.166180Z] [debug] [pid:3887599] [37mscheduling flatpak tests/x11/flatpak.pm[0m
+[2026-10-15T08:09:01.166830Z] [debug] [pid:3887599] [37mscheduling prep_tracker tests/x11/tracker/prep_tracker.pm[0m
+[2026-10-15T08:09:01.167677Z] [debug] [pid:3887599] [37mscheduling tracker_by_command tests/x11/tracker/tracker_by_command.pm[0m
+[2026-10-15T08:09:01.168453Z] [debug] [pid:3887599] [37mscheduling tracker_info tests/x11/tracker/tracker_info.pm[0m
+[2026-10-15T08:09:01.169108Z] [debug] [pid:3887599] [37mscheduling tracker_search_in_nautilus tests/x11/tracker/tracker_search_in_nautilus.pm[0m
+[2026-10-15T08:09:01.169691Z] [debug] [pid:3887599] [37mscheduling clean_tracker tests/x11/tracker/clean_tracker.pm[0m
+[2026-10-15T08:09:07.092585Z] [debug] [pid:3888212] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:09:43.619147Z] [debug] [pid:3888212] [1;34m||| starting window_system tests/x11/window_system.pm[0m
+[2026-10-15T08:09:54.674270Z] [debug] [pid:3888212] [1;34m||| starting consoletest_setup tests/console/consoletest_setup.pm[0m
+[2026-10-15T08:10:51.621458Z] [debug] [pid:3888212] [1;34m||| starting brasero_launch tests/x11/brasero/brasero_launch.pm[0m
+[2026-10-15T08:13:07.029610Z] [debug] [pid:3888212] [1;34m||| starting totem_launch tests/x11/totem/totem_launch.pm[0m
+[2026-10-15T08:13:16.348366Z] [debug] [pid:3888212] [1;34m||| starting flatpak tests/x11/flatpak.pm[0m
+[2026-10-15T08:14:59.552126Z] [debug] [pid:3888212] [1;34m||| starting prep_tracker tests/x11/tracker/prep_tracker.pm[0m
+[2026-10-15T08:15:41.867837Z] [debug] [pid:3888212] [1;34m||| starting tracker_by_command tests/x11/tracker/tracker_by_command.pm[0m
+[2026-10-15T08:15:58.381934Z] [debug] [pid:3888212] [1;34m||| starting tracker_info tests/x11/tracker/tracker_info.pm[0m
+[2026-10-15T08:16:11.300755Z] [debug] [pid:3888212] [1;34m||| starting tracker_search_in_nautilus tests/x11/tracker/tracker_search_in_nautilus.pm[0m
+[2026-10-15T08:16:30.903399Z] [debug] [pid:3888212] [1;34m||| starting clean_tracker tests/x11/tracker/clean_tracker.pm[0m

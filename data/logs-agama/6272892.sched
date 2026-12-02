@@ -1,0 +1,4 @@
+[2026-10-15T08:33:32.698649Z] [debug] [pid:1893174] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:33:32.699819Z] [debug] [pid:1893174] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:33:32.700541Z] [debug] [pid:1893174] [37mscheduling wine tests/x11/wine.pm[0m
+[2026-10-15T08:33:32.701335Z] [debug] [pid:1893174] [37mscheduling steam tests/x11/steam.pm[0m

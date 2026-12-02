@@ -1,0 +1,7 @@
+[2026-10-15T10:41:10.315629Z] [debug] [pid:1994097] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T10:41:10.317479Z] [debug] [pid:1994097] [37mscheduling agama tests/installation/agama.pm[0m
+[2026-10-15T10:41:10.318433Z] [debug] [pid:1994097] [37mscheduling agama_reboot tests/installation/agama_reboot.pm[0m
+[2026-10-15T10:41:10.319598Z] [debug] [pid:1994097] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T10:41:10.320103Z] [debug] [pid:1994097] [37mscheduling boot_encrypt tests/installation/boot_encrypt.pm[0m
+[2026-10-15T10:41:10.321061Z] [debug] [pid:1994097] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T10:41:10.321779Z] [debug] [pid:1994097] [37mscheduling shutdown tests/shutdown/shutdown.pm[0m

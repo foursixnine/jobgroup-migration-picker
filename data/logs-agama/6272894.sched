@@ -1,0 +1,4 @@
+[2026-10-15T08:33:48.999350Z] [debug] [pid:1894581] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:33:49.000572Z] [debug] [pid:1894581] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:33:49.001211Z] [debug] [pid:1894581] [37mscheduling ssh_default_term tests/x11/ssh_default_term.pm[0m
+[2026-10-15T08:33:49.001785Z] [debug] [pid:1894581] [37mscheduling xterm tests/x11/xterm.pm[0m

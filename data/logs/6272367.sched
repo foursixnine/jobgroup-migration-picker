@@ -1,0 +1,50 @@
+[2026-10-15T07:51:36.147036Z] [debug] [pid:1801537] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:51:36.147861Z] [debug] [pid:1801537] [37mscheduling setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:51:36.148441Z] [debug] [pid:1801537] [37mscheduling accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:51:36.148891Z] [debug] [pid:1801537] [37mscheduling disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:51:36.149709Z] [debug] [pid:1801537] [37mscheduling installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:51:36.150576Z] [debug] [pid:1801537] [37mscheduling logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:51:36.151178Z] [debug] [pid:1801537] [37mscheduling select_role_desktop_with_KDE_plasma tests/installation/system_role/select_role_desktop_with_KDE_plasma.pm[0m
+[2026-10-15T07:51:36.152143Z] [debug] [pid:1801537] [37mscheduling raid_gpt tests/installation/partitioning/raid_gpt.pm[0m
+[2026-10-15T07:51:36.152610Z] [debug] [pid:1801537] [37mscheduling accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T07:51:36.153294Z] [debug] [pid:1801537] [37mscheduling default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T07:51:36.154806Z] [debug] [pid:1801537] [37mscheduling installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T07:51:36.156124Z] [debug] [pid:1801537] [37mscheduling configure_bls tests/installation/configure_bls.pm[0m
+[2026-10-15T07:51:36.156659Z] [debug] [pid:1801537] [37mscheduling launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T07:51:36.157163Z] [debug] [pid:1801537] [37mscheduling confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T07:51:36.158063Z] [debug] [pid:1801537] [37mscheduling perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T07:51:36.159617Z] [debug] [pid:1801537] [37mscheduling logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T07:51:36.160186Z] [debug] [pid:1801537] [37mscheduling confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T07:51:36.161916Z] [debug] [pid:1801537] [37mscheduling grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T07:51:36.163096Z] [debug] [pid:1801537] [37mscheduling first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T07:51:36.164495Z] [debug] [pid:1801537] [37mscheduling hostname tests/console/hostname.pm[0m
+[2026-10-15T07:51:36.171146Z] [debug] [pid:1801537] [37mscheduling system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T07:51:36.172363Z] [debug] [pid:1801537] [37mscheduling force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T07:51:36.173343Z] [debug] [pid:1801537] [37mscheduling grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T07:51:36.174607Z] [debug] [pid:1801537] [37mscheduling validate_md_raid tests/console/validate_md_raid.pm[0m
+[2026-10-15T07:51:36.175988Z] [debug] [pid:1801537] [37mscheduling validate_raid tests/console/validate_raid.pm[0m
+[2026-10-15T07:51:40.020787Z] [debug] [pid:1804001] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T07:54:49.261653Z] [debug] [pid:1804001] [1;34m||| starting setup_libyui tests/installation/setup_libyui.pm[0m
+[2026-10-15T07:56:15.885529Z] [debug] [pid:1804001] [1;34m||| starting accept_license tests/installation/licensing/accept_license.pm[0m
+[2026-10-15T07:56:18.949470Z] [debug] [pid:1804001] [1;34m||| starting disable_online_repos tests/installation/online_repos/disable_online_repos.pm[0m
+[2026-10-15T07:56:38.217161Z] [debug] [pid:1804001] [1;34m||| starting installation_mode tests/installation/installation_mode.pm[0m
+[2026-10-15T07:56:41.341116Z] [debug] [pid:1804001] [1;34m||| starting logpackages tests/installation/logpackages.pm[0m
+[2026-10-15T07:57:23.510649Z] [debug] [pid:1804001] [1;34m||| starting select_role_desktop_with_KDE_plasma tests/installation/system_role/select_role_desktop_with_KDE_plasma.pm[0m
+[2026-10-15T07:57:29.589357Z] [debug] [pid:1804001] [1;34m||| starting raid_gpt tests/installation/partitioning/raid_gpt.pm[0m
+[2026-10-15T08:00:25.555796Z] [debug] [pid:1804001] [1;34m||| starting accept_timezone_configuration tests/installation/clock_and_timezone/accept_timezone_configuration.pm[0m
+[2026-10-15T08:00:44.652667Z] [debug] [pid:1804001] [1;34m||| starting default_user_simple_pwd tests/installation/authentication/default_user_simple_pwd.pm[0m
+[2026-10-15T08:01:09.942895Z] [debug] [pid:1804001] [1;34m||| starting installation_overview tests/installation/installation_overview.pm[0m
+[2026-10-15T08:01:27.460609Z] [debug] [pid:1804001] [1;34m||| starting configure_bls tests/installation/configure_bls.pm[0m
+[2026-10-15T08:01:58.292378Z] [debug] [pid:1804001] [1;34m||| starting launch_installation tests/installation/launch_installation.pm[0m
+[2026-10-15T08:02:00.424944Z] [debug] [pid:1804001] [1;34m||| starting confirm_installation tests/installation/confirm_installation.pm[0m
+[2026-10-15T08:02:03.482512Z] [debug] [pid:1804001] [1;34m||| starting perform_installation tests/installation/performing_installation/perform_installation.pm[0m
+[2026-10-15T08:09:22.190626Z] [debug] [pid:1804001] [1;34m||| starting logs_from_installation_system tests/installation/logs_from_installation_system.pm[0m
+[2026-10-15T08:10:01.694365Z] [debug] [pid:1804001] [1;34m||| starting confirm_reboot tests/installation/performing_installation/confirm_reboot.pm[0m
+[2026-10-15T08:10:04.773935Z] [debug] [pid:1804001] [1;34m||| starting grub_test tests/installation/grub_test.pm[0m
+[2026-10-15T08:10:17.926829Z] [debug] [pid:1804001] [1;34m||| starting first_boot tests/installation/first_boot.pm[0m
+[2026-10-15T08:11:18.907901Z] [debug] [pid:1804001] [1;34m||| starting hostname tests/console/hostname.pm[0m
+[2026-10-15T08:11:19.758838Z] [debug] [pid:1804001] [1;34m||| starting system_prepare tests/console/system_prepare.pm[0m
+[2026-10-15T08:11:51.092374Z] [debug] [pid:1804001] [1;34m||| starting force_scheduled_tasks tests/console/force_scheduled_tasks.pm[0m
+[2026-10-15T08:15:05.254795Z] [debug] [pid:1804001] [1;34m||| starting grub_set_bootargs tests/shutdown/grub_set_bootargs.pm[0m
+[2026-10-15T08:15:09.946535Z] [debug] [pid:1804001] [1;34m||| starting validate_md_raid tests/console/validate_md_raid.pm[0m
+[2026-10-15T08:15:10.000166Z] [debug] [pid:1804001] [1;34m||| starting validate_raid tests/console/validate_raid.pm[0m

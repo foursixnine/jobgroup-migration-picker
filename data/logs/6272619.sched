@@ -1,0 +1,16 @@
+[2026-10-15T08:18:42.337870Z] [debug] [pid:1872148] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:18:42.338920Z] [debug] [pid:1872148] [37mscheduling disable_screensaver tests/x11/disable_screensaver.pm[0m
+[2026-10-15T08:18:42.340955Z] [debug] [pid:1872148] [37mscheduling openqa_bootstrap tests/openqa/install/openqa_bootstrap.pm[0m
+[2026-10-15T08:18:42.341795Z] [debug] [pid:1872148] [37mscheduling start_test tests/openqa/osautoinst/start_test.pm[0m
+[2026-10-15T08:18:42.342600Z] [debug] [pid:1872148] [37mscheduling test_running tests/openqa/osautoinst/test_running.pm[0m
+[2026-10-15T08:18:42.343361Z] [debug] [pid:1872148] [37mscheduling dashboard tests/openqa/webui/dashboard.pm[0m
+[2026-10-15T08:18:42.344137Z] [debug] [pid:1872148] [37mscheduling login tests/openqa/webui/login.pm[0m
+[2026-10-15T08:18:42.345068Z] [debug] [pid:1872148] [37mscheduling test_results tests/openqa/webui/test_results.pm[0m
+[2026-10-15T08:18:45.950232Z] [debug] [pid:1873739] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:19:21.577208Z] [debug] [pid:1873739] [1;34m||| starting disable_screensaver tests/x11/disable_screensaver.pm[0m
+[2026-10-15T08:20:08.137863Z] [debug] [pid:1873739] [1;34m||| starting openqa_bootstrap tests/openqa/install/openqa_bootstrap.pm[0m
+[2026-10-15T08:22:47.297019Z] [debug] [pid:1873739] [1;34m||| starting start_test tests/openqa/osautoinst/start_test.pm[0m
+[2026-10-15T08:24:24.393406Z] [debug] [pid:1873739] [1;34m||| starting test_running tests/openqa/osautoinst/test_running.pm[0m
+[2026-10-15T08:24:59.096877Z] [debug] [pid:1873739] [1;34m||| starting dashboard tests/openqa/webui/dashboard.pm[0m
+[2026-10-15T08:25:40.190306Z] [debug] [pid:1873739] [1;34m||| starting login tests/openqa/webui/login.pm[0m
+[2026-10-15T08:25:41.211220Z] [debug] [pid:1873739] [1;34m||| starting test_results tests/openqa/webui/test_results.pm[0m

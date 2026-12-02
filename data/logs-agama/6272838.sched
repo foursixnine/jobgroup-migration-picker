@@ -1,0 +1,6 @@
+[2026-10-15T08:36:01.945541Z] [debug] [pid:3944756] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:36:01.946934Z] [debug] [pid:3944756] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:36:01.947943Z] [debug] [pid:3944756] [37mscheduling firefox tests/x11/firefox.pm[0m
+[2026-10-15T08:36:01.948623Z] [debug] [pid:3944756] [37mscheduling firefox_audio tests/x11/firefox_audio.pm[0m
+[2026-10-15T08:36:01.949467Z] [debug] [pid:3944756] [37mscheduling chromium tests/x11/chromium.pm[0m
+[2026-10-15T08:36:01.950489Z] [debug] [pid:3944756] [37mscheduling chrome tests/x11/chrome.pm[0m

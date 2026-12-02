@@ -1,0 +1,28 @@
+[2026-10-15T08:12:05.199560Z] [debug] [pid:3234343] [37mscheduling bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:12:05.200794Z] [debug] [pid:3234343] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:12:05.203355Z] [debug] [pid:3234343] [37mscheduling python3_new_version_check tests/console/python3_new_version_check.pm[0m
+[2026-10-15T08:12:05.205092Z] [debug] [pid:3234343] [37mscheduling python3_setuptools tests/console/python3_setuptools.pm[0m
+[2026-10-15T08:12:05.206386Z] [debug] [pid:3234343] [37mscheduling python3_pipx tests/console/python3_pipx.pm[0m
+[2026-10-15T08:12:05.207587Z] [debug] [pid:3234343] [37mscheduling python_virtualenv tests/console/python_virtualenv.pm[0m
+[2026-10-15T08:12:05.208420Z] [debug] [pid:3234343] [37mscheduling python3_beautifulsoup4 tests/console/python3_beautifulsoup4.pm[0m
+[2026-10-15T08:12:05.209488Z] [debug] [pid:3234343] [37mscheduling python3_pynacl tests/console/python3_pynacl.pm[0m
+[2026-10-15T08:12:05.210478Z] [debug] [pid:3234343] [37mscheduling python3_websocket_client tests/console/python3_websocket_client.pm[0m
+[2026-10-15T08:12:05.211154Z] [debug] [pid:3234343] [37mscheduling python_flake8 tests/console/python_flake8.pm[0m
+[2026-10-15T08:12:05.211833Z] [debug] [pid:3234343] [37mscheduling python_pycairo tests/console/python_pycairo.pm[0m
+[2026-10-15T08:12:05.212595Z] [debug] [pid:3234343] [37mscheduling django tests/console/django.pm[0m
+[2026-10-15T08:12:05.213429Z] [debug] [pid:3234343] [37mscheduling python_liblouis tests/console/python_liblouis.pm[0m
+[2026-10-15T08:12:05.214493Z] [debug] [pid:3234343] [37mscheduling python_scientific tests/console/python_scientific.pm[0m
+[2026-10-15T08:12:11.156511Z] [debug] [pid:3234402] [1;34m||| starting bootloader_start tests/installation/bootloader_start.pm[0m
+[2026-10-15T08:12:11.215477Z] [debug] [pid:3234402] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:12:46.428166Z] [debug] [pid:3234402] [1;34m||| starting python3_new_version_check tests/console/python3_new_version_check.pm[0m
+[2026-10-15T08:13:49.623436Z] [debug] [pid:3234402] [1;34m||| starting python3_setuptools tests/console/python3_setuptools.pm[0m
+[2026-10-15T08:14:01.247999Z] [debug] [pid:3234402] [1;34m||| starting python3_pipx tests/console/python3_pipx.pm[0m
+[2026-10-15T08:14:13.784916Z] [debug] [pid:3234402] [1;34m||| starting python_virtualenv tests/console/python_virtualenv.pm[0m
+[2026-10-15T08:14:31.043728Z] [debug] [pid:3234402] [1;34m||| starting python3_beautifulsoup4 tests/console/python3_beautifulsoup4.pm[0m
+[2026-10-15T08:15:07.817557Z] [debug] [pid:3234402] [1;34m||| starting python3_pynacl tests/console/python3_pynacl.pm[0m
+[2026-10-15T08:15:23.654060Z] [debug] [pid:3234402] [1;34m||| starting python3_websocket_client tests/console/python3_websocket_client.pm[0m
+[2026-10-15T08:15:56.002198Z] [debug] [pid:3234402] [1;34m||| starting python_flake8 tests/console/python_flake8.pm[0m
+[2026-10-15T08:15:59.654830Z] [debug] [pid:3234402] [1;34m||| starting python_pycairo tests/console/python_pycairo.pm[0m
+[2026-10-15T08:16:02.839718Z] [debug] [pid:3234402] [1;34m||| starting django tests/console/django.pm[0m
+[2026-10-15T08:16:29.711603Z] [debug] [pid:3234402] [1;34m||| starting python_liblouis tests/console/python_liblouis.pm[0m
+[2026-10-15T08:16:30.860796Z] [debug] [pid:3234402] [1;34m||| starting python_scientific tests/console/python_scientific.pm[0m

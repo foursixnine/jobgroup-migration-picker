@@ -1,0 +1,36 @@
+[2026-10-15T08:08:04.199872Z] [debug] [pid:3829892] [37mscheduling boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:08:04.211501Z] [debug] [pid:3829892] [37mscheduling locks_init tests/wicked/locks_init.pm[0m
+[2026-10-15T08:08:04.215973Z] [debug] [pid:3829892] [37mscheduling before_test tests/wicked/before_test.pm[0m
+[2026-10-15T08:08:04.216896Z] [debug] [pid:3829892] [37mscheduling t01_basic tests/wicked/basic/sut/t01_basic.pm[0m
+[2026-10-15T08:08:04.217543Z] [debug] [pid:3829892] [37mscheduling t02_static_addresses_legacy tests/wicked/basic/sut/t02_static_addresses_legacy.pm[0m
+[2026-10-15T08:08:04.218201Z] [debug] [pid:3829892] [37mscheduling t03_static_addresses_xml tests/wicked/basic/sut/t03_static_addresses_xml.pm[0m
+[2026-10-15T08:08:04.218835Z] [debug] [pid:3829892] [37mscheduling t04_dynamic_addresses_legacy tests/wicked/basic/sut/t04_dynamic_addresses_legacy.pm[0m
+[2026-10-15T08:08:04.219476Z] [debug] [pid:3829892] [37mscheduling t05_dynamic_addresses_xml tests/wicked/basic/sut/t05_dynamic_addresses_xml.pm[0m
+[2026-10-15T08:08:04.220144Z] [debug] [pid:3829892] [37mscheduling t06_static_routes_legacy tests/wicked/basic/sut/t06_static_routes_legacy.pm[0m
+[2026-10-15T08:08:04.220787Z] [debug] [pid:3829892] [37mscheduling t07_static_routes_xml tests/wicked/basic/sut/t07_static_routes_xml.pm[0m
+[2026-10-15T08:08:04.221541Z] [debug] [pid:3829892] [37mscheduling t08_setup_second_card tests/wicked/basic/sut/t08_setup_second_card.pm[0m
+[2026-10-15T08:08:04.222171Z] [debug] [pid:3829892] [37mscheduling t09_hotplug tests/wicked/basic/sut/t09_hotplug.pm[0m
+[2026-10-15T08:08:04.222810Z] [debug] [pid:3829892] [37mscheduling t10_peerip_and_static_route tests/wicked/basic/sut/t10_peerip_and_static_route.pm[0m
+[2026-10-15T08:08:04.223451Z] [debug] [pid:3829892] [37mscheduling t11_DAD_auto4_detect tests/wicked/basic/sut/t11_DAD_auto4_detect.pm[0m
+[2026-10-15T08:08:04.224076Z] [debug] [pid:3829892] [37mscheduling t12_DAD_dhcp4_detect tests/wicked/basic/sut/t12_DAD_dhcp4_detect.pm[0m
+[2026-10-15T08:08:04.224761Z] [debug] [pid:3829892] [37mscheduling t13_DAD_static_addresses tests/wicked/basic/sut/t13_DAD_static_addresses.pm[0m
+[2026-10-15T08:08:04.225431Z] [debug] [pid:3829892] [37mscheduling t14_ifcfg_test_1_1 tests/wicked/basic/sut/t14_ifcfg_test_1_1.pm[0m
+[2026-10-15T08:08:04.226091Z] [debug] [pid:3829892] [37mscheduling t14_ifcfg_test_1_2 tests/wicked/basic/sut/t14_ifcfg_test_1_2.pm[0m
+[2026-10-15T08:08:10.355679Z] [debug] [pid:3830648] [1;34m||| starting boot_to_desktop tests/boot/boot_to_desktop.pm[0m
+[2026-10-15T08:08:29.871116Z] [debug] [pid:3830648] [1;34m||| starting locks_init tests/wicked/locks_init.pm[0m
+[2026-10-15T08:08:42.439754Z] [debug] [pid:3830648] [1;34m||| starting before_test tests/wicked/before_test.pm[0m
+[2026-10-15T08:11:40.855084Z] [debug] [pid:3830648] [1;34m||| starting t01_basic tests/wicked/basic/sut/t01_basic.pm[0m
+[2026-10-15T08:12:38.120817Z] [debug] [pid:3830648] [1;34m||| starting t02_static_addresses_legacy tests/wicked/basic/sut/t02_static_addresses_legacy.pm[0m
+[2026-10-15T08:12:52.950095Z] [debug] [pid:3830648] [1;34m||| starting t03_static_addresses_xml tests/wicked/basic/sut/t03_static_addresses_xml.pm[0m
+[2026-10-15T08:13:14.038588Z] [debug] [pid:3830648] [1;34m||| starting t04_dynamic_addresses_legacy tests/wicked/basic/sut/t04_dynamic_addresses_legacy.pm[0m
+[2026-10-15T08:13:48.908307Z] [debug] [pid:3830648] [1;34m||| starting t05_dynamic_addresses_xml tests/wicked/basic/sut/t05_dynamic_addresses_xml.pm[0m
+[2026-10-15T08:14:58.008763Z] [debug] [pid:3830648] [1;34m||| starting t06_static_routes_legacy tests/wicked/basic/sut/t06_static_routes_legacy.pm[0m
+[2026-10-15T08:15:20.577766Z] [debug] [pid:3830648] [1;34m||| starting t07_static_routes_xml tests/wicked/basic/sut/t07_static_routes_xml.pm[0m
+[2026-10-15T08:15:42.169474Z] [debug] [pid:3830648] [1;34m||| starting t08_setup_second_card tests/wicked/basic/sut/t08_setup_second_card.pm[0m
+[2026-10-15T08:16:43.447158Z] [debug] [pid:3830648] [1;34m||| starting t09_hotplug tests/wicked/basic/sut/t09_hotplug.pm[0m
+[2026-10-15T08:17:25.029867Z] [debug] [pid:3830648] [1;34m||| starting t10_peerip_and_static_route tests/wicked/basic/sut/t10_peerip_and_static_route.pm[0m
+[2026-10-15T08:17:46.300121Z] [debug] [pid:3830648] [1;34m||| starting t11_DAD_auto4_detect tests/wicked/basic/sut/t11_DAD_auto4_detect.pm[0m
+[2026-10-15T08:18:58.196099Z] [debug] [pid:3830648] [1;34m||| starting t12_DAD_dhcp4_detect tests/wicked/basic/sut/t12_DAD_dhcp4_detect.pm[0m
+[2026-10-15T08:20:06.926232Z] [debug] [pid:3830648] [1;34m||| starting t13_DAD_static_addresses tests/wicked/basic/sut/t13_DAD_static_addresses.pm[0m
+[2026-10-15T08:20:54.749862Z] [debug] [pid:3830648] [1;34m||| starting t14_ifcfg_test_1_1 tests/wicked/basic/sut/t14_ifcfg_test_1_1.pm[0m
+[2026-10-15T08:21:10.014248Z] [debug] [pid:3830648] [1;34m||| starting t14_ifcfg_test_1_2 tests/wicked/basic/sut/t14_ifcfg_test_1_2.pm[0m
